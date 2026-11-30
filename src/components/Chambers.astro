@@ -27,6 +27,7 @@ const clientCommittees = committees.map((c) => {
 });
 ---
 <div class="chambers" data-chambers>
+  <svg class="flight" id="flight" aria-hidden="true"></svg>
   {showPicker && (
     <div class="picker">
       <label for="committee-select">Show a committee rising from its seats</label>
@@ -41,6 +42,14 @@ const clientCommittees = committees.map((c) => {
         </select>
         <button type="button" class="btn" id="committee-clear">Clear</button>
       </div>
+    </div>
+  )}
+
+  {showPicker && (
+    <div class="committee-stage" id="committee-stage" hidden>
+      <p class="stage-title" id="stage-title"></p>
+      <div class="stage-box" id="stage-box"></div>
+      <p class="stage-count" id="stage-count"></p>
     </div>
   )}
 
@@ -95,6 +104,12 @@ const clientCommittees = committees.map((c) => {
   .coalition-line { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.95rem; margin: 8px 0; }
   .party-table summary { cursor: pointer; padding: 8px 0; color: var(--navy); min-height: 44px; }
   .committee-panel { margin-top: 24px; }
+  .chambers { position: relative; }
+  .flight { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 3; }
+  .committee-stage { margin: 4px 0 18px; padding: 14px 16px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); }
+  .stage-title { font-family: var(--font-serif); font-size: 1.25rem; margin: 0 0 4px; }
+  .stage-box { position: relative; width: min(100%, 640px); margin: 0 auto; }
+  .stage-count { max-width: none; text-align: center; font-size: 0.95rem; color: var(--ink-2); margin: 6px 0 0; min-height: 1.4em; }
 </style>
 
 <style is:global>
@@ -104,6 +119,10 @@ const clientCommittees = committees.map((c) => {
   .off-chamber { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 8px; }
   .off-chamber li { border: 1.5px solid var(--ink-2); border-radius: 2px; padding: 6px 10px; background: var(--paper); font-size: 0.92rem; }
   .off-chamber li.political { border-style: dashed; }
+  .hemi circle.lifted { fill: transparent !important; stroke: var(--ink-2); stroke-width: 1; opacity: 1 !important; }
+  .stage-off { position: absolute; transform: translate(-50%, -50%); font-size: 0.72rem; line-height: 1.15; text-align: center; max-width: 120px; padding: 3px 6px; border: 1.5px solid var(--ink-2); border-radius: 2px; background: var(--paper); color: var(--ink); opacity: 0; transition: opacity 400ms ease; }
+  .stage-off.in { opacity: 1; }
+  .stage-off.political { border-style: dashed; }
 </style>
 
 <script>
@@ -120,27 +139,136 @@ const clientCommittees = committees.map((c) => {
     const hemis = root.querySelectorAll<HTMLElement>('.hemi');
     const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]!);
 
-    function clear() {
+    const flight = document.getElementById('flight') as unknown as SVGSVGElement;
+    const stage = document.getElementById('committee-stage')!;
+    const stageBox = document.getElementById('stage-box')!;
+    const stageTitle = document.getElementById('stage-title')!;
+    const stageCount = document.getElementById('stage-count')!;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const NS = 'http://www.w3.org/2000/svg';
+    const ORDER = ['india', 'other', 'independent', 'nominated', 'vacant', 'nda'];
+    let flying: { dot: SVGCircleElement; seat: SVGCircleElement }[] = [];
+
+    // Same layout rule as the chambers, so the committee reads as a small chamber of its own.
+    function arc(n: number, w: number) {
+      const rows = n <= 12 ? 1 : n <= 34 ? 2 : 3;
+      const R = w / 2 - 14, inner = rows === 1 ? R : R * 0.55;
+      const radii = rows === 1 ? [R] : Array.from({ length: rows }, (_, i) => inner + ((R - inner) * i) / (rows - 1));
+      const tot = radii.reduce((a, r) => a + r, 0);
+      const counts = radii.map((r) => Math.max(1, Math.round((n * r) / tot)));
+      let d = n - counts.reduce((a, b) => a + b, 0);
+      for (let i = rows - 1; d !== 0; i = (i - 1 + rows) % rows) { if (d < 0 && counts[i] <= 1) continue; counts[i] += Math.sign(d); d -= Math.sign(d); }
+      const pts: { x: number; y: number; a: number }[] = [];
+      radii.forEach((r, i) => { for (let j = 0; j < counts[i]; j++) { const a = counts[i] === 1 ? Math.PI / 2 : Math.PI - (Math.PI * j) / (counts[i] - 1); pts.push({ x: w / 2 + r * Math.cos(a), y: R + 10 - r * Math.sin(a), a }); } });
+      pts.sort((p, q) => q.a - p.a);
+      const gap = Math.min(...radii.map((r, i) => (counts[i] > 1 ? (Math.PI * r) / (counts[i] - 1) : R)));
+      return { pts, height: R + 22, dot: Math.max(5, Math.min(13, gap * 0.4, rows > 1 ? ((R - inner) / (rows - 1)) * 0.4 : 13)) };
+    }
+
+    function clear(animate = true) {
       for (const h of hemis) h.classList.remove('has-selection');
       for (const c of root!.querySelectorAll('circle.raised')) c.classList.remove('raised', 'chair');
+      const back = flying;
+      flying = [];
+      const box = root!.getBoundingClientRect();
+      for (const { dot, seat } of back) {
+        const r = seat.getBoundingClientRect();
+        const x = r.left + r.width / 2 - box.left, y = r.top + r.height / 2 - box.top;
+        if (!animate || reduce) { dot.remove(); seat.classList.remove('lifted'); continue; }
+        const a = dot.animate([{ transform: dot.style.transform }, { transform: `translate(${x}px, ${y}px) scale(${r.width / 2 / Number(dot.getAttribute('r'))})` }], { duration: 520, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' });
+        a.onfinish = () => { dot.remove(); seat.classList.remove('lifted'); };
+      }
+      stageBox.innerHTML = '';
+      stage.hidden = true;
       panel.hidden = true;
     }
 
+
+    // Members lift out of their seats and regroup as a small chamber of their own, keeping party colours.
+    function fly(c: C) {
+      stage.hidden = false;
+      stageTitle.textContent = c.name;
+      stageCount.textContent = c.total ? `${c.gov} of ${c.total} party seats are from the governing NDA` : '';
+      const seated = c.members
+        .map((m) => ({ m, el: m.seat ? root!.querySelector<SVGCircleElement>(`circle[data-seat="${m.seat}"]`) : null }))
+        .filter((x) => x.el) as { m: Member; el: SVGCircleElement }[];
+      const off = c.members.filter((m) => !m.seat || !root!.querySelector(`circle[data-seat="${m.seat}"]`));
+      // Seat order mirrors the chamber (opposition left, NDA right); the chair takes the top of the arc.
+      seated.sort((a, b) => ORDER.indexOf(a.el.dataset.coalition!) - ORDER.indexOf(b.el.dataset.coalition!) || (a.el.dataset.party! < b.el.dataset.party! ? -1 : 1));
+      const n = seated.length + off.length;
+      const full = stageBox.clientWidth;
+      const w = Math.min(full, 150 + n * 16);
+      const { pts: raw, height, dot } = arc(Math.max(n, 1), w);
+      const pts = raw.map((p) => ({ ...p, x: p.x + (full - w) / 2 }));
+      stageBox.style.height = `${height + (off.length ? 34 : 0)}px`;
+      const mid = Math.floor((n - 1) / 2);
+      const slots = pts.map((_, i) => i);
+      const chairIdx = seated.findIndex((x) => x.m.role === 'chair');
+      // Place the chair in the middle slot and everyone else around it in chamber order.
+      const order = seated.filter((_, i) => i !== chairIdx);
+      const assigned: { item: { m: Member; el?: SVGCircleElement }; slot: number }[] = [];
+      const free = slots.filter((i) => i !== mid);
+      if (chairIdx >= 0) assigned.push({ item: seated[chairIdx], slot: mid });
+      else free.unshift(mid), free.sort((a, b) => a - b);
+      const items: { m: Member; el?: SVGCircleElement }[] = [...order, ...off.map((m) => ({ m }))];
+      items.forEach((it, i) => assigned.push({ item: it, slot: free[i] }));
+
+      const box = root!.getBoundingClientRect();
+      const sb = stageBox.getBoundingClientRect();
+      let k = 0;
+      for (const { item, slot } of assigned) {
+        const p = pts[slot];
+        const tx = sb.left - box.left + p.x, ty = sb.top - box.top + p.y;
+        if (!item.el) {
+          const tag = document.createElement('div');
+          tag.className = `stage-off${item.m.political ? ' political' : ''}`;
+          tag.textContent = item.m.label || 'Member';
+          tag.style.left = `${p.x}px`; tag.style.top = `${p.y}px`;
+          stageBox.appendChild(tag);
+          setTimeout(() => tag.classList.add('in'), reduce ? 0 : 500 + k * 25);
+          continue;
+        }
+        const seat = item.el;
+        const r = seat.getBoundingClientRect();
+        const sx = r.left + r.width / 2 - box.left, sy = r.top + r.height / 2 - box.top;
+        const d = document.createElementNS(NS, 'circle');
+        d.setAttribute('r', String(dot));
+        d.setAttribute('fill', seat.getAttribute('fill') ?? '#a79e92');
+        d.setAttribute('stroke', item.m.role === 'chair' ? '#2b241f' : 'rgba(43,36,31,.35)');
+        d.setAttribute('stroke-width', item.m.role === 'chair' ? '2.5' : '1');
+        const t = seat.querySelector('title');
+        if (t) { const tt = document.createElementNS(NS, 'title'); tt.textContent = t.textContent; d.appendChild(tt); }
+        const s0 = r.width / 2 / dot;
+        const end = `translate(${tx}px, ${ty}px) scale(1)`;
+        d.style.transform = end;
+        flight.appendChild(d);
+        seat.classList.add('lifted');
+        flying.push({ dot: d, seat });
+        if (!reduce) {
+          // Rise straight up out of the seat first, then arc over to the committee's own chamber.
+          const lift = Math.max(24, Math.min(70, (sy - ty) * 0.25));
+          d.animate([
+            { transform: `translate(${sx}px, ${sy}px) scale(${s0})` },
+            { transform: `translate(${sx}px, ${sy - lift}px) scale(${s0 * 1.6})`, offset: 0.3 },
+            { transform: `translate(${(sx + tx) / 2}px, ${Math.min(sy - lift, ty) - 30}px) scale(1.1)`, offset: 0.7 },
+            { transform: end },
+          ], { duration: 1100, delay: Math.min(k * 22, 700), easing: 'cubic-bezier(.3,.7,.2,1)', fill: 'backwards' });
+        }
+        k++;
+      }
+    }
+
+    // Keep the committee in place if the window is resized.
+    let rt = 0;
+    addEventListener('resize', () => { clearTimeout(rt); rt = window.setTimeout(() => { if (select.value) { clear(false); show(select.value, false); } }, 200); });
+
     function show(id: string, updateUrl = true) {
       const c = byId.get(id);
-      clear();
-      if (!c) { if (updateUrl) history.replaceState(null, '', location.pathname); return; }
+      clear(false);
+      if (!c) { clear(); if (updateUrl) history.replaceState(null, '', location.pathname); return; }
       const seats = c.members.filter((m) => m.seat);
-      let delay = 0;
-      for (const m of seats) {
-        const el = root!.querySelector<SVGCircleElement>(`circle[data-seat="${m.seat}"]`);
-        if (!el) continue;
-        el.style.transitionDelay = `${Math.min(delay, 900)}ms`;
-        delay += 18;
-        requestAnimationFrame(() => el.classList.add('raised'));
-        if (m.role === 'chair') el.classList.add('chair');
-      }
-      for (const h of hemis) { h.classList.add('has-selection'); h.classList.toggle('many', seats.length > 15); }
+      for (const h of hemis) h.classList.add('has-selection');
+      fly(c);
       const off = c.members.filter((m) => !m.seat);
       const lsN = c.members.filter((m) => m.house === 'ls').length, rsN = c.members.filter((m) => m.house === 'rs').length;
       const totalSplit = c.split.reduce((a, s) => a + s.count, 0);
@@ -148,7 +276,7 @@ const clientCommittees = committees.map((c) => {
       let html = `<p class="kicker">${esc(c.group)}</p><h2 style="margin-top:0">${esc(c.name)}</h2>`;
       if (c.summary) html += `<p>${esc(c.summary)}</p>`;
       if (c.selects) html += `<p>Selects: <strong>${esc(c.selects)}</strong></p>`;
-      html += `<p>${c.members.length} members${lsN ? `, ${lsN} from the Lok Sabha` : ''}${rsN ? `, ${rsN} from the Rajya Sabha` : ''}${off.length ? `, ${off.length} from outside Parliament or not fixed by law` : ''}. Raised seats show where each member sits; the outlined seat is the chair.</p>`;
+      html += `<p>${c.members.length} members${lsN ? `, ${lsN} from the Lok Sabha` : ''}${rsN ? `, ${rsN} from the Rajya Sabha` : ''}${off.length ? `, ${off.length} from outside Parliament or not fixed by law` : ''}. Each member has left an empty ring at their seat in the chamber below; the chair sits at the top of the arc.</p>`;
       if (c.total) html += `<p><strong>${c.gov} of ${c.total}</strong> members with a party seat are from the governing NDA.</p>`;
       html += `<div class="split-bar" role="img" aria-label="Party split">${c.split.map((s) => `<span title="${esc(s.label)}: ${s.count}" class="${s.color.endsWith('00') ? 'hollow' : ''}" style="width:${(100 * s.count) / totalSplit}%;${s.color.endsWith('00') ? '' : `background:${s.color}`}"></span>`).join('')}</div>`;
       html += `<ul class="legend">${c.split.map((s) => `<li><span class="swatch${s.color.endsWith('00') ? ' neutral' : ''}" style="${s.color.endsWith('00') ? '' : `background:${s.color}`}"></span>${esc(s.label)} ${s.count}</li>`).join('')}</ul>`;
