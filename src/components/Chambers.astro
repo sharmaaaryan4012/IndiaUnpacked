@@ -20,7 +20,7 @@ const clientCommittees = committees.map((c) => {
   return {
     id: c.id, name: c.name, group: c.group, constitutedOn: fmt(c.constitutedOn), servicedBy: c.servicedBy ?? '',
     source: c.source ?? '', statutory: !!c.statutory, selects: c.selects ?? '', summary: c.summary ?? '',
-    members: c.members.map((m) => ({ seat: m.seat, house: m.house, role: m.role, label: m.label ?? '', political: m.political ?? true })),
+    members: c.members.map((m) => ({ seat: m.seat, house: m.house, role: m.role, label: m.label ?? '', political: m.political ?? true, office: m.office ?? '' })),
     split: committeeSplit(c), gov: share.gov, total: share.total,
     cites: (c.citation ?? []).map((x) => ({ url: x.url, detail: x.detail })),
   };
@@ -126,10 +126,18 @@ const clientCommittees = committees.map((c) => {
   .stage-off { position: absolute; transform: translate(-50%, -50%); font-size: 0.72rem; line-height: 1.15; text-align: center; max-width: 120px; padding: 3px 6px; border: 1.5px solid var(--ink-2); border-radius: 2px; background: var(--paper); color: var(--ink); opacity: 0; transition: opacity 400ms ease; }
   .stage-off.in { opacity: 1; }
   .stage-off.political { border-style: dashed; }
+  a.stage-off { text-decoration: none; pointer-events: auto; cursor: pointer; }
+  a.stage-off:hover { border-color: var(--red-sandstone); }
+  .stage-off span { display: block; margin-top: 2px; font-size: 0.66rem; color: var(--navy); }
+  .stage-tag { position: absolute; transform: translateX(-50%); font-size: 0.7rem; line-height: 1.2; text-align: center; max-width: 110px; color: var(--ink); opacity: 0; transition: opacity 400ms ease; text-decoration: none; }
+  .stage-tag.in { opacity: 1; }
+  a.stage-tag:hover { color: var(--red-sandstone); }
+  .stage-tag em { display: block; font-style: normal; font-family: var(--font-mono); font-size: 0.62rem; color: var(--muted); }
+  .flight circle { pointer-events: auto; cursor: pointer; }
 </style>
 
 <script>
-  type Member = { seat: string | null; house: string; role: string; label: string; political: boolean };
+  type Member = { seat: string | null; house: string; role: string; label: string; political: boolean; office: string };
   type C = { id: string; name: string; group: string; constitutedOn: string; servicedBy: string; source: string; statutory: boolean; selects: string; summary: string; members: Member[]; split: { label: string; color: string; count: number }[]; gov: number; total: number; cites: { url: string; detail: string }[] };
   const root = document.querySelector<HTMLElement>('[data-chambers]');
   const dataEl = document.getElementById('committee-data');
@@ -216,6 +224,8 @@ const clientCommittees = committees.map((c) => {
       const items: { m: Member; el?: SVGCircleElement }[] = [...order, ...off.map((m) => ({ m }))];
       items.forEach((it, i) => assigned.push({ item: it, slot: free[i] }));
 
+      const labelAll = n <= 8;
+      stageBox.style.height = `${height + (off.length ? 34 : 0) + 40}px`;
       const box = root!.getBoundingClientRect();
       const sb = stageBox.getBoundingClientRect();
       let k = 0;
@@ -223,15 +233,30 @@ const clientCommittees = committees.map((c) => {
         const p = pts[slot];
         const tx = sb.left - box.left + p.x, ty = sb.top - box.top + p.y;
         if (!item.el) {
-          const tag = document.createElement('div');
+          // Members who are not MPs (the CJI, a minister the PM picks): link through to who chooses them.
+          const tag = document.createElement(item.m.office ? 'a' : 'div');
           tag.className = `stage-off${item.m.political ? ' political' : ''}`;
-          tag.textContent = item.m.label || 'Member';
+          if (item.m.office) {
+            (tag as HTMLAnchorElement).href = `/offices/${item.m.office}/`;
+            tag.innerHTML = `${esc(item.m.label || 'Member')}<span>Who picks this post?</span>`;
+          } else tag.textContent = item.m.label || 'Member';
           tag.style.left = `${p.x}px`; tag.style.top = `${p.y}px`;
           stageBox.appendChild(tag);
           setTimeout(() => tag.classList.add('in'), reduce ? 0 : 500 + k * 25);
           continue;
         }
         const seat = item.el;
+        const desig = item.m.label || (item.m.role === 'chair' ? 'Chairperson' : 'Member');
+        const showTag = labelAll || item.m.role === 'chair';
+        if (showTag) {
+          const tag = document.createElement(item.m.office ? 'a' : 'span');
+          tag.className = 'stage-tag';
+          if (item.m.office) (tag as HTMLAnchorElement).href = `/offices/${item.m.office}/`;
+          tag.innerHTML = `${esc(desig)}<em>${esc(seat.dataset.party ?? '')}</em>`;
+          tag.style.left = `${p.x}px`; tag.style.top = `${p.y + dot + 4}px`;
+          stageBox.appendChild(tag);
+          setTimeout(() => tag.classList.add('in'), reduce ? 0 : 900 + k * 25);
+        }
         const r = seat.getBoundingClientRect();
         const sx = r.left + r.width / 2 - box.left, sy = r.top + r.height / 2 - box.top;
         const d = document.createElementNS(NS, 'circle');
@@ -239,6 +264,8 @@ const clientCommittees = committees.map((c) => {
         d.setAttribute('fill', seat.getAttribute('fill') ?? '#8a929b');
         d.setAttribute('stroke', item.m.role === 'chair' ? '#eee7db' : 'rgba(0,0,0,.45)');
         d.setAttribute('stroke-width', item.m.role === 'chair' ? '2.5' : '1');
+        d.dataset.seat = seat.dataset.seat!;
+        d.dataset.desig = desig;
         const t = seat.querySelector('title');
         if (t) { const tt = document.createElementNS(NS, 'title'); tt.textContent = t.textContent; d.appendChild(tt); }
         const s0 = r.width / 2 / dot;
@@ -283,7 +310,7 @@ const clientCommittees = committees.map((c) => {
       if (c.total) html += `<p><strong>${c.gov} of ${c.total}</strong> members with a party seat are from the governing NDA.</p>`;
       html += `<div class="split-bar" role="img" aria-label="Party split">${c.split.map((s) => `<span title="${esc(s.label)}: ${s.count}" class="${s.color.endsWith('00') ? 'hollow' : ''}" style="width:${(100 * s.count) / totalSplit}%;${s.color.endsWith('00') ? '' : `background:${s.color}`}"></span>`).join('')}</div>`;
       html += `<ul class="legend">${c.split.map((s) => `<li><span class="swatch${s.color.endsWith('00') ? ' neutral' : ''}" style="${s.color.endsWith('00') ? '' : `background:${s.color}`}"></span>${esc(s.label)} ${s.count}</li>`).join('')}</ul>`;
-      if (off.length) html += `<h3>Members who do not sit in either House, or whose seat is not fixed</h3><ul class="off-chamber">${off.map((m) => `<li class="${m.political ? 'political' : ''}">${esc(m.label || 'Member')}</li>`).join('')}</ul><p class="small muted">Non-political offices such as the Chief Justice of India are drawn without party colour.</p>`;
+      if (off.length) html += `<h3>Members who do not sit in either House, or whose seat is not fixed</h3><ul class="off-chamber">${off.map((m) => `<li class="${m.political ? 'political' : ''}">${m.office ? `<a href="/offices/${m.office}/">${esc(m.label || 'Member')}</a>` : esc(m.label || 'Member')}</li>`).join('')}</ul><p class="small muted">Non-political offices such as the Chief Justice of India are drawn without party colour.</p>`;
       if (chair && !chair.seat && chair.label) html += `<p class="small">Chair: ${esc(chair.label)}</p>`;
       const meta = [c.constitutedOn && `Constituted ${esc(c.constitutedOn)}`, c.servicedBy && `serviced by the ${esc(c.servicedBy)}`].filter(Boolean).join(', ');
       if (meta) html += `<p class="asof">${meta}. <a href="${esc(c.source)}">Official roster</a></p>`;
@@ -299,8 +326,10 @@ const clientCommittees = committees.map((c) => {
     root.addEventListener('click', (e) => {
       const c = (e.target as Element).closest('circle[data-seat]') as SVGCircleElement | null;
       if (!c) { tip.hidden = true; return; }
+      const seatEl = c.dataset.desig ? root!.querySelector<SVGCircleElement>(`.hemi circle[data-seat="${c.dataset.seat}"]`) : null;
       const b = root!.getBoundingClientRect(), r = c.getBoundingClientRect();
-      tip.textContent = c.querySelector('title')?.textContent ?? '';
+      const base = (seatEl ?? c).querySelector('title')?.textContent ?? '';
+      tip.textContent = c.dataset.desig ? `${c.dataset.desig} · ${base}` : base;
       tip.style.left = `${Math.min(Math.max(r.left + r.width / 2 - b.left, 130), b.width - 130)}px`;
       tip.style.top = `${r.top - b.top}px`;
       tip.hidden = false;

@@ -36,7 +36,7 @@ const ld = {
     </div>
   </section>
   <div class="wrap">
-  <p class="vista-note small muted">{vista.note}</p>
+  <p class="vista-note small muted">{vista.note} {vista.ministryNote}</p>
 
   <div class="story" id="story">
     <section class="step" data-step>
@@ -197,6 +197,10 @@ const ld = {
   .vista-card h2 { margin: 0 0 8px; font-size: 1.6rem; }
   .vista-card p { font-size: 0.98rem; }
   .vista-card .links { display: flex; flex-direction: column; gap: 6px; }
+  .vista-card .ministries { list-style: none; padding: 0; margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .vista-card .ministries a { display: inline-block; font-size: 0.82rem; padding: 6px 10px; border: 1px solid var(--line-strong); border-radius: 999px; text-decoration: none; color: var(--ink); }
+  .vista-card .ministries a:hover { border-color: var(--red-sandstone); }
+  .vista-card { max-height: calc(100% - 64px); overflow: auto; }
   .vista-card .links a { font-size: 0.95rem; padding: 4px 0; }
   .hero-copy { transition: opacity 400ms ease; }
   .hero.focused .hero-copy { opacity: 0; }
@@ -209,7 +213,7 @@ const ld = {
 
 <script>
   import { mountVista } from '../scripts/vista';
-  type L = { id: string; title: string; kicker: string; body: string; links: { label: string; href: string }[] };
+  type L = { id: string; title: string; kicker: string; body: string; links: { label: string; href: string }[]; ministries?: [string, string][] };
   const landmarks = JSON.parse(document.getElementById('vista-data')!.textContent!) as L[];
   const card = document.getElementById('vista-card')!;
   const body = document.getElementById('vista-card-body')!;
@@ -224,7 +228,8 @@ const ld = {
         const l = landmarks.find((x) => x.id === id);
         document.querySelector('.hero')!.classList.toggle('focused', !!l);
         if (!l) { card.hidden = true; return; }
-        body.innerHTML = `<p class="kicker">${esc(l.kicker)}</p><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p><div class="links">${l.links.map((k) => `<a href="${k.href}">${esc(k.label)}</a>`).join('')}</div>`;
+        const min = l.ministries?.length ? `<ul class="ministries">${l.ministries.map(([m, c]) => `<li><a href="/parliament/?committee=${c}">${esc(m)}</a></li>`).join('')}</ul><p class="small muted">Each link opens the committee that examines that ministry.</p>` : '';
+        body.innerHTML = `<p class="kicker">${esc(l.kicker)}</p><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${min}<div class="links">${l.links.map((k) => `<a href="${k.href}">${esc(k.label)}</a>`).join('')}</div>`;
         card.hidden = false;
       },
     });

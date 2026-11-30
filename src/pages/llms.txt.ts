@@ -20,7 +20,7 @@ Current strength (from the Lok Sabha and Rajya Sabha Secretariats, fetched ${hou
 - [Committees](${u('/committees/')}): every parliamentary committee and statutory selection panel with its party split
 - [States and union territories](${u('/states/')}): seats, legislatures and appointment chains
 - [Delimitation](${u('/delimitation/')}): the Commission proposed by the Delimitation (Second) Bill, 2026, state by state
-- [Jargon buster](${u('/glossary/')}): plain-English meanings with the Article behind each
+- [Glossary](${u('/glossary/')}): plain-English meanings with the Article behind each
 - [Sources](${u('/sources/')}) and [Method](${u('/about/')})
 
 ## Offices

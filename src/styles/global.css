@@ -31,6 +31,8 @@ body {
   color: var(--ink);
   font: 17px/1.55 var(--font-sans);
   overflow-x: hidden;
+  /* Manrope's contextual alternates turn '(c)' into a copyright sign, which breaks citations like s. 4A(1)(c). */
+  font-feature-settings: 'calt' 0;
 }
 img, svg { max-width: 100%; }
 h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; line-height: 1.08; letter-spacing: -0.02em; color: var(--ink); }

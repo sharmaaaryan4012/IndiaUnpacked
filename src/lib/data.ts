@@ -163,7 +163,7 @@ export function incomingVerb(e: GEdge): string {
 }
 
 // ---------- Committees ----------
-export interface CommitteeMember { seat: string | null; house: 'ls' | 'rs' | 'off'; role: 'chair' | 'member'; label?: string; political?: boolean }
+export interface CommitteeMember { seat: string | null; house: 'ls' | 'rs' | 'off'; role: 'chair' | 'member'; label?: string; political?: boolean; office?: string }
 export interface Committee {
   id: string; name: string; type: string; group: string; servicedBy?: string; constitutedOn?: string | null;
   source?: string; members: CommitteeMember[]; statutory?: boolean; selects?: string; citation?: Citation[]; summary?: string;
@@ -187,12 +187,12 @@ const statutory: Committee[] = nodes
     const members: CommitteeMember[] = ins.map((e) => {
       const src = nodeById(e.from)!;
       if (e.type === 'nominates') {
-        return { seat: null, house: 'off', role: 'member', label: 'Union Cabinet Minister chosen by the PM', political: true };
+        return { seat: null, house: 'off', role: 'member', label: 'Union Cabinet Minister chosen by the PM', political: true, office: 'council-of-ministers' };
       }
       const seat = src.seat ?? null;
       return {
         seat, house: seat ? (seat.startsWith('ls') ? 'ls' : 'rs') : 'off',
-        role: e.role === 'Chair' ? 'chair' : 'member', label: src.title, political: !!src.political,
+        role: e.role === 'Chair' ? 'chair' : 'member', label: src.title, political: !!src.political, office: src.id,
       };
     });
     const out = edges.find((e) => e.from === n.id && e.type === 'selects');

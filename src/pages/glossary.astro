@@ -3,12 +3,12 @@ import Base from '../layouts/Base.astro';
 import glossary from '../../data/curated/glossary.json';
 const terms = [...glossary.terms].sort((a, b) => a.term.localeCompare(b.term));
 const ld = {
-  '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'India Unpacked jargon buster',
+  '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'India Unpacked glossary',
   hasDefinedTerm: terms.map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.short })),
 };
 ---
-<Base title="Jargon buster" description="Plain-English meanings of the terms on India Unpacked: collegium, LoP, NDA, INDIA bloc, delimitation, special majority and more, each with the Article behind it." jsonLd={ld}>
-  <p class="kicker">Jargon buster</p>
+<Base title="Glossary" description="Plain-English meanings of the terms on India Unpacked: collegium, LoP, NDA, INDIA bloc, delimitation, special majority and more, each with the Article behind it." jsonLd={ld}>
+  <p class="kicker">Glossary</p>
   <h1>Every term, in one line</h1>
   <p class="lede">The words you will meet on this site, with the Article or law behind each. Tap a letter to jump.</p>
   <nav class="az" aria-label="Terms">{terms.map((t) => <a href={`#${t.id}`}>{t.term}</a>)}</nav>

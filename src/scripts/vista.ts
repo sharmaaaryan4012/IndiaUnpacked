@@ -118,6 +118,19 @@ function supremeCourt() {
   }
   return g;
 }
+function kartavyaBhavan(wings: number) {
+  // The new common secretariat blocks: long sandstone-clad offices around green courtyards.
+  const g = new THREE.Group();
+  const m = mat(0xd9c2a0, 0.7), red = mat(C.red), glass = mat(0x2c5f63, 0.3, 0x0b2a2c);
+  for (let i = 0; i < wings; i++) {
+    const x = (i - (wings - 1) / 2) * 13;
+    g.add(box(12, 0.5, 9, red, x, 0, 0));
+    g.add(box(11, 3.6, 2.2, m, x, 0.5, -3.2), box(11, 3.6, 2.2, m, x, 0.5, 3.2));
+    g.add(box(2.2, 3.6, 4.2, m, x - 4.4, 0.5, 0), box(2.2, 3.6, 4.2, m, x + 4.4, 0.5, 0));
+    g.add(box(11.2, 0.5, 2.3, glass, x, 3.4, -3.2), box(11.2, 0.5, 2.3, glass, x, 3.4, 3.2));
+  }
+  return g;
+}
 function sevaTeerth() {
   const g = new THREE.Group();
   const m = mat(C.modern, 0.5), glass = mat(0x2c5f63, 0.3, 0x0b2a2c);
@@ -127,17 +140,24 @@ function sevaTeerth() {
   return g;
 }
 function marker() {
+  // The PM's residence as a walled, wooded estate with a flag: recognisable as a compound, with no building layout shown.
   const g = new THREE.Group();
-  const m = new THREE.MeshStandardMaterial({ color: C.gold, emissive: 0x6b3d00, roughness: 0.4 });
-  const cone = new THREE.Mesh(new THREE.ConeGeometry(1.1, 3, 16), m);
-  cone.rotation.x = Math.PI; cone.position.y = 2.6;
-  const ball = new THREE.Mesh(new THREE.SphereGeometry(1.2, 16, 12), m);
-  ball.position.y = 4.6;
-  g.add(cone, ball);
-  const ring = new THREE.Mesh(new THREE.RingGeometry(1.8, 2.3, 32), new THREE.MeshBasicMaterial({ color: C.gold, transparent: true, opacity: 0.5, side: THREE.DoubleSide }));
-  ring.rotation.x = -Math.PI / 2; ring.position.y = 0.05;
-  g.add(ring);
-  g.userData.ring = ring;
+  const lawn = new THREE.Mesh(new THREE.BoxGeometry(18, 0.3, 14), mat(C.lawn, 1));
+  lawn.position.y = 0.15; lawn.receiveShadow = true; g.add(lawn);
+  const wall = mat(C.sand);
+  g.add(box(18.6, 1.1, 0.4, wall, 0, 0, -7.1), box(18.6, 1.1, 0.4, wall, 0, 0, 7.1));
+  g.add(box(0.4, 1.1, 14.2, wall, -9.1, 0, 0), box(0.4, 1.1, 14.2, wall, 9.1, 0, 0));
+  g.add(box(3, 1.6, 0.6, mat(C.red), 0, 0, 7.1)); // gate
+  const leaf = mat(C.tree);
+  const spots = [[-6, -4], [-3, -5], [1, -4.5], [5, -5], [6.5, -1], [-6.5, 0], [-5, 4], [4.5, 3.5], [7, 4.5], [-1.5, 3], [2, 0.5], [-3, -1]];
+  for (const [x, z] of spots) {
+    const t = new THREE.Mesh(new THREE.ConeGeometry(1.1, 3.2, 7), leaf);
+    t.position.set(x, 1.9, z); t.castShadow = true; g.add(t);
+  }
+  g.add(cyl(0.08, 0.08, 6, mat(0xd8d2c6, 0.4), 6, 0, 0.3, 0));
+  const flag = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 1.2), new THREE.MeshStandardMaterial({ color: C.gold, side: THREE.DoubleSide, roughness: 0.6 }));
+  flag.position.set(0.95, 5.6, 0); g.add(flag);
+  g.userData.flag = flag;
   return g;
 }
 
@@ -215,6 +235,8 @@ export function mountVista(o: VistaOptions) {
     'new-parliament': place(newParliament(), 'new-parliament', -24, -32),
     'samvidhan-sadan': place(samvidhanSadan(), 'samvidhan-sadan', -42, -38),
     'seva-teerth': place(sevaTeerth(), 'seva-teerth', -46, 30),
+    'kartavya-bhavan-3': place(kartavyaBhavan(1), 'kartavya-bhavan-3', -18, 24),
+    'kartavya-bhavan-1-2': place(kartavyaBhavan(2), 'kartavya-bhavan-1-2', 4, 24),
     'india-gate': place(indiaGate(), 'india-gate', 46, 0, Math.PI / 2),
     'supreme-court': place(supremeCourt(), 'supreme-court', 62, 30),
     'pm-residence': place(marker(), 'pm-residence', -86, 46),
@@ -325,8 +347,8 @@ export function mountVista(o: VistaOptions) {
       const off = home.pos.clone().sub(home.target).applyAxisAngle(new THREE.Vector3(0, 1, 0), a);
       camera.position.copy(home.target).add(off);
     }
-    const ring = builds['pm-residence'].userData.ring as THREE.Mesh | undefined;
-    if (ring && !reduce) { const s = 1 + 0.25 * Math.sin(now / 500); ring.scale.set(s, s, s); }
+    const flag = builds['pm-residence'].userData.flag as THREE.Mesh | undefined;
+    if (flag && !reduce) flag.rotation.y = 0.25 * Math.sin(now / 700);
     controls.update();
     renderer.render(scene, camera);
     const w = o.canvas.clientWidth, h = o.canvas.clientHeight;

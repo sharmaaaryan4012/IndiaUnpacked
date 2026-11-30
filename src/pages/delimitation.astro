@@ -144,7 +144,7 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
     const s = data.states.find((x) => x.slug === slug);
     if (!s) return;
     const now = data.states.reduce((a, x) => a + x.ls, 0), nu = data.states.reduce((a, x) => a + x.lsProposed, 0);
-    const pct = (a: number, b: number) => `${((100 * a) / b).toFixed(2)}%`;
+    const pct = (a: number, b: number) => `${((100 * a) / b).toFixed(1)}%`;
     q('[data-t="now"]').textContent = String(s.ls);
     q('[data-t="new"]').textContent = String(s.lsProposed);
     q('[data-t="pop"]').textContent = s.lsByPopulation == null ? 'n/a' : String(s.lsByPopulation);
