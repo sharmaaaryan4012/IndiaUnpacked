@@ -1,46 +1,242 @@
 ---
 import Base from '../layouts/Base.astro';
-import AppointmentGraph from '../components/AppointmentGraph.astro';
-import { SITE, nodes, graph, lokSabha, rajyaSabha, coalitionCounts, coalitions, houseMeta } from '../lib/data';
+import Hemicycle from '../components/Hemicycle.astro';
+import { SITE, lokSabha, coalitionCounts, houseMeta, committees } from '../lib/data';
+import vista from '../../data/curated/vista.json';
 
 const ls = coalitionCounts(lokSabha);
-const rs = coalitionCounts(rajyaSabha);
-const get = (arr: { coalition: string; count: number }[], c: string) => arr.find((x) => x.coalition === c)?.count ?? 0;
-const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const n = (c: string) => ls.find((x) => x.coalition === c)?.count ?? 0;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'Dataset', name: 'India Unpacked: appointments, seats and committees',
+  description: SITE.description, creator: { '@type': 'Person', name: SITE.author, url: SITE.portfolio },
+  isAccessibleForFree: true, inLanguage: 'en-IN', spatialCoverage: 'India', dateModified: houseMeta.ls.fetchedOn,
+};
 ---
-<Base title={SITE.name} description={SITE.description}>
-  <p class="kicker">Who appoints whom</p>
-  <h1>The chain of choice behind India's institutions</h1>
-  <p class="lede">Every arrow on this page is a rule from the Constitution or an Act of Parliament. Pick an office and follow it back to the voters: who elects, who selects, who formally appoints on whose advice, and who can remove.</p>
+<Base title={SITE.name} description={SITE.description} jsonLd={ld} full>
+  <section class="hero" aria-label="Central Vista, New Delhi, in 3D">
+    <div class="hero-copy">
+      <p class="kicker">India Unpacked</p>
+      <h1>Who actually<br />picks who runs India?</h1>
+      <p class="lede">Spin Raisina Hill. Tap a building. Every chain of power here is drawn from the Constitution and the law, seat by seat.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#story">Start the story</a>
+        <a class="btn" href="/parliament/">Jump to Parliament</a>
+      </div>
+    </div>
+    <div class="scene">
+    <canvas id="vista" aria-hidden="true"></canvas>
+    <div class="vista-labels" id="vista-labels"></div>
+    <aside class="vista-card" id="vista-card" hidden aria-live="polite">
+      <button type="button" class="close" id="vista-close" aria-label="Back to the full view">Close</button>
+      <div id="vista-card-body"></div>
+    </aside>
+    <p class="hero-hint mono">Drag to orbit · scroll to zoom · tap a building</p>
+    <noscript><p class="nojs">The 3D view needs JavaScript. Every landmark is also listed below.</p></noscript>
+    </div>
+  </section>
+  <div class="wrap">
+  <p class="vista-note small muted">{vista.note}</p>
 
-  <ul class="facts">
-    <li><span class="big">{get(ls, 'nda')} of 543</span> Lok Sabha seats held by the NDA <span class="muted">({get(ls, 'india')} INDIA, {get(ls, 'vacant')} vacant)</span></li>
-    <li><span class="big">{get(rs, 'nda')} of 245</span> Rajya Sabha seats held by the NDA <span class="muted">({get(rs, 'india')} INDIA, {get(rs, 'nominated')} nominated without party)</span></li>
-    <li><span class="big">2 of 3</span> members of the panel that selects the Chief Election Commissioner come from the governing side</li>
-  </ul>
-  <p class="asof">Seat counts from the Lok Sabha and Rajya Sabha Secretariats, fetched {fmt(houseMeta.ls.fetchedOn)}. Coalitions are compiled from party announcements; see <a href="/sources/">Sources</a>.</p>
+  <div class="story" id="story">
+    <section class="step" data-step>
+      <p class="step-n mono">01 / The vote</p>
+      <div class="step-grid">
+        <div>
+          <h2>543 seats. One majority line.</h2>
+          <p>Every five years, voters in 543 constituencies each send one member to the Lok Sabha. Cross <span class="mono">272</span> and you form the government. Right now the NDA holds <strong class="count" data-to={n('nda')}>{n('nda')}</strong>.</p>
+          <p class="small muted">Lok Sabha Secretariat, fetched {houseMeta.ls.fetchedOn}. <a href="/parliament/">Every seat, by party</a></p>
+        </div>
+        <div class="fill"><Hemicycle seats={lokSabha} id="story-ls" label={`Lok Sabha: NDA ${n('nda')}, INDIA ${n('india')}, others and vacant seats`} stagger /></div>
+      </div>
+    </section>
 
-  <AppointmentGraph />
+    <section class="step" data-step>
+      <p class="step-n mono">02 / The majority picks the PM</p>
+      <div class="step-grid">
+        <div>
+          <h2>The President appoints. The majority decides.</h2>
+          <p>The President appoints as Prime Minister whoever commands the Lok Sabha (Art. 75). The PM then picks the ministers, and their advice binds the President (Art. 74). So most "appointed by the President" posts are really chosen one step upstream.</p>
+          <p><a href="/chain/#pm">Watch the PM's chain draw itself</a></p>
+        </div>
+        <ol class="flow mono" aria-label="Voters to Lok Sabha to Prime Minister to President">
+          <li>Voters</li><li>Lok Sabha</li><li>Prime Minister</li><li>Council of Ministers</li><li class="soft">President signs</li>
+        </ol>
+      </div>
+    </section>
 
-  <h2>Every office on the map</h2>
-  <div class="offices">
-    {graph.columns.map((c) => (
-      <section>
-        <h3>{c.label}</h3>
-        <ul class="card-list">
-          {nodes.filter((n) => n.col === c.id).sort((a, b) => a.row - b.row).map((n) => (
-            <li><a href={`/offices/${n.id}/`}>{n.title}{n.status === 'proposed' && <span class="meta">Proposed</span>}</a></li>
-          ))}
+    <section class="step" data-step>
+      <p class="step-n mono">03 / The panels</p>
+      <div class="step-grid">
+        <div>
+          <h2>Six watchdogs. One chair.</h2>
+          <p>The Prime Minister chairs the panels that pick the Chief Election Commissioner, the CBI Director, the Central Vigilance Commissioner, the Chief Information Commissioner, the Lokpal and the NHRC chair. Count who else sits on each and the maths changes.</p>
+          <p><a href="/committees/">See each panel's split</a></p>
+        </div>
+        <ul class="panels">
+          <li><a href="/parliament/?committee=stat-cec"><span class="mono big">2/3</span> CEC panel from the governing side</a></li>
+          <li><a href="/parliament/?committee=stat-cvc"><span class="mono big">2/3</span> CVC panel</a></li>
+          <li><a href="/parliament/?committee=stat-cic"><span class="mono big">2/3</span> CIC panel</a></li>
+          <li><a href="/parliament/?committee=stat-cbi"><span class="mono big">1/3</span> CBI panel, with the CJI</a></li>
         </ul>
-      </section>
-    ))}
+      </div>
+    </section>
+
+    <section class="step" data-step>
+      <p class="step-n mono">04 / Judges choose judges</p>
+      <div class="step-grid">
+        <div>
+          <h2>The one chain that skips the ballot.</h2>
+          <p>Supreme Court and High Court judges are picked by the collegium: the Chief Justice and the senior-most judges. The government can send a name back once. Removing a judge takes a special majority in both Houses.</p>
+          <p><a href="/chain/#sc-judges">Trace a Supreme Court judge</a></p>
+        </div>
+        <ol class="flow mono" aria-label="Collegium to President to judges">
+          <li>CJI + 4 senior judges</li><li class="soft">Government may return once</li><li class="soft">President signs</li><li>Supreme Court judge</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="step" data-step>
+      <p class="step-n mono">05 / Live: the map is being redrawn</p>
+      <div class="step-grid">
+        <div>
+          <h2><span class="count mono" data-from="543" data-to="824">824</span> seats, if the Bills pass.</h2>
+          <p>Introduced on 30 November 2026: every state's Lok Sabha seats up by half, each state's share frozen until 2051, and a three-member Commission to redraw the boundaries. Two of its three voting members trace to the Union government.</p>
+          <p><a href="/delimitation/">Pick your state</a></p>
+        </div>
+        <div class="bars" aria-hidden="true"><span style="--w:66%">543 now</span><span style="--w:100%">824 proposed</span></div>
+      </div>
+    </section>
   </div>
+
+  <section class="deeper">
+    <h2>Go deeper</h2>
+    <ol class="deeper-list">
+      <li><a href="/parliament/"><span class="mono">Parliament</span> Every seat, and committees that rise out of the chamber</a></li>
+      <li><a href="/chain/"><span class="mono">The chain</span> The full appointment graph, with a play button</a></li>
+      <li><a href="/committees/"><span class="mono">Committees</span> All {committees.length} committees and panels, by party split</a></li>
+      <li><a href="/states/"><span class="mono">States</span> 28 states, 8 union territories, 6 Legislative Councils</a></li>
+      <li><a href="/delimitation/"><span class="mono">Delimitation</span> Who would redraw your constituency</a></li>
+    </ol>
+    <h3 class="sr-only">Landmarks in the 3D view</h3>
+    <ul class="sr-only">{vista.landmarks.map((l) => <li>{l.title}: {l.body}</li>)}</ul>
+  </section>
+  </div>
+
+  <script type="application/json" id="vista-data" set:html={JSON.stringify(vista.landmarks)} />
 </Base>
 
 <style>
-  .facts { list-style: none; padding: 0; margin: 24px 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .facts li { padding: 14px 16px 14px 0; }
-  .facts li + li { border-left: 1px solid var(--line); padding-left: 16px; }
-  @media (max-width: 700px) { .facts li + li { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); } }
-  .big { display: block; font-family: var(--font-serif); font-size: 1.6rem; color: var(--ink); }
+  .hero { position: relative; height: calc(100svh - 65px); min-height: 520px; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .scene { position: absolute; inset: 0; }
+  #vista { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; }
+  .vista-labels { position: absolute; inset: 0; pointer-events: none; }
+  .hero-copy { position: absolute; left: var(--gutter); top: clamp(20px, 6vh, 64px); max-width: 470px; pointer-events: none; z-index: 2; }
+  .hero-copy h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); text-shadow: 0 2px 24px rgba(13, 17, 22, 0.9); }
+  .hero-copy .lede { color: var(--ink); text-shadow: 0 1px 12px rgba(13, 17, 22, 0.95); }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; pointer-events: auto; }
+  .hero-cta .btn { text-decoration: none; display: inline-flex; align-items: center; }
+  .hero-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
+  .vista-card { position: absolute; right: var(--gutter); bottom: 48px; width: min(380px, calc(100% - 2 * var(--gutter))); background: rgba(20, 26, 33, 0.96); border: 1px solid var(--line-strong); border-radius: 10px; padding: 18px 20px; z-index: 4; }
+  .vista-card .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted); font: 500 0.8rem var(--font-mono); padding: 10px; cursor: pointer; min-height: 44px; }
+  .vista-note { margin: 8px 0 0; }
+  .nojs { position: absolute; bottom: 60px; left: var(--gutter); }
+  @media (max-width: 700px) {
+    .hero { height: auto; min-height: 0; }
+    .hero-copy { position: relative; left: auto; top: auto; padding: 24px var(--gutter) 8px; }
+    .scene { position: relative; height: 62svh; min-height: 380px; }
+    .hero-copy h1 { font-size: 2.3rem; }
+    .hero-copy .lede { font-size: 1rem; }
+    .vista-card { bottom: 40px; left: var(--gutter); right: var(--gutter); width: auto; }
+  }
+
+  .story { margin-top: 40px; }
+  .step { padding-block: clamp(48px, 10vh, 120px); border-bottom: 1px solid var(--line); opacity: 0.25; transform: translateY(24px); transition: opacity 700ms ease, transform 700ms cubic-bezier(.2,.7,.2,1); }
+  .step.in { opacity: 1; transform: none; }
+  .step-n { color: var(--red-sandstone); font-size: 0.82rem; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .step h2 { margin-top: 0; font-size: clamp(1.9rem, 4.2vw, 3.1rem); }
+  .step-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+  @media (max-width: 820px) { .step-grid { grid-template-columns: 1fr; } }
+  .fill :global(circle) { opacity: 0; transition: opacity 240ms ease; transition-delay: calc(var(--i) * 2.2ms); }
+  .step.in .fill :global(circle) { opacity: 1; }
+  .flow { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0; }
+  .flow li { position: relative; padding: 14px 18px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--paper-2); color: var(--ink); opacity: 0; transform: translateX(-16px); transition: opacity 400ms ease, transform 400ms ease; }
+  .flow li + li { margin-top: 22px; }
+  .flow li + li::before { content: ''; position: absolute; left: 26px; top: -23px; width: 2px; height: 22px; background: var(--red-sandstone); }
+  .flow li.soft { color: var(--muted); border-style: dashed; }
+  .step.in .flow li { opacity: 1; transform: none; }
+  .step.in .flow li:nth-child(2) { transition-delay: 150ms; } .step.in .flow li:nth-child(3) { transition-delay: 300ms; }
+  .step.in .flow li:nth-child(4) { transition-delay: 450ms; } .step.in .flow li:nth-child(5) { transition-delay: 600ms; }
+  .panels { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .panels a { display: block; padding: 16px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--paper-2); color: var(--ink-2); text-decoration: none; min-height: 44px; }
+  .panels a:hover { border-color: var(--navy); }
+  .panels .big { display: block; font-size: 2rem; color: var(--red-sandstone); line-height: 1.1; }
+  .bars { display: flex; flex-direction: column; gap: 12px; }
+  .bars span { display: block; width: 0; padding: 12px 14px; border-radius: 6px; background: var(--paper-3); color: var(--ink); font: 500 0.9rem var(--font-mono); white-space: nowrap; transition: width 1200ms cubic-bezier(.2,.7,.2,1); }
+  .bars span + span { background: var(--red-sandstone); color: #1a0f08; }
+  .step.in .bars span { width: var(--w); }
+  .deeper { padding-block: 48px 0; }
+  .deeper-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+  .deeper-list a { display: flex; gap: 18px; align-items: baseline; padding: 18px 4px; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 1.1rem; }
+  .deeper-list a:hover { color: var(--navy); }
+  .deeper-list .mono { flex: 0 0 130px; color: var(--red-sandstone); font-size: 0.85rem; }
+  @media (max-width: 560px) { .deeper-list a { flex-direction: column; gap: 4px; } .deeper-list .mono { flex: none; } .panels { grid-template-columns: 1fr; } }
 </style>
+
+<style is:global>
+  .vista-card h2 { margin: 0 0 8px; font-size: 1.6rem; }
+  .vista-card p { font-size: 0.98rem; }
+  .vista-card .links { display: flex; flex-direction: column; gap: 6px; }
+  .vista-card .links a { font-size: 0.95rem; padding: 4px 0; }
+  .hero-copy { transition: opacity 400ms ease; }
+  .hero.focused .hero-copy { opacity: 0; }
+  .hero.focused .hero-copy .hero-cta { pointer-events: none; }
+  .vista-label { position: absolute; left: 0; top: 0; pointer-events: auto; background: rgba(13, 17, 22, 0.82); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; padding: 5px 11px; font: 600 0.78rem var(--font-sans); white-space: nowrap; cursor: pointer; transition: border-color 150ms, background 150ms; }
+  .vista-label .k { display: block; font: 500 0.62rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--red-sandstone); }
+  .vista-label:hover, .vista-label.on { border-color: var(--red-sandstone); background: rgba(40, 26, 16, 0.92); }
+  @media (max-width: 700px) { .vista-label { padding: 4px 8px; font-size: 0.7rem; } .vista-label .k { display: none; } }
+</style>
+
+<script>
+  import { mountVista } from '../scripts/vista';
+  type L = { id: string; title: string; kicker: string; body: string; links: { label: string; href: string }[] };
+  const landmarks = JSON.parse(document.getElementById('vista-data')!.textContent!) as L[];
+  const card = document.getElementById('vista-card')!;
+  const body = document.getElementById('vista-card-body')!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  const canvas = document.getElementById('vista') as HTMLCanvasElement;
+  const gl = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } })();
+  if (gl) {
+    const v = mountVista({
+      canvas, labels: document.getElementById('vista-labels')!, landmarks,
+      onSelect(id) {
+        const l = landmarks.find((x) => x.id === id);
+        document.querySelector('.hero')!.classList.toggle('focused', !!l);
+        if (!l) { card.hidden = true; return; }
+        body.innerHTML = `<p class="kicker">${esc(l.kicker)}</p><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p><div class="links">${l.links.map((k) => `<a href="${k.href}">${esc(k.label)}</a>`).join('')}</div>`;
+        card.hidden = false;
+      },
+    });
+    document.getElementById('vista-close')!.addEventListener('click', () => v.reset());
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) v.reset(); });
+  } else {
+    document.querySelector('.hero-hint')!.textContent = 'Your browser cannot show the 3D view. Every landmark is listed below.';
+  }
+
+  // Story: reveal each step as it scrolls in, and tick numbers up.
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+      if (reduce) continue;
+      for (const el of e.target.querySelectorAll<HTMLElement>('.count')) {
+        const to = Number(el.dataset.to), from = Number(el.dataset.from ?? 0), t0 = performance.now();
+        const run = (t: number) => { const k = Math.min(1, (t - t0) / 1200); el.textContent = String(Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(run); };
+        requestAnimationFrame(run);
+      }
+    }
+  }, { threshold: 0.25 });
+  for (const s of document.querySelectorAll('[data-step]')) io.observe(s);
+</script>

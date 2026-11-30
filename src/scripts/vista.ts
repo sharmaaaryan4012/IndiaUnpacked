@@ -1,0 +1,342 @@
+// Central Vista at dusk: stylised low-poly models built in code, laid out schematically along Kartavya Path.
+// West (Raisina Hill) is -x, east (India Gate) is +x, north is -z.
+import * as THREE from 'three';
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+
+type Landmark = { id: string; title: string; kicker: string };
+export interface VistaOptions {
+  canvas: HTMLCanvasElement;
+  labels: HTMLElement;
+  landmarks: Landmark[];
+  onSelect: (id: string | null) => void;
+}
+
+const C = {
+  ground: 0x1a232c, road: 0x3a4046, lawn: 0x2c5a3d, water: 0x3f8f92,
+  sand: 0xe0bd93, red: 0xb5603f, dome: 0xd9a77a, modern: 0xa9b6bf, gold: 0xf0b04b, glass: 0x5cc8b8, tree: 0x2f6a45,
+};
+
+const mat = (color: number, rough = 0.85, emissive = 0x000000) =>
+  new THREE.MeshStandardMaterial({ color, roughness: rough, metalness: 0.02, emissive, flatShading: true });
+
+function box(w: number, h: number, d: number, m: THREE.Material, x = 0, y = 0, z = 0) {
+  const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+  o.position.set(x, y + h / 2, z);
+  o.castShadow = o.receiveShadow = true;
+  return o;
+}
+function cyl(rt: number, rb: number, h: number, m: THREE.Material, seg = 24, x = 0, y = 0, z = 0) {
+  const o = new THREE.Mesh(new THREE.CylinderGeometry(rt, rb, h, seg), m);
+  o.position.set(x, y + h / 2, z);
+  o.castShadow = o.receiveShadow = true;
+  return o;
+}
+function dome(r: number, m: THREE.Material, x = 0, y = 0, z = 0) {
+  const o = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), m);
+  o.position.set(x, y, z);
+  o.castShadow = true;
+  return o;
+}
+
+// ---------- Buildings ----------
+function rashtrapatiBhavan() {
+  const g = new THREE.Group();
+  const sand = mat(C.sand), red = mat(C.red), dm = mat(C.dome, 0.6);
+  g.add(box(34, 1.2, 16, red));                 // red sandstone plinth
+  g.add(box(30, 3, 9, sand, 0, 1.2, 0));        // main block
+  g.add(box(6, 3, 15, sand, -12, 1.2, 0));      // wings
+  g.add(box(6, 3, 15, sand, 12, 1.2, 0));
+  g.add(box(12, 3.4, 3, sand, 0, 1.2, 5.2));    // forecourt colonnade
+  for (let i = -5; i <= 5; i++) g.add(cyl(0.22, 0.22, 3.2, mat(0xf2dcc0), 8, i * 1.1, 1.2, 6.9));
+  g.add(cyl(3.2, 3.4, 2.4, sand, 32, 0, 4.2, 0)); // drum
+  g.add(dome(3.3, dm, 0, 6.6, 0));
+  g.add(cyl(0.15, 0.15, 1.6, mat(C.gold, 0.4), 8, 0, 9.8, 0));
+  for (const x of [-12, 12]) for (const z of [-5.5, 5.5]) { g.add(cyl(0.7, 0.7, 1, sand, 12, x, 4.2, z)); g.add(dome(0.75, dm, x, 5.2, z)); }
+  return g;
+}
+function secretariat(z: number) {
+  const g = new THREE.Group();
+  const sand = mat(C.sand), red = mat(C.red), dm = mat(C.dome, 0.6);
+  g.add(box(24, 0.8, 7, red, 0, 0, z));
+  g.add(box(22, 3, 5, sand, 0, 0.8, z));
+  g.add(box(4, 4.6, 6, sand, 0, 0.8, z));
+  g.add(cyl(1.4, 1.5, 1.2, sand, 20, 0, 5.4, z));
+  g.add(dome(1.5, dm, 0, 6.6, z));
+  return g;
+}
+function newParliament() {
+  const g = new THREE.Group();
+  const sand = mat(C.sand), red = mat(C.red);
+  const tri = (r: number, h: number, m: THREE.Material, y = 0) => {
+    const o = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 3), m);
+    o.position.y = y + h / 2; o.castShadow = o.receiveShadow = true; return o;
+  };
+  g.add(tri(11.5, 1, red));
+  g.add(tri(10.5, 3.6, sand, 1));
+  g.add(tri(6.5, 1.2, mat(0xf2dcc0), 4.6));      // central lounge block
+  g.add(cyl(0.12, 0.12, 2.2, mat(C.gold, 0.4), 6, 0, 5.8, 0)); // emblem mast
+  g.rotation.y = Math.PI / 6;
+  return g;
+}
+function samvidhanSadan() {
+  const g = new THREE.Group();
+  const sand = mat(C.sand), red = mat(C.red), col = mat(0xf2dcc0);
+  g.add(cyl(9, 9.2, 0.9, red, 40));
+  g.add(cyl(8, 8, 2.8, sand, 40, 0, 0.9, 0));
+  for (let i = 0; i < 48; i++) {
+    const a = (i / 48) * Math.PI * 2;
+    g.add(cyl(0.18, 0.18, 2.6, col, 6, Math.cos(a) * 8.6, 0.9, Math.sin(a) * 8.6));
+  }
+  g.add(cyl(8.9, 8.9, 0.3, sand, 40, 0, 3.5, 0));
+  g.add(cyl(3, 3, 1.6, sand, 24, 0, 3.7, 0));
+  return g;
+}
+function indiaGate() {
+  const g = new THREE.Group();
+  const s = mat(0xe9cfa6);
+  g.add(box(6, 0.6, 3, mat(C.red)));
+  g.add(box(1.6, 6, 2.4, s, -2, 0.6, 0));
+  g.add(box(1.6, 6, 2.4, s, 2, 0.6, 0));
+  g.add(box(5.8, 1.6, 2.6, s, 0, 6.6, 0));
+  g.add(cyl(0.9, 1.1, 0.8, s, 16, 0, 8.2, 0));
+  return g;
+}
+function supremeCourt() {
+  const g = new THREE.Group();
+  const sand = mat(C.sand), red = mat(C.red), dm = mat(C.dome, 0.6);
+  g.add(box(8, 0.8, 8, red));
+  g.add(box(7, 3.2, 7, sand, 0, 0.8, 0));
+  g.add(cyl(2.3, 2.4, 1.4, sand, 24, 0, 4, 0));
+  g.add(dome(2.5, dm, 0, 5.4, 0));
+  // The two wings splay out like the beam of a balance.
+  for (const s of [-1, 1]) {
+    const w = box(10, 2.6, 4, sand, 0, 0.8, 0);
+    const pivot = new THREE.Group();
+    w.position.x = s * 8;
+    pivot.add(w); pivot.rotation.y = s * -0.32;
+    g.add(pivot);
+  }
+  return g;
+}
+function sevaTeerth() {
+  const g = new THREE.Group();
+  const m = mat(C.modern, 0.5), glass = mat(0x2c5f63, 0.3, 0x0b2a2c);
+  g.add(box(14, 0.6, 8, mat(C.red)));
+  g.add(box(12, 3.4, 6, m, 0, 0.6, 0));
+  g.add(box(12.2, 0.6, 6.2, glass, 0, 2.2, 0));
+  return g;
+}
+function marker() {
+  const g = new THREE.Group();
+  const m = new THREE.MeshStandardMaterial({ color: C.gold, emissive: 0x6b3d00, roughness: 0.4 });
+  const cone = new THREE.Mesh(new THREE.ConeGeometry(1.1, 3, 16), m);
+  cone.rotation.x = Math.PI; cone.position.y = 2.6;
+  const ball = new THREE.Mesh(new THREE.SphereGeometry(1.2, 16, 12), m);
+  ball.position.y = 4.6;
+  g.add(cone, ball);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(1.8, 2.3, 32), new THREE.MeshBasicMaterial({ color: C.gold, transparent: true, opacity: 0.5, side: THREE.DoubleSide }));
+  ring.rotation.x = -Math.PI / 2; ring.position.y = 0.05;
+  g.add(ring);
+  g.userData.ring = ring;
+  return g;
+}
+
+// ---------- Scene ----------
+export function mountVista(o: VistaOptions) {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const renderer = new THREE.WebGLRenderer({ canvas: o.canvas, antialias: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0d1116);
+  scene.fog = new THREE.Fog(0x0d1116, 200, 360);
+
+  const camera = new THREE.PerspectiveCamera(38, 1, 0.5, 600);
+  const home = { pos: new THREE.Vector3(-2, 140, 190), target: new THREE.Vector3(-2, 0, 12) };
+  camera.position.copy(home.pos);
+
+  const controls = new OrbitControls(camera, o.canvas);
+  controls.target.copy(home.target);
+  controls.enableDamping = true;
+  controls.maxPolarAngle = Math.PI * 0.44;
+  controls.minDistance = 25;
+  controls.maxDistance = 240;
+  controls.autoRotate = false;
+  let idle = !reduce; // gentle sway until the visitor touches the scene
+  controls.enablePan = false;
+
+  // Dusk light: a low warm sun from the west, cool sky fill.
+  scene.add(new THREE.HemisphereLight(0xb8cde0, 0x2a1d12, 1.5));
+  scene.add(new THREE.AmbientLight(0x404a55, 0.6));
+  const sun = new THREE.DirectionalLight(0xffc38a, 2.4);
+  sun.position.set(-70, 60, 40);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(sun.shadow.camera, { left: -120, right: 120, top: 80, bottom: -80, far: 260 });
+  scene.add(sun);
+
+  // Ground, Kartavya Path, lawns and canals.
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(420, 300), mat(C.ground, 1));
+  ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true;
+  scene.add(ground);
+  const flat = (w: number, d: number, m: THREE.Material, x: number, z: number, y = 0.02) => {
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(w, d), m);
+    p.rotation.x = -Math.PI / 2; p.position.set(x, y, z); p.receiveShadow = true; scene.add(p);
+  };
+  flat(100, 3, mat(C.road, 1), 6, 0, 0.03);                 // Kartavya Path
+  flat(80, 9, mat(C.lawn, 1), 6, -7.5); flat(80, 9, mat(C.lawn, 1), 6, 7.5);
+  flat(70, 1.4, mat(C.water, 0.2), 8, -12.5, 0.04); flat(70, 1.4, mat(C.water, 0.2), 8, 12.5, 0.04);
+  flat(3, 70, mat(C.road, 1), -36, 0, 0.03);
+  flat(3, 40, mat(C.road, 1), 54, 18, 0.03); // Tilak Marg towards the Supreme Court                 // Vijay Chowk cross-axis
+  // Avenue trees along the lawns.
+  const treeGeo = new THREE.ConeGeometry(0.9, 2.6, 6);
+  const trees = new THREE.InstancedMesh(treeGeo, mat(C.tree), 120);
+  const mtx = new THREE.Matrix4();
+  let t = 0;
+  for (let x = -30; x <= 42 && t < 120; x += 3) for (const z of [-17, 17]) { mtx.makeTranslation(x, 1.3, z); trees.setMatrixAt(t++, mtx); }
+  trees.count = t; trees.castShadow = true;
+  scene.add(trees);
+
+  const place = (g: THREE.Object3D, id: string, x: number, z: number, ry = 0) => {
+    g.position.set(x, 0, z); g.rotation.y += ry; g.userData.id = id;
+    g.traverse((c) => { c.userData.id = id; });
+    scene.add(g); return g;
+  };
+  const builds: Record<string, THREE.Object3D> = {
+    'rashtrapati-bhavan': place(rashtrapatiBhavan(), 'rashtrapati-bhavan', -66, 0, Math.PI / 2),
+    'north-south-block': (() => {
+      const g = new THREE.Group(); g.add(secretariat(-11)); g.add(secretariat(11));
+      return place(g, 'north-south-block', -46, 0);
+    })(),
+    'new-parliament': place(newParliament(), 'new-parliament', -24, -32),
+    'samvidhan-sadan': place(samvidhanSadan(), 'samvidhan-sadan', -42, -38),
+    'seva-teerth': place(sevaTeerth(), 'seva-teerth', -46, 30),
+    'india-gate': place(indiaGate(), 'india-gate', 46, 0, Math.PI / 2),
+    'supreme-court': place(supremeCourt(), 'supreme-court', 62, 30),
+    'pm-residence': place(marker(), 'pm-residence', -86, 46),
+  };
+
+  // HTML labels that follow their buildings.
+  const labelEls = new Map<string, HTMLButtonElement>();
+  for (const l of o.landmarks) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'vista-label'; b.dataset.id = l.id;
+    b.innerHTML = `<span class="k">${l.kicker}</span>${l.title}`;
+    b.addEventListener('click', () => select(l.id));
+    o.labels.appendChild(b); labelEls.set(l.id, b);
+  }
+  const anchor = (id: string) => {
+    const g = builds[id]; const bb = new THREE.Box3().setFromObject(g);
+    return new THREE.Vector3((bb.min.x + bb.max.x) / 2, bb.max.y + 2, (bb.min.z + bb.max.z) / 2);
+  };
+  const anchors = new Map(Object.keys(builds).map((id) => [id, anchor(id)]));
+
+  // Picking.
+  const ray = new THREE.Raycaster();
+  const ptr = new THREE.Vector2();
+  let hover: string | null = null, selected: string | null = null;
+  const pick = (e: PointerEvent) => {
+    const r = o.canvas.getBoundingClientRect();
+    ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ptr, camera);
+    const hit = ray.intersectObjects(Object.values(builds), true)[0];
+    return (hit?.object.userData.id as string) ?? null;
+  };
+  const glow = (id: string | null, on: boolean) => {
+    if (!id) return;
+    builds[id].traverse((c) => {
+      const m = (c as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
+      if (m && 'emissive' in m) { m.userData.base ??= m.emissive.getHex(); m.emissive.setHex(on ? 0x5a3416 : m.userData.base); }
+    });
+  };
+  let downAt = 0;
+  o.canvas.addEventListener('pointerdown', () => { downAt = performance.now(); idle = false; });
+  o.canvas.addEventListener('wheel', () => { idle = false; }, { passive: true });
+  o.canvas.addEventListener('pointermove', (e) => {
+    const id = pick(e);
+    if (id !== hover) { if (hover !== selected) glow(hover, false); hover = id; if (id) glow(id, true); o.canvas.style.cursor = id ? 'pointer' : 'grab'; }
+  });
+  o.canvas.addEventListener('pointerup', (e) => { if (performance.now() - downAt < 250) select(pick(e)); });
+
+  // Camera flights.
+  let fly: { from: THREE.Vector3; to: THREE.Vector3; tFrom: THREE.Vector3; tTo: THREE.Vector3; t0: number; dur: number } | null = null;
+  function flyTo(pos: THREE.Vector3, target: THREE.Vector3) {
+    if (reduce) { camera.position.copy(pos); controls.target.copy(target); return; }
+    fly = { from: camera.position.clone(), to: pos, tFrom: controls.target.clone(), tTo: target, t0: performance.now(), dur: 1400 };
+  }
+  function select(id: string | null) {
+    if (selected) glow(selected, false);
+    selected = id;
+    for (const [k, el] of labelEls) el.classList.toggle('on', k === id);
+    if (id) {
+      glow(id, true);
+      const a = anchors.get(id)!;
+      const target = new THREE.Vector3(a.x, 2, a.z);
+      const dir = new THREE.Vector3(0.45, 0.62, 1).normalize();
+      flyTo(target.clone().add(dir.multiplyScalar(id === 'pm-residence' ? 36 : 48)), target);
+      idle = false;
+    } else {
+      flyTo(home.pos.clone(), home.target.clone());
+    }
+    o.onSelect(id);
+  }
+
+  // Resize, visibility and the render loop.
+  const size = () => {
+    const w = o.canvas.clientWidth, h = o.canvas.clientHeight;
+    renderer.setSize(w, h, false); camera.aspect = w / h;
+    const portrait = w < h * 0.9;
+    camera.fov = portrait ? 50 : 38;
+    // Phones: look along the diagonal so the whole axis fits a tall screen.
+    if (portrait) { home.pos.set(100, 150, 112); home.target.set(-12, 0, 8); }
+    else { home.pos.set(-2, 140, 190); home.target.set(-2, 0, 12); }
+    if (!selected && !fly) { camera.position.copy(home.pos); controls.target.copy(home.target); }
+    // On wide screens, shift the scene right so the headline has clear space on the left.
+    if (w >= 900) camera.setViewOffset(w, h, -w * 0.13, -h * 0.06, w, h);
+    else if (portrait) camera.setViewOffset(w, h, -w * 0.06, h * 0.2, w, h);
+    else camera.clearViewOffset();
+    camera.updateProjectionMatrix();
+  };
+  new ResizeObserver(size).observe(o.canvas);
+  size();
+  let visible = true;
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(o.canvas);
+
+  const v = new THREE.Vector3();
+  const ease = (x: number) => 1 - Math.pow(1 - x, 3);
+  const tick = (now: number) => {
+    requestAnimationFrame(tick);
+    if (!visible) return;
+    if (fly) {
+      const k = Math.min(1, (now - fly.t0) / fly.dur), e = ease(k);
+      camera.position.lerpVectors(fly.from, fly.to, e);
+      // Arc the camera upward mid-flight so it sweeps over the buildings.
+      camera.position.y += Math.sin(e * Math.PI) * 14;
+      controls.target.lerpVectors(fly.tFrom, fly.tTo, e);
+      if (k >= 1) fly = null;
+    }
+    if (idle && !fly) {
+      const a = 0.16 * Math.sin(now / 5200);
+      const off = home.pos.clone().sub(home.target).applyAxisAngle(new THREE.Vector3(0, 1, 0), a);
+      camera.position.copy(home.target).add(off);
+    }
+    const ring = builds['pm-residence'].userData.ring as THREE.Mesh | undefined;
+    if (ring && !reduce) { const s = 1 + 0.25 * Math.sin(now / 500); ring.scale.set(s, s, s); }
+    controls.update();
+    renderer.render(scene, camera);
+    const w = o.canvas.clientWidth, h = o.canvas.clientHeight;
+    for (const [id, el] of labelEls) {
+      v.copy(anchors.get(id)!).project(camera);
+      const off = v.z > 1 || Math.abs(v.x) > 1.05 || Math.abs(v.y) > 1.05;
+      el.style.transform = `translate(${((v.x + 1) / 2) * w}px, ${((1 - v.y) / 2) * h}px) translate(-50%, -100%)`;
+      el.style.visibility = off ? 'hidden' : 'visible';
+    }
+  };
+  requestAnimationFrame(tick);
+
+  return { select, reset: () => select(null) };
+}

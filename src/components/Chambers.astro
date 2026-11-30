@@ -233,8 +233,8 @@ const clientCommittees = committees.map((c) => {
         const sx = r.left + r.width / 2 - box.left, sy = r.top + r.height / 2 - box.top;
         const d = document.createElementNS(NS, 'circle');
         d.setAttribute('r', String(dot));
-        d.setAttribute('fill', seat.getAttribute('fill') ?? '#a79e92');
-        d.setAttribute('stroke', item.m.role === 'chair' ? '#2b241f' : 'rgba(43,36,31,.35)');
+        d.setAttribute('fill', seat.getAttribute('fill') ?? '#8a929b');
+        d.setAttribute('stroke', item.m.role === 'chair' ? '#eee7db' : 'rgba(0,0,0,.45)');
         d.setAttribute('stroke-width', item.m.role === 'chair' ? '2.5' : '1');
         const t = seat.querySelector('title');
         if (t) { const tt = document.createElementNS(NS, 'title'); tt.textContent = t.textContent; d.appendChild(tt); }

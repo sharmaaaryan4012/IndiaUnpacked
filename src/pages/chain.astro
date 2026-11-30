@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import AppointmentGraph from '../components/AppointmentGraph.astro';
+import { nodes, graph } from '../lib/data';
+const plays = ['cec', 'cbi-director', 'cji', 'lop-ls', 'cvc', 'nhrc-chair', 'pm', 'lokpal'];
+---
+<Base title="The chain: who appoints whom" description="An animated map of who elects, selects, appoints and can remove each top office in India, from voters to the Chief Election Commissioner, with every link cited to the Constitution or an Act.">
+  <p class="kicker">The chain</p>
+  <h1>Follow any post back to the ballot</h1>
+  <p class="lede">Pick an office, or hit play and let the site pick for you. The chain draws itself from the voters to the post, and every link shows the Article or Act behind it.</p>
+  <div class="play-row">
+    <button type="button" class="btn primary" id="play" data-plays={plays.join(',')}>Play a chain</button>
+    <span class="muted small" id="play-note"></span>
+  </div>
+  <AppointmentGraph />
+
+  <h2>Every office on the map</h2>
+  <div class="offices">
+    {graph.columns.map((c) => (
+      <section>
+        <h3>{c.label}</h3>
+        <ul class="card-list">
+          {nodes.filter((n) => n.col === c.id).sort((a, b) => a.row - b.row).map((n) => (
+            <li><a href={`/offices/${n.id}/`}>{n.title}{n.status === 'proposed' && <span class="meta">Proposed</span>}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .play-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 8px 0 4px; }
+</style>
+
+<script>
+  const btn = document.getElementById('play') as HTMLButtonElement;
+  const list = btn.dataset.plays!.split(',');
+  let i = 0;
+  btn.addEventListener('click', () => {
+    const id = list[i++ % list.length];
+    const sel = document.getElementById('office-select') as HTMLSelectElement;
+    sel.value = id;
+    sel.dispatchEvent(new Event('change'));
+    document.getElementById('play-note')!.textContent = `Now playing: ${sel.selectedOptions[0].text}. Press again for the next one.`;
+    document.querySelector('.graph-wrap')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+</script>

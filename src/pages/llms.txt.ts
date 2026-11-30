@@ -14,7 +14,8 @@ Current strength (from the Lok Sabha and Rajya Sabha Secretariats, fetched ${hou
 - Rajya Sabha (245): ${c(rajyaSabha)}
 
 ## Main pages
-- [Who appoints whom](${u('/')}): animated graph of election, selection, appointment and removal
+- [Central Vista in 3D](${u('/')}): start here
+- [The chain](${u('/chain/')}): animated graph of election, selection, appointment and removal
 - [Parliament, seat by seat](${u('/parliament/')}): both Houses by party; committees rise from their seats
 - [Committees](${u('/committees/')}): every parliamentary committee and statutory selection panel with its party split
 - [States and union territories](${u('/states/')}): seats, legislatures and appointment chains

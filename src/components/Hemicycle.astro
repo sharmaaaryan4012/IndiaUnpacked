@@ -7,8 +7,9 @@ interface Props {
   label: string;
   width?: number;
   neutral?: boolean; // draw without party colour (e.g. unverified Assembly rolls)
+  stagger?: boolean; // expose each seat's order so CSS can fill the chamber seat by seat
 }
-const { seats, id, label, width = 600, neutral = false } = Astro.props;
+const { seats, id, label, width = 600, neutral = false, stagger = false } = Astro.props;
 const { pts, height } = hemicycle(seats.length, width);
 const pad = 16; // headroom so raised seats are not clipped
 const stateName = (s: Seat) => s.state;
@@ -25,6 +26,7 @@ const stateName = (s: Seat) => s.state;
             data-seat={s.id} data-party={s.party.code} data-coalition={s.party.coalition} data-state={stateName(s)}
             class={vacant ? 'vacant' : neutral ? 'neutral' : undefined}
             fill={vacant || neutral ? undefined : s.party.color}
+            style={stagger ? `--i:${i}` : undefined}
           >
             <title>{vacant ? `Vacant seat, ${s.state}` : `${s.party.name}${s.nominated ? ' (nominated)' : ''}${s.constituency ? `, ${s.constituency}` : ''}`}</title>
           </circle>
@@ -38,7 +40,7 @@ const stateName = (s: Seat) => s.state;
 <style>
   .hemi { margin: 0; }
   .hemi svg { display: block; width: 100%; height: auto; overflow: visible; }
-  .hemi circle { stroke: rgba(43, 36, 31, 0.28); stroke-width: 0.6; transform-box: fill-box; transform-origin: center; transition: transform 420ms cubic-bezier(.2,.8,.2,1), opacity 300ms ease; }
+  .hemi circle { stroke: rgba(0, 0, 0, 0.45); stroke-width: 0.6; transform-box: fill-box; transform-origin: center; transition: transform 420ms cubic-bezier(.2,.8,.2,1), opacity 300ms ease; }
   .hemi circle.vacant { fill: var(--vacant); stroke: var(--line-strong); stroke-width: 1; }
   .hemi circle.neutral { fill: var(--paper-3); stroke: var(--line-strong); }
   :global(.hemi.has-selection) circle { opacity: 0.16; }

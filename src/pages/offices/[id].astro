@@ -59,7 +59,7 @@ const ld = {
     </section>
   )}
 
-  <p><a href={`/#${n.id}`}>See this chain animated on the graph</a>{n.committee && <> · <a href={`/parliament/?committee=${n.committee}`}>See the panel rise from its seats</a></>}{n.href && n.href !== `/offices/${n.id}/` && <> · <a href={n.href}>Related view</a></>}</p>
+  <p><a href={`/chain/#${n.id}`}>See this chain animated on the graph</a>{n.committee && <> · <a href={`/parliament/?committee=${n.committee}`}>See the panel rise from its seats</a></>}{n.href && n.href !== `/offices/${n.id}/` && <> · <a href={n.href}>Related view</a></>}</p>
 </Base>
 
 <style>

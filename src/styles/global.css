@@ -1,24 +1,26 @@
-/* Palette drawn from Lutyens' Delhi: Dholpur buff sandstone, red sandstone, and the navy of the Ashoka Chakra. */
+/* Raisina at dusk: deep slate night, sandstone lit warm, saffron and teal as the two signal colours.
+   Variable names are kept from v1 so components restyle without renaming. */
 :root {
-  --paper: #f3ecdf;
-  --paper-2: #ebe2d1;
-  --paper-3: #e2d6c1;
-  --ink: #2b241f;
-  --ink-2: #554a40;
-  --muted: #7d6f60;
-  --line: #d6c7ae;
-  --line-strong: #b39b7c;
-  --sandstone: #c4a07a;
-  --red-sandstone: #94523d;
-  --navy: #213a57;
-  --navy-2: #35577d;
-  --vacant: #f3ecdf;
-  --font-serif: 'Libre Caslon Text', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-  --font-sans: 'Source Sans 3', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-  --radius: 3px;
+  --paper: #0d1116;
+  --paper-2: #141a21;
+  --paper-3: #1c242d;
+  --ink: #eee7db;
+  --ink-2: #c3baad;
+  --muted: #8b939c;
+  --line: #252f39;
+  --line-strong: #3b4753;
+  --sandstone: #d9b48a;
+  --red-sandstone: #f08a4b;
+  --navy: #5cc8b8;
+  --navy-2: #86d9cc;
+  --vacant: #0d1116;
+  --font-serif: 'Bricolage Grotesque', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-sans: 'Manrope', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+  --radius: 6px;
   --gutter: clamp(16px, 4vw, 40px);
   --max: 1180px;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -31,9 +33,9 @@ body {
   overflow-x: hidden;
 }
 img, svg { max-width: 100%; }
-h1, h2, h3 { font-family: var(--font-serif); font-weight: 400; line-height: 1.2; color: var(--ink); }
-h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); margin: 0 0 0.4em; }
-h2 { font-size: clamp(1.4rem, 2.6vw, 1.85rem); margin: 1.8em 0 0.5em; }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; line-height: 1.08; letter-spacing: -0.02em; color: var(--ink); }
+h1 { font-size: clamp(2.2rem, 5.5vw, 4rem); margin: 0 0 0.35em; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 1.8em 0 0.5em; }
 h3 { font-size: 1.15rem; margin: 1.4em 0 0.4em; }
 p { margin: 0 0 1em; max-width: 70ch; }
 a { color: var(--navy); text-underline-offset: 2px; text-decoration-thickness: 1px; }
@@ -47,11 +49,11 @@ small, .small { font-size: 0.86rem; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Header: a single sandstone band with a red sandstone rule, like a cornice. */
-.site-header { background: var(--paper-2); border-bottom: 3px double var(--red-sandstone); }
+.site-header { background: var(--paper); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
 .brand { display: flex; align-items: baseline; gap: 10px; color: var(--ink); text-decoration: none; }
 .brand-mark { width: 26px; height: 26px; align-self: center; flex: none; }
-.brand-name { font-family: var(--font-serif); font-size: 1.3rem; letter-spacing: 0.01em; }
+.brand-name { font-family: var(--font-serif); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.01em; }
 .nav { display: flex; gap: 4px; flex-wrap: wrap; }
 .nav a { color: var(--ink-2); text-decoration: none; padding: 10px 12px; font-size: 0.98rem; border-bottom: 2px solid transparent; }
 .nav a[aria-current='page'] { color: var(--ink); border-bottom-color: var(--red-sandstone); }
@@ -66,8 +68,9 @@ small, .small { font-size: 0.86rem; }
 }
 
 main { padding-block: 32px 64px; min-height: 60vh; }
+main.main-full { padding-top: 0; }
 .lede { font-size: 1.15rem; color: var(--ink-2); max-width: 62ch; }
-.kicker { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red-sandstone); margin: 0 0 8px; }
+.kicker { font: 500 0.78rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--red-sandstone); margin: 0 0 10px; }
 .asof { font-size: 0.85rem; color: var(--muted); }
 
 /* Panels: flat, bordered, no shadow. */
@@ -82,11 +85,12 @@ th { font-weight: 600; color: var(--ink-2); background: var(--paper-2); }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* Party swatches and legends */
-.swatch { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: -1px; margin-right: 6px; border: 1px solid rgba(43, 36, 31, 0.25); }
+.swatch { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: -1px; margin-right: 6px; border: 1px solid rgba(0, 0, 0, 0.35); }
 .swatch.vacant { background: var(--vacant); border-color: var(--line-strong); }
 .swatch.neutral { background: var(--paper); border: 1.5px solid var(--ink-2); border-radius: 2px; }
 .legend { list-style: none; padding: 0; margin: 12px 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; }
-.legend li { white-space: nowrap; }
+.legend li { white-space: nowrap; max-width: 100%; }
+@media (max-width: 560px) { .legend li { white-space: normal; } }
 
 /* Buttons and inputs */
 select { max-width: 100%; min-width: 0; }
@@ -97,6 +101,9 @@ select { max-width: 100%; min-width: 0; }
 .btn { cursor: pointer; }
 .btn:hover { border-color: var(--ink-2); }
 .btn[aria-pressed='true'] { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+.btn.primary { background: var(--red-sandstone); color: #1a0f08; border-color: var(--red-sandstone); font-weight: 700; }
+.btn.primary:hover { background: #ffa36b; }
+.mono { font-family: var(--font-mono); }
 label { font-size: 0.92rem; color: var(--ink-2); }
 
 /* Citations */
@@ -118,7 +125,7 @@ label { font-size: 0.92rem; color: var(--ink-2); }
 @keyframes shimmer { to { background-position: -200% 0; } }
 
 /* Footer */
-.site-footer { border-top: 3px double var(--red-sandstone); background: var(--paper-2); padding-block: 28px; font-size: 0.92rem; color: var(--ink-2); }
+.site-footer { border-top: 1px solid var(--line); background: var(--paper-2); padding-block: 28px; font-size: 0.92rem; color: var(--ink-2); }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .site-footer a { color: var(--ink-2); display: inline-block; padding: 6px 0; }

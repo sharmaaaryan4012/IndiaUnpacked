@@ -219,7 +219,7 @@ export function committeeSplit(c: Committee) {
     const seat = seatById(mem.seat);
     let key: string, label: string, color: string, coalition: string;
     if (seat) { key = seat.party.code; label = seat.party.name; color = seat.party.color; coalition = seat.party.coalition; }
-    else if (mem.label?.includes('Cabinet Minister')) { key = 'gov'; label = 'Governing side (minister not fixed)'; color = '#C9772B'; coalition = 'nda'; }
+    else if (mem.label?.includes('Cabinet Minister')) { key = 'gov'; label = 'Governing side (minister not fixed)'; color = '#F4993E'; coalition = 'nda'; }
     else if (mem.house === 'off') { key = 'nonpol'; label = 'Non-political office'; color = '#FFFFFF00'; coalition = 'none'; }
     else { key = 'unmatched'; label = 'Seat not matched (member may have retired)'; color = '#FFFFFF00'; coalition = 'none'; }
     const v = m.get(key) ?? { label, color, count: 0, coalition };

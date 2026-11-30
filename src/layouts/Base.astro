@@ -7,14 +7,15 @@ interface Props {
   description: string;
   jsonLd?: Record<string, unknown>;
   noindex?: boolean;
+  full?: boolean; // page manages its own width (e.g. a full-bleed hero)
 }
-const { title, description, jsonLd, noindex } = Astro.props;
+const { title, description, jsonLd, noindex, full } = Astro.props;
 const fullTitle = title === SITE.name ? `${SITE.name}: who appoints whom in India` : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL('/og.png', Astro.site).href;
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/', label: 'Appointments' },
+  { href: '/chain/', label: 'The chain' },
   { href: '/parliament/', label: 'Parliament' },
   { href: '/committees/', label: 'Committees' },
   { href: '/states/', label: 'States' },
@@ -45,7 +46,7 @@ const siteLd = {
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#ebe2d1" />
+    <meta name="theme-color" content="#0d1116" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
@@ -61,7 +62,7 @@ const siteLd = {
     <meta name="twitter:image" content={ogImage} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(siteLd)} />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
@@ -71,9 +72,9 @@ const siteLd = {
       <div class="wrap">
         <a class="brand" href="/" aria-label={`${SITE.name}, home`}>
           <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M3 25 A13 13 0 0 1 29 25" fill="none" stroke="#94523d" stroke-width="2.4" />
-            <path d="M8.5 25 A7.5 7.5 0 0 1 23.5 25" fill="none" stroke="#213a57" stroke-width="2.4" />
-            <rect x="2" y="26.5" width="28" height="2.4" fill="#2b241f" />
+            <path d="M3 25 A13 13 0 0 1 29 25" fill="none" stroke="#f08a4b" stroke-width="2.4" />
+            <path d="M8.5 25 A7.5 7.5 0 0 1 23.5 25" fill="none" stroke="#5cc8b8" stroke-width="2.4" />
+            <rect x="2" y="26.5" width="28" height="2.4" fill="#eee7db" />
           </svg>
           <span class="brand-name">{SITE.name}</span>
         </a>
@@ -83,8 +84,8 @@ const siteLd = {
         </nav>
       </div>
     </header>
-    <main id="main">
-      <div class="wrap"><slot /></div>
+    <main id="main" class:list={{ 'main-full': full }}>
+      {full ? <slot /> : <div class="wrap"><slot /></div>}
     </main>
     <footer class="site-footer">
       <div class="wrap">

@@ -1,0 +1,48 @@
+{
+  "note": "Stylised models built for this site. Positions are schematic, arranged along Kartavya Path; they are not a survey map.",
+  "landmarks": [
+    {
+      "id": "rashtrapati-bhavan", "title": "Rashtrapati Bhavan", "kicker": "The President",
+      "body": "The President's house on Raisina Hill. Almost every top post on this site is formally appointed from here, but on the advice of the Council of Ministers (Art. 74). The signature happens here; the choice is usually made upstream.",
+      "links": [{ "label": "Trace the President", "href": "/chain/#president" }, { "label": "Who the President appoints", "href": "/offices/president/" }]
+    },
+    {
+      "id": "new-parliament", "title": "Sansad Bhavan", "kicker": "Parliament",
+      "body": "The triangular Parliament building, in use since 2023. Lok Sabha: 543 seats. Rajya Sabha: 245. Whoever holds a Lok Sabha majority picks the Prime Minister, and the Prime Minister chairs most selection panels.",
+      "links": [{ "label": "See every seat", "href": "/parliament/" }, { "label": "Committees rising from their seats", "href": "/committees/" }]
+    },
+    {
+      "id": "samvidhan-sadan", "title": "Samvidhan Sadan", "kicker": "Old Parliament",
+      "body": "The circular building where the Constituent Assembly debated the Constitution from 1946 to 1949 and Parliament sat until 2023. Every arrow on this site traces back to rules written in this room.",
+      "links": [{ "label": "The rules, cited", "href": "/sources/" }]
+    },
+    {
+      "id": "north-south-block", "title": "North and South Block", "kicker": "The old Secretariat",
+      "body": "Built in 1931 to house the government. The Prime Minister's Office left South Block for Seva Teerth in February 2026. Under the Central Vista plan the blocks are to become a national museum.",
+      "links": [{ "label": "Union Council of Ministers", "href": "/offices/council-of-ministers/" }]
+    },
+    {
+      "id": "seva-teerth", "title": "Seva Teerth", "kicker": "Prime Minister's Office",
+      "body": "Since 13 February 2026, home to the Prime Minister's Office, the Cabinet Secretariat and the National Security Council Secretariat. The office whose holder chairs the panels that choose the CEC, the CBI Director, the CVC, the CIC and more.",
+      "links": [{ "label": "Trace the Prime Minister", "href": "/chain/#pm" }, { "label": "CEC selection panel, live", "href": "/parliament/?committee=stat-cec" }]
+    },
+    {
+      "id": "india-gate", "title": "India Gate", "kicker": "Kartavya Path",
+      "body": "The war memorial at the east end of Kartavya Path, the ceremonial axis that runs up to Rashtrapati Bhavan. Not an institution, just your bearings.",
+      "links": []
+    },
+    {
+      "id": "supreme-court", "title": "Supreme Court of India", "kicker": "The judiciary",
+      "body": "The Chief Justice and up to 33 judges. Judges are picked by the collegium of senior judges, not by the government, though the President formally appoints them. Removal takes a special majority in both Houses.",
+      "links": [{ "label": "Trace the Chief Justice", "href": "/chain/#cji" }, { "label": "How judges are chosen", "href": "/offices/sc-judges/" }]
+    },
+    {
+      "id": "pm-residence", "title": "Lok Kalyan Marg", "kicker": "PM's residence",
+      "body": "The Prime Minister's official residence. Shown as a marker only. A new residence is reported to be under construction near Seva Teerth.",
+      "links": [{ "label": "The Prime Minister", "href": "/offices/pm/" }]
+    }
+  ],
+  "sources": [
+    { "label": "PMO moves to Seva Teerth (Business Standard, 13 February 2026)", "url": "https://www.business-standard.com/india-news/pm-modi-inaugurates-seva-teerth-new-pmo-relocation-126021301823_1.html" }
+  ]
+}
