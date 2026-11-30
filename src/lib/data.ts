@@ -7,8 +7,9 @@ import delimitation from '../../data/curated/delimitation.json';
 import lsFile from '../../data/generated/lok-sabha.json';
 import rsFile from '../../data/generated/rajya-sabha.json';
 import committeesFile from '../../data/generated/committees.json';
+import assembliesFile from '../../data/curated/assemblies.json';
 
-export { graph, stateTemplate, delimitation, statesFile, partiesFile };
+export { graph, stateTemplate, delimitation, statesFile, partiesFile, assembliesFile };
 
 // ---------- Parties ----------
 export type CoalitionId = 'nda' | 'india' | 'other' | 'independent' | 'nominated' | 'vacant';
@@ -275,3 +276,24 @@ export const SITE = {
   author: 'Aaryan Sharma',
   portfolio: 'https://saaryan.com',
 };
+
+// ---------- State legislatures (party strength from each House's own roll) ----------
+export const NOT_LISTED: Party = { code: 'NOTLISTED', name: 'Not listed on the roll (vacant or missing)', coalition: 'vacant', color: 'transparent' };
+type Roll = { source: string; via: string; parties: Record<string, number>; vacant?: number };
+function rollSeats(slug: string, total: number, roll: Roll | undefined, prefix: string): { seats: Seat[]; verified: boolean } {
+  if (!roll) return { seats: [], verified: false };
+  const seats: Seat[] = [];
+  for (const [code, n] of Object.entries(roll.parties)) for (let i = 0; i < n; i++) seats.push({ id: `${prefix}-${slug}-${code}-${i}`, house: 'ls', state: slug, party: party(code) });
+  const gap = total - seats.length;
+  for (let i = 0; i < gap; i++) seats.push({ id: `${prefix}-${slug}-x-${i}`, house: 'ls', state: slug, party: roll.vacant && i < roll.vacant ? VACANT : NOT_LISTED });
+  return { seats: orderSeats(seats), verified: true };
+}
+export function assemblySeats(slug: string, total: number) {
+  return rollSeats(slug, total, (assembliesFile.assemblies as Record<string, Roll>)[slug], 'la');
+}
+export function councilSeats(slug: string, total: number) {
+  return rollSeats(slug, total, (assembliesFile.councils as Record<string, Roll>)[slug], 'lc');
+}
+export const assemblyRoll = (slug: string) => (assembliesFile.assemblies as Record<string, Roll>)[slug];
+export const councilRoll = (slug: string) => (assembliesFile.councils as Record<string, Roll>)[slug];
+export const assemblyUnverified = (slug: string) => (assembliesFile.unverified as Record<string, string>)[slug];

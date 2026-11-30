@@ -51,6 +51,20 @@ if (sum('lsProposed') !== 824) err(`Proposed Lok Sabha seats add to ${sum('lsPro
 if (ls.seats.length > 543) err('More Lok Sabha members than seats');
 if (rs.seats.length > 245) err('More Rajya Sabha members than seats');
 
+// State legislatures: known parties, no more members than seats, every roll has an official source.
+const rolls = read('curated/assemblies.json');
+for (const [kind, key] of [['assembly', 'assemblies'], ['council', 'councils']]) {
+  for (const [slug, r] of Object.entries(rolls[key])) {
+    const st = states.states.find((x) => x.slug === slug);
+    if (!st) { err(`${kind} roll for unknown state ${slug}`); continue; }
+    const seats = kind === 'assembly' ? st.assembly : st.council;
+    const n = Object.values(r.parties).reduce((a, b) => a + b, 0) + (r.vacant ?? 0);
+    if (n > seats) err(`${slug} ${kind}: ${n} members listed but only ${seats} seats`);
+    if (!/^https:\/\//.test(r.source)) err(`${slug} ${kind}: no https source`);
+    for (const c of Object.keys(r.parties)) if (!known.has(norm(c))) err(`${slug} ${kind}: unknown party ${c}`);
+  }
+}
+
 // Committees: chair present.
 for (const c of comm.committees) {
   if (!c.members.some((m) => m.role === 'chair')) err(`Committee ${c.name} has no chair`);

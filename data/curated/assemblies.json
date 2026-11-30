@@ -1,0 +1,395 @@
+{
+  "checkedOn": "2026-11-30",
+  "note": "Party-wise strength as published by each House's own secretariat, either on its website or on its page of the National e-Vidhan Application (NeVA), which each secretariat maintains. Counts are as the House lists them: a Speaker or unattached members shown separately by the House are kept separate here. Seats a House does not list are shown as not listed.",
+  "assemblies": {
+    "andhra-pradesh": {
+      "source": "https://apa.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Andhra Pradesh Legislative Assembly",
+      "parties": {
+        "TDP": 135,
+        "JSP": 21,
+        "YSRCP": 11,
+        "BJP": 8
+      }
+    },
+    "assam": {
+      "source": "https://asla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Assam Legislative Assembly",
+      "parties": {
+        "BJP": 82,
+        "INC": 19,
+        "AGP": 10,
+        "BPF": 10,
+        "AIUDF": 2,
+        "RD": 2,
+        "AITC": 1
+      }
+    },
+    "bihar": {
+      "source": "https://bla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Bihar Legislative Assembly",
+      "parties": {
+        "BJP": 88,
+        "JD(U)": 85,
+        "RJD": 25,
+        "LJSP(RV)": 19,
+        "INC": 6,
+        "HAM (S)": 5,
+        "AIMIM": 5,
+        "RLM": 4,
+        "CPI(ML)(L)": 2,
+        "CPI(M)": 1,
+        "BSP": 1,
+        "IIP": 1,
+        "JSUP": 1
+      }
+    },
+    "delhi": {
+      "source": "https://delhiassembly.delhi.gov.in/sites/default/files/2026-09/list_of_member.pdf",
+      "via": "Delhi Legislative Assembly, list of members (September 2026)",
+      "parties": {
+        "BJP": 48,
+        "AAP": 22
+      }
+    },
+    "goa": {
+      "source": "https://www.goavidhansabha.gov.in/mlas.php",
+      "via": "Goa Legislative Assembly, list of MLAs",
+      "parties": {
+        "BJP": 28,
+        "INC": 3,
+        "IND": 3,
+        "MGP": 2,
+        "AAP": 2,
+        "RGP": 1,
+        "GFP": 1
+      }
+    },
+    "gujarat": {
+      "source": "https://gujarat.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Gujarat Legislative Assembly",
+      "parties": {
+        "BJP": 162,
+        "INC": 12,
+        "AAP": 5,
+        "IND": 2,
+        "SP": 1
+      }
+    },
+    "haryana": {
+      "source": "https://haryanaassembly.gov.in/party-position/party-position-list/",
+      "via": "Haryana Vidhan Sabha, party position",
+      "parties": {
+        "BJP": 47,
+        "INC": 37,
+        "IND": 3,
+        "INLD": 2,
+        "SPEAKER": 1
+      }
+    },
+    "himachal-pradesh": {
+      "source": "https://hpvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Himachal Pradesh Vidhan Sabha",
+      "parties": {
+        "INC": 39,
+        "BJP": 28
+      }
+    },
+    "jammu-and-kashmir": {
+      "source": "https://jkla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Jammu and Kashmir Legislative Assembly",
+      "parties": {
+        "J&KNC": 41,
+        "BJP": 29,
+        "IND": 7,
+        "INC": 6,
+        "PDP": 4,
+        "AAP": 1,
+        "CPI(M)": 1,
+        "JKPC": 1
+      }
+    },
+    "jharkhand": {
+      "source": "https://jhla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Jharkhand Vidhan Sabha",
+      "parties": {
+        "JMM": 33,
+        "BJP": 21,
+        "INC": 16,
+        "RJD": 4,
+        "CPI(ML)(L)": 2,
+        "AJSU": 1,
+        "JD(U)": 1,
+        "JLKM": 1,
+        "LJSP(RV)": 1
+      }
+    },
+    "karnataka": {
+      "source": "https://kla.kar.nic.in/assembly/member/partyposition.htm",
+      "via": "Karnataka Legislative Assembly, party position (updated August 2026)",
+      "parties": {
+        "INC": 135,
+        "BJP": 62,
+        "JD(S)": 18,
+        "UNATT": 3,
+        "IND": 2,
+        "KRPP": 1,
+        "SKP": 1,
+        "SPEAKER": 1
+      },
+      "vacant": 1
+    },
+    "keralam": {
+      "source": "https://www.niyamasabha.org/codes/16kla/Party%20Position16%20kla.pdf",
+      "via": "Keralam Legislative Assembly, party position of the 16th Assembly (September 2026)",
+      "parties": {
+        "INC": 63,
+        "IUML": 22,
+        "KEC": 7,
+        "RSP": 3,
+        "KC(J)": 1,
+        "RMPI": 1,
+        "CMP": 1,
+        "IND": 4,
+        "CPI(M)": 26,
+        "CPI": 8,
+        "BJP": 3,
+        "RJD": 1
+      }
+    },
+    "madhya-pradesh": {
+      "source": "https://mpvidhansabha.nic.in/AllMember16vs.pdf",
+      "via": "Madhya Pradesh Vidhan Sabha, constituency-wise list of the 16th Assembly (August 2026)",
+      "parties": {
+        "BJP": 164,
+        "INC": 65,
+        "BAP": 1
+      }
+    },
+    "manipur": {
+      "source": "https://manipur.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Manipur Legislative Assembly",
+      "parties": {
+        "BJP": 35,
+        "NPP": 6,
+        "INC": 5,
+        "NPF": 5,
+        "IND": 3,
+        "KPA": 2,
+        "JD(U)": 1
+      }
+    },
+    "meghalaya": {
+      "source": "https://mgla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Meghalaya Legislative Assembly",
+      "parties": {
+        "NPP": 36,
+        "BJP": 10,
+        "AITC": 5,
+        "VPP": 4,
+        "HSPDP": 2,
+        "IND": 2,
+        "UDP": 1
+      }
+    },
+    "mizoram": {
+      "source": "https://www.mizoramassembly.in/members",
+      "via": "Mizoram Legislative Assembly, member profiles",
+      "parties": {
+        "ZPM": 27,
+        "MNF": 10,
+        "BJP": 2,
+        "INC": 1
+      }
+    },
+    "nagaland": {
+      "source": "https://nagaland.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Nagaland Legislative Assembly",
+      "parties": {
+        "NPF": 33,
+        "BJP": 12,
+        "NPP": 5,
+        "IND": 4,
+        "LJSP(RV)": 2,
+        "RPI (ATWL)": 2,
+        "JD(U)": 1,
+        "NOPARTY": 1
+      }
+    },
+    "odisha": {
+      "source": "https://odisha.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Odisha Legislative Assembly",
+      "parties": {
+        "BJP": 79,
+        "BJD": 50,
+        "INC": 14,
+        "IND": 3,
+        "CPI(M)": 1
+      }
+    },
+    "puducherry": {
+      "source": "https://puddu.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Puducherry Legislative Assembly (elected members)",
+      "parties": {
+        "AINRC": 12,
+        "DMK": 5,
+        "BJP": 4,
+        "IND": 3,
+        "TVK": 2,
+        "AIADMK": 1,
+        "INC": 1,
+        "LJK": 1,
+        "NMK": 1
+      }
+    },
+    "punjab": {
+      "source": "https://pvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Punjab Vidhan Sabha",
+      "parties": {
+        "AAP": 90,
+        "INC": 16,
+        "SAD": 3,
+        "BJP": 2,
+        "BSP": 1,
+        "IND": 1
+      }
+    },
+    "rajasthan": {
+      "source": "https://assembly.rajasthan.gov.in/Containers/Members/PartyPosition.aspx",
+      "via": "Rajasthan Legislative Assembly, political party position",
+      "parties": {
+        "BJP": 117,
+        "INC": 67,
+        "IND": 8,
+        "BAP": 4,
+        "BSP": 2,
+        "RLD": 1
+      }
+    },
+    "tamil-nadu": {
+      "source": "https://tnla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Tamil Nadu Legislative Assembly",
+      "parties": {
+        "TVK": 108,
+        "DMK": 59,
+        "AIADMK": 41,
+        "INC": 5,
+        "PMK": 4,
+        "CPI": 2,
+        "CPI(M)": 2,
+        "VCK": 2,
+        "IUML": 2,
+        "BJP": 1,
+        "DMDK": 1,
+        "AMMK": 1
+      }
+    },
+    "tripura": {
+      "source": "https://tripura.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Tripura Legislative Assembly",
+      "parties": {
+        "BJP": 33,
+        "TMP": 13,
+        "CPI(M)": 10,
+        "INC": 3,
+        "IPFT": 1
+      }
+    },
+    "uttar-pradesh": {
+      "source": "https://upvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Uttar Pradesh Vidhan Sabha",
+      "parties": {
+        "BJP": 255,
+        "SP": 101,
+        "Apna Dal (S)": 13,
+        "RLD": 9,
+        "SBSP": 6,
+        "NISHAD": 5,
+        "UNATT": 3,
+        "INC": 2,
+        "JDL": 2
+      }
+    },
+    "uttarakhand": {
+      "source": "https://utkh.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Uttarakhand Vidhan Sabha",
+      "parties": {
+        "BJP": 47,
+        "INC": 20,
+        "IND": 2,
+        "BSP": 1
+      }
+    },
+    "west-bengal": {
+      "source": "https://wbla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, West Bengal Legislative Assembly",
+      "parties": {
+        "BJP": 209,
+        "AITC": 80,
+        "INC": 2,
+        "CPI(M)": 1,
+        "ISF": 1,
+        "AJUP": 1
+      }
+    },
+    "chhattisgarh": {
+      "source": "https://cgvidhansabha.gov.in/hindi_new/party_position.htm",
+      "via": "Chhattisgarh Vidhan Sabha, party position of the 6th Assembly (updated November 2026)",
+      "parties": {
+        "BJP": 53,
+        "INC": 35,
+        "GGP": 1
+      },
+      "vacant": 1
+    }
+  },
+  "unverified": {
+    "arunachal-pradesh": "The Assembly's NeVA roll lists 59 members but labels several with parties that did not contest the 2024 election (for example 'Janata Dal'), so it cannot be relied on.",
+    "maharashtra": "The Assembly's NeVA roll lists only 4 members and the Legislature's site has no current party-wise list.",
+    "sikkim": "The Assembly's NeVA roll returns no party data and its website did not respond.",
+    "telangana": "The Assembly's NeVA roll lists only 2 members and its website did not respond."
+  },
+  "councils": {
+    "andhra-pradesh": {
+      "source": "https://apc.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Andhra Pradesh Legislative Council",
+      "parties": {
+        "YSRCP": 32,
+        "TDP": 10,
+        "IND": 5,
+        "JSP": 2,
+        "BJP": 1,
+        "GOVNOM": 8
+      }
+    },
+    "bihar": {
+      "source": "https://blc.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Bihar Legislative Council",
+      "parties": {
+        "BJP": 25,
+        "JD(U)": 20,
+        "RJD": 17,
+        "IND": 6,
+        "CPI(ML)(L)": 1,
+        "HAM (S)": 1,
+        "INC": 1,
+        "JSUP": 1,
+        "LJSP(RV)": 1,
+        "RLM": 1,
+        "RLJP": 1
+      }
+    },
+    "karnataka": {
+      "source": "https://kla.kar.nic.in/council/members/memberslist.htm",
+      "via": "Karnataka Legislative Council, party position as on 12 November 2026",
+      "parties": {
+        "INC": 37,
+        "BJP": 24,
+        "JD(S)": 7,
+        "IND": 1,
+        "CHAIRMAN": 1
+      },
+      "vacant": 5
+    }
+  }
+}

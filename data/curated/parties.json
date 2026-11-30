@@ -318,6 +318,207 @@
       "name": "Nominated (no party)",
       "coalition": "nominated",
       "color": "#5B636C"
+    },
+    "BSP": {
+      "name": "Bahujan Samaj Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "INLD": {
+      "name": "Indian National Lok Dal",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "BPF": {
+      "name": "Bodoland People's Front",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "AIUDF": {
+      "name": "All India United Democratic Front",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "RD": {
+      "name": "Raijor Dal",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "IIP": {
+      "name": "Indian Inclusive Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "JSUP": {
+      "name": "Jan Suraaj Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "MGP": {
+      "name": "Maharashtrawadi Gomantak Party",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "RGP": {
+      "name": "Revolutionary Goans Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "GFP": {
+      "name": "Goa Forward Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "PDP": {
+      "name": "Jammu and Kashmir Peoples Democratic Party",
+      "coalition": "india",
+      "color": "#93BDE8"
+    },
+    "JKPC": {
+      "name": "Jammu and Kashmir Peoples Conference",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "JLKM": {
+      "name": "Jharkhand Loktantrik Krantikari Morcha",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "KRPP": {
+      "name": "Kalyana Rajya Pragathi Paksha",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "SKP": {
+      "name": "Sarvodaya Karnataka Paksha",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "KC(J)": {
+      "name": "Kerala Congress (Jacob)",
+      "coalition": "india",
+      "color": "#93BDE8"
+    },
+    "RMPI": {
+      "name": "Revolutionary Marxist Party of India",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "CMP": {
+      "name": "Communist Marxist Party Kerala State Committee",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "KPA": {
+      "name": "Kuki People's Alliance",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "VPP": {
+      "name": "Voice of the People Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "HSPDP": {
+      "name": "Hill State People's Democratic Party",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "UDP": {
+      "name": "United Democratic Party",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "MNF": {
+      "name": "Mizo National Front",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "LJK": {
+      "name": "Latchiya Jananayaka Katchi",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "NMK": {
+      "name": "Neyam Makkal Kazhagam",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "AMMK": {
+      "name": "Amma Makkal Munnetra Kazhagam",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "TMP": {
+      "name": "Tipra Motha Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "IPFT": {
+      "name": "Indigenous People's Front of Tripura",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "SBSP": {
+      "name": "Suheldev Bharatiya Samaj Party",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "NISHAD": {
+      "name": "Nirbal Indian Shoshit Hamara Aam Dal (NISHAD Party)",
+      "coalition": "nda",
+      "color": "#E9C88F"
+    },
+    "JDL": {
+      "name": "Jansatta Dal Loktantrik",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "ISF": {
+      "name": "Indian Secular Front",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "AJUP": {
+      "name": "Aam Janata Unnayan Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "UNATT": {
+      "name": "Unattached members",
+      "coalition": "independent",
+      "color": "#7E868F",
+      "note": "Members the House lists as not attached to any party, usually after expulsion."
+    },
+    "SPEAKER": {
+      "name": "Speaker (listed separately by the House)",
+      "coalition": "independent",
+      "color": "#D8D2C6"
+    },
+    "NOPARTY": {
+      "name": "No party recorded on the roll",
+      "coalition": "independent",
+      "color": "#5B636C"
+    },
+    "GGP": {
+      "name": "Gondwana Ganatantra Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "RLJP": {
+      "name": "Rashtriya Lok Janshakti Party",
+      "coalition": "other",
+      "color": "#B0AC8C"
+    },
+    "GOVNOM": {
+      "name": "Nominated by the Governor (party not listed)",
+      "coalition": "nominated",
+      "color": "#5B636C"
+    },
+    "CHAIRMAN": {
+      "name": "Chairman (listed separately by the House)",
+      "coalition": "independent",
+      "color": "#D8D2C6"
     }
   }
 }

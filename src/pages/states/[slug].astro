@@ -4,7 +4,7 @@ import Hemicycle from '../../components/Hemicycle.astro';
 import Term from '../../components/Term.astro';
 import {
   states, party, lokSabha, rajyaSabha, orderSeats, partyCounts, stateTemplate, statesFile, cite, coalitions,
-  VACANT, type Seat, type Party,
+  VACANT, type Seat, type Party, assemblySeats, councilSeats, assemblyRoll, councilRoll, assemblyUnverified, assembliesFile,
 } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -18,6 +18,11 @@ const NEUTRAL: Party = { code: 'UNVERIFIED', name: 'Party not yet verified', coa
 const blank = (n: number, prefix: string): Seat[] =>
   Array.from({ length: n }, (_, i) => ({ id: `${prefix}-${i}`, house: 'ls', state: s.slug, party: NEUTRAL }));
 const bicameral = !!s.council;
+const la = s.assembly ? assemblySeats(s.slug, s.assembly) : { seats: [], verified: false };
+const lc = s.council ? councilSeats(s.slug, s.council) : { seats: [], verified: false };
+const laRoll = assemblyRoll(s.slug), lcRoll = councilRoll(s.slug);
+const laWhy = assemblyUnverified(s.slug);
+const fmtDate = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const tNodes = new Map(stateTemplate.nodes.map((n) => [n.id, n]));
 const extTitle: Record<string, string> = {
   'president-union': 'President (on Union advice)', 'sc-collegium-union': 'Supreme Court Collegium', 'parliament-union': 'Parliament (both Houses)',
@@ -76,16 +81,23 @@ const desc = `${s.name}: ${s.ls} Lok Sabha seats${s.rs ? `, ${s.rs} Rajya Sabha`
       <div class="cols-2">
         <section>
           <h3>Legislative Assembly <span class="muted small">{s.assembly} seats</span></h3>
-          <div class="mini"><Hemicycle seats={blank(s.assembly, `la-${s.slug}`)} id={`la-${s.slug}`} label={`${s.name} Legislative Assembly, ${s.assembly} seats`} width={360} neutral /></div>
+          <div class="mini"><Hemicycle seats={la.verified ? la.seats : blank(s.assembly, `la-${s.slug}`)} id={`la-${s.slug}`} label={`${s.name} Legislative Assembly, ${s.assembly} seats${la.verified ? ', by party' : ''}`} width={360} neutral={!la.verified} /></div>
+          {la.verified
+            ? <ul class="legend">{partyCounts(la.seats).map((pc) => <li><span class:list={['swatch', { vacant: pc.party.color === 'transparent' }]} style={pc.party.color === 'transparent' ? undefined : `background:${pc.party.color}`}></span>{pc.party.name} {pc.count}</li>)}</ul>
+            : <p class="small muted">Party strength not shown: {laWhy ?? 'not yet checked against the Assembly\'s own roll.'}</p>}
+          {laRoll && <p class="asof">Source: <a href={laRoll.source}>{laRoll.via}</a>, checked {fmtDate(assembliesFile.checkedOn)}.</p>}
         </section>
         {s.council && (
           <section>
-            <h3>Legislative Council <span class="muted small">{s.council} seats</span></h3>
-            <div class="mini"><Hemicycle seats={blank(s.council, `lc-${s.slug}`)} id={`lc-${s.slug}`} label={`${s.name} Legislative Council, ${s.council} seats`} width={360} neutral /></div>
+            <h3><Term id="legislative-council">Legislative Council</Term> <span class="muted small">{s.council} seats</span></h3>
+            <div class="mini"><Hemicycle seats={lc.verified ? lc.seats : blank(s.council, `lc-${s.slug}`)} id={`lc-${s.slug}`} label={`${s.name} Legislative Council, ${s.council} seats${lc.verified ? ', by party' : ''}`} width={360} neutral={!lc.verified} /></div>
+            {lc.verified
+              ? <ul class="legend">{partyCounts(lc.seats).map((pc) => <li><span class:list={['swatch', { vacant: pc.party.color === 'transparent' }]} style={pc.party.color === 'transparent' ? undefined : `background:${pc.party.color}`}></span>{pc.party.name} {pc.count}</li>)}</ul>
+              : <p class="small muted">Party strength not shown: not available from the Council's own roll.</p>}
+            {lcRoll && <p class="asof">Source: <a href={lcRoll.source}>{lcRoll.via}</a>, checked {fmtDate(assembliesFile.checkedOn)}.</p>}
           </section>
         )}
       </div>
-      <p class="small muted">{statesFile.notes.composition}</p>
     </>
   )}
 

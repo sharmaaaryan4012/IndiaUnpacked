@@ -15,6 +15,7 @@ const pad = 16; // headroom so raised seats are not clipped
 const stateName = (s: Seat) => (s.state === 'nominated' ? 'Nominated by the President' : stateBySlug(s.state)?.name ?? s.state);
 const describe = (s: Seat) => {
   if (s.party.code === 'VACANT') return `Vacant seat · ${stateName(s)}`;
+  if (s.party.code === 'NOTLISTED') return 'Not listed on the official roll (vacant or missing)';
   if (s.party.code === 'UNVERIFIED') return 'Seat';
   const al = coalitions[s.party.coalition]?.short;
   return [s.party.name + (al && !['independent', 'nominated'].includes(s.party.coalition) ? ` (${al})` : ''), s.constituency, stateName(s), s.termEnds ? `term ends ${s.termEnds}` : ''].filter(Boolean).join(' · ');
@@ -25,7 +26,7 @@ const describe = (s: Seat) => {
     <g class="seats">
       {seats.map((s, i) => {
         const p = pts[i];
-        const vacant = s.party.code === 'VACANT';
+        const vacant = s.party.code === 'VACANT' || s.party.code === 'NOTLISTED';
         return (
           <circle
             cx={p.x} cy={p.y} r={p.r}
