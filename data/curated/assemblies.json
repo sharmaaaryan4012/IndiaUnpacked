@@ -347,7 +347,7 @@
     "arunachal-pradesh": "The Assembly's NeVA roll lists 59 members but labels several with parties that did not contest the 2024 election (for example 'Janata Dal'), so it cannot be relied on.",
     "maharashtra": "The Assembly's NeVA roll lists only 4 members and the Legislature's site has no current party-wise list.",
     "sikkim": "The Assembly's NeVA roll returns no party data and its website did not respond.",
-    "telangana": "The Assembly's NeVA roll lists only 2 members and its website did not respond."
+    "telangana": "The Assembly's NeVA roll lists only 2 members, and on 30 November 2026 its website address redirected to an unrelated domain, so it was not used."
   },
   "councils": {
     "andhra-pradesh": {
@@ -390,6 +390,25 @@
         "CHAIRMAN": 1
       },
       "vacant": 5
+    },
+    "uttar-pradesh": {
+      "source": "https://uplc.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "via": "NeVA, Uttar Pradesh Legislative Council",
+      "parties": {
+        "BJP": 79,
+        "SP": 10,
+        "IND": 4,
+        "Apna Dal (S)": 1,
+        "JDL": 1,
+        "NISHAD": 1,
+        "RLD": 1,
+        "SBSP": 1,
+        "SHIKSHAK": 1
+      }
     }
+  },
+  "councilsUnverified": {
+    "maharashtra": "The Council's NeVA roll returns no members and the Legislature's site has no current list.",
+    "telangana": "The Council's NeVA roll lists only 1 member."
   }
 }

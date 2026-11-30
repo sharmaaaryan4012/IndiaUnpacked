@@ -519,6 +519,11 @@
       "name": "Chairman (listed separately by the House)",
       "coalition": "independent",
       "color": "#D8D2C6"
+    },
+    "SHIKSHAK": {
+      "name": "Shikshak Dal (non-political teachers' group)",
+      "coalition": "other",
+      "color": "#B0AC8C"
     }
   }
 }
