@@ -1,12 +1,19 @@
 ---
-import { nodes, edges, graph, cite, nodeById, incomingVerb } from '../lib/data';
+import { nodes as unionNodes, edges as unionEdges, graph, cite, incomingVerb } from '../lib/data';
+
+// Defaults to the Union graph; the state page passes the state template instead.
+interface Props { gNodes?: any[]; gEdges?: any[]; gColumns?: { id: string; label: string }[] }
+const nodes: any[] = Astro.props.gNodes ?? unionNodes;
+const edges: any[] = Astro.props.gEdges ?? unionEdges;
+const columns = Astro.props.gColumns ?? graph.columns;
+const nodeById = (id: string) => nodes.find((n) => n.id === id);
 
 const W = 196, H = 40, COLW = 246, ROWH = 50, TOP = 34;
-const colIndex = Object.fromEntries(graph.columns.map((c, i) => [c.id, i]));
+const colIndex = Object.fromEntries(columns.map((c, i) => [c.id, i]));
 const pos = Object.fromEntries(
   nodes.map((n) => [n.id, { x: colIndex[n.col] * COLW, y: TOP + n.row * ROWH, col: colIndex[n.col] }])
 );
-const width = COLW * (graph.columns.length - 1) + W + 2;
+const width = COLW * (columns.length - 1) + W + 2;
 const height = TOP + (Math.max(...nodes.map((n) => n.row)) + 1) * ROWH;
 
 // Wrap long titles onto two lines so nothing is cut off.
@@ -18,7 +25,7 @@ function lines(t: string): string[] {
   return [a, b.length > 28 ? b.slice(0, 27) + '…' : b];
 }
 
-function path(e: (typeof edges)[number]) {
+function path(e: any) {
   const s = pos[e.from], t = pos[e.to];
   const sy = s.y + H / 2, ty = t.y + H / 2;
   if (t.col > s.col) {
@@ -50,7 +57,7 @@ const clientEdges = edges.map((e, i) => ({
     <label for="office-select">Pick an office to trace who chooses it</label>
     <select id="office-select">
       <option value="">Choose an office</option>
-      {graph.columns.map((c) => (
+      {columns.map((c) => (
         <optgroup label={c.label}>
           {nodes.filter((n) => n.col === c.id).sort((a, b) => a.row - b.row).map((n) => <option value={n.id}>{n.title}</option>)}
         </optgroup>
@@ -64,7 +71,7 @@ const clientEdges = edges.map((e, i) => ({
           <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#c3baad" /></marker>
           <marker id="arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#f08a4b" /></marker>
         </defs>
-        {graph.columns.map((c, i) => (
+        {columns.map((c, i) => (
           <text class="col-label" x={i * COLW} y={16}>{c.label}</text>
         ))}
         <g class="edges">

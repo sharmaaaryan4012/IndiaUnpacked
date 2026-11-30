@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { nodes, states } from '../lib/data';
 export const GET: APIRoute = ({ site }) => {
-  const paths = ['/', '/chain/', '/parliament/', '/committees/', '/states/', '/delimitation/', '/glossary/', '/sources/', '/about/', '/terms/', '/privacy/',
+  const paths = ['/', '/chain/', '/chain/state/', '/parliament/', '/committees/', '/states/', '/delimitation/', '/glossary/', '/sources/', '/about/', '/terms/', '/privacy/',
     ...states.map((s) => `/states/${s.slug}/`), ...nodes.map((n) => `/offices/${n.id}/`)];
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${new URL(p, site).href}</loc></url>`).join('\n')}\n</urlset>\n`;
   return new Response(body, { headers: { 'Content-Type': 'application/xml' } });

@@ -104,7 +104,7 @@ const desc = `${s.name}: ${s.ls} Lok Sabha seats${s.rs ? `, ${s.rs} Rajya Sabha`
   {isState && (
     <>
       <h2>Who appoints whom in {s.name}</h2>
-      <p>{stateTemplate.note}</p>
+      <p>{stateTemplate.note} <a href="/chain/state/">See this chain animated</a>.</p>
       <ul class="edge-list">
         {tEdges.map((e: any) => (
           <li>

@@ -15,7 +15,7 @@ const err = (m) => errors.push(m);
 
 // Edges: endpoints exist and every edge cites a known source with a detail.
 const ids = new Set(graph.nodes.map((n) => n.id));
-const externalIds = new Set(['president-union', 'sc-collegium-union', 'parliament-union']);
+const externalIds = new Set(['president-union', 'sc-collegium-union', 'parliament-union', 'union-com']);
 const tmplIds = new Set(tmpl.nodes.map((n) => n.id));
 function checkEdges(edges, known, where) {
   for (const e of edges) {

@@ -1,13 +1,14 @@
 ---
-import Base from '../layouts/Base.astro';
-import AppointmentGraph from '../components/AppointmentGraph.astro';
-import { nodes, graph } from '../lib/data';
+import Base from '../../layouts/Base.astro';
+import AppointmentGraph from '../../components/AppointmentGraph.astro';
+import { nodes, graph } from '../../lib/data';
 const plays = ['cec', 'cbi-director', 'cji', 'lop-ls', 'cvc', 'nhrc-chair', 'pm', 'lokpal'];
 ---
 <Base title="The chain: who appoints whom" description="An animated map of who elects, selects, appoints and can remove each top office in India, from voters to the Chief Election Commissioner, with every link cited to the Constitution or an Act.">
   <p class="kicker">The chain</p>
   <h1>Follow any post back to the ballot</h1>
   <p class="lede">Pick an office, or hit play and let the site pick for you. The chain draws itself from the voters to the post, and every link shows the Article or Act behind it.</p>
+  <p><a href="/chain/state/">Switch to the chain inside a state</a>: MLAs, MLCs, the Speaker, Chief Minister and Governor.</p>
   <div class="play-row">
     <button type="button" class="btn primary" id="play" data-plays={plays.join(',')}>Play a chain</button>
     <span class="muted small" id="play-note"></span>

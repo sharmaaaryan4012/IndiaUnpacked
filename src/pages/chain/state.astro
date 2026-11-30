@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import AppointmentGraph from '../../components/AppointmentGraph.astro';
+import { stateTemplate } from '../../lib/data';
+---
+<Base title="The chain inside a state" description="Who elects, appoints and can remove a state's Chief Minister, Speaker, Governor, State Election Commissioner, Public Service Commission, Advocate General and High Court judges, with every link cited.">
+  <p class="kicker"><a href="/chain/">The chain</a> / Inside a state</p>
+  <h1>Follow a state post back to the ballot</h1>
+  <p class="lede">The same constitutional chain runs in every state: MLAs, MLCs where a Council exists, the Speaker, the Chief Minister, and the posts the Governor signs off on. Pick one and see who really chooses it, including the links that run back to the Union.</p>
+  <AppointmentGraph gNodes={stateTemplate.nodes} gEdges={stateTemplate.edges} gColumns={stateTemplate.columns} />
+  <p class="small muted">{stateTemplate.note} The Legislative Council and its Chairman exist only in Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh. See <a href="/states/">each state's page</a> for its own numbers.</p>
+</Base>
