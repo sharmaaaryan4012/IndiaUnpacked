@@ -28,9 +28,10 @@ const clientCommittees = committees.map((c) => {
 ---
 <div class="chambers" data-chambers>
   <svg class="flight" id="flight" aria-hidden="true"></svg>
+  <div class="seat-tip" id="seat-tip" role="status" hidden></div>
   {showPicker && (
     <div class="picker">
-      <label for="committee-select">Show a committee rising from its seats</label>
+      <label for="committee-select">Pick a committee and watch it rise out of the chamber. Tap any seat to see whose it is.</label>
       <div class="picker-row">
         <select id="committee-select">
           <option value="">No committee selected</option>
@@ -41,6 +42,7 @@ const clientCommittees = committees.map((c) => {
           ))}
         </select>
         <button type="button" class="btn" id="committee-clear">Clear</button>
+        <button type="button" class="btn" id="committee-copy">Copy link</button>
       </div>
     </div>
   )}
@@ -105,6 +107,7 @@ const clientCommittees = committees.map((c) => {
   .party-table summary { cursor: pointer; padding: 8px 0; color: var(--navy); min-height: 44px; }
   .committee-panel { margin-top: 24px; }
   .chambers { position: relative; }
+  .seat-tip { position: absolute; z-index: 6; max-width: 260px; padding: 8px 12px; border-radius: 8px; background: #1c242d; border: 1px solid var(--line-strong); color: var(--ink); font-size: 0.85rem; line-height: 1.35; pointer-events: none; transform: translate(-50%, calc(-100% - 12px)); }
   .flight { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 3; }
   .committee-stage { margin: 4px 0 18px; padding: 14px 16px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); }
   .stage-title { font-family: var(--font-serif); font-size: 1.25rem; margin: 0 0 4px; }
@@ -290,7 +293,27 @@ const clientCommittees = committees.map((c) => {
       if (updateUrl) history.replaceState(null, '', `?committee=${encodeURIComponent(id)}`);
     }
 
+    // Tap or click any seat to see whose seat it is: party, alliance, constituency, state.
+    const tip = document.getElementById('seat-tip')!;
+    let tipTimer = 0;
+    root.addEventListener('click', (e) => {
+      const c = (e.target as Element).closest('circle[data-seat]') as SVGCircleElement | null;
+      if (!c) { tip.hidden = true; return; }
+      const b = root!.getBoundingClientRect(), r = c.getBoundingClientRect();
+      tip.textContent = c.querySelector('title')?.textContent ?? '';
+      tip.style.left = `${Math.min(Math.max(r.left + r.width / 2 - b.left, 130), b.width - 130)}px`;
+      tip.style.top = `${r.top - b.top}px`;
+      tip.hidden = false;
+      clearTimeout(tipTimer);
+      tipTimer = window.setTimeout(() => (tip.hidden = true), 4000);
+    });
+
     select.addEventListener('change', () => show(select.value));
+    document.getElementById('committee-copy')?.addEventListener('click', async (e) => {
+      const b = e.currentTarget as HTMLButtonElement;
+      try { await navigator.clipboard.writeText(location.href); b.textContent = 'Link copied'; } catch { b.textContent = 'Use the address bar'; }
+      setTimeout(() => (b.textContent = 'Copy link'), 2200);
+    });
     document.getElementById('committee-clear')?.addEventListener('click', () => { select.value = ''; show(''); });
     const initial = new URLSearchParams(location.search).get('committee');
     if (initial && byId.has(initial)) { select.value = initial; show(initial, false); }

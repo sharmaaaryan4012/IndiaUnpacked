@@ -34,7 +34,7 @@ export const coalitions = partiesFile.coalitions as Record<string, { name: strin
 // ---------- States ----------
 export interface StateInfo {
   slug: string; name: string; type: 'state' | 'ut-legislature' | 'ut';
-  ls: number; lsProposed: number; rs: number; assembly?: number; council?: number;
+  ls: number; lsProposed: number; lsByPopulation?: number; rs: number; assembly?: number; council?: number;
   assemblyNominated?: string; governing?: string; head?: string; headCitation?: string;
   aliases?: string[]; sansadNames?: string[]; nameNote?: string; nameSource?: { label: string; url: string };
   delimitationThirdMember?: string;

@@ -1,12 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hemicycle from '../components/Hemicycle.astro';
-import { delimitation, states, party, coalitions, lokSabha, partyCounts, houseMeta } from '../lib/data';
+import Term from '../components/Term.astro';
+import { delimitation, states, party, coalitions, lokSabha, partyCounts, houseMeta, statesFile } from '../lib/data';
 
 const clientStates = states.map((s) => {
   const p = s.governing ? party(s.governing) : null;
   return {
-    slug: s.slug, name: s.name, type: s.type, ls: s.ls, lsProposed: s.lsProposed,
+    slug: s.slug, name: s.name, type: s.type, ls: s.ls, lsProposed: s.lsProposed, lsByPopulation: s.lsByPopulation ?? null,
     governing: p ? { name: p.name, color: p.color, coalition: coalitions[p.coalition].short, nda: p.coalition === 'nda' } : null,
     third: s.delimitationThirdMember ?? 'sec',
     lsParties: partyCounts(lokSabha.filter((x) => x.state === s.slug)).map((pc) => ({ name: pc.party.name, color: pc.party.color, count: pc.count, vacant: pc.party.code === 'VACANT' })),
@@ -19,14 +20,28 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
 <Base title="The proposed Delimitation Commission" description={desc}>
   <p class="kicker">Delimitation · introduced 30 November 2026</p>
   <h1>Who would redraw India's constituencies</h1>
-  <p class="lede">{delimitation.status} The Bills would raise every state's Lok Sabha seats by half, from {totalNow} to {totalNew}, keep each state's share frozen on the 1971 census until 2051, and hand the redrawing of boundaries to a three-member Commission. Pick a state to see who would sit on the Commission for it, and where each member's appointment comes from.</p>
+  <p class="lede">Every state's Lok Sabha seats go up by half, from {totalNow} to {totalNew}. Each state's share stays frozen on the 1971 census until 2051. A three-member Commission redraws the boundaries. <span class="muted">{delimitation.status}</span></p>
 
   <div class="picker">
-    <label for="state-select">State or union territory</label>
-    <select id="state-select">
-      {states.map((s) => <option value={s.slug}>{s.name}</option>)}
-    </select>
+    <label for="state-select">Pick your state or union territory</label>
+    <div class="picker-row">
+      <select id="state-select">
+        {states.map((s) => <option value={s.slug}>{s.name}</option>)}
+      </select>
+      <button type="button" class="btn copy-link" data-copy>Copy link</button>
+    </div>
   </div>
+
+  <section class="impact" aria-live="polite" aria-label="What the Bills mean for this state">
+    <p class="impact-line" data-impact-line></p>
+    <div class="tiles">
+      <div class="tile"><span class="n mono" data-t="now"></span><span class="l">Lok Sabha seats now</span></div>
+      <div class="tile hot"><span class="n mono" data-t="new"></span><span class="l">Under the Bills</span></div>
+      <div class="tile"><span class="n mono" data-t="pop"></span><span class="l">If shared by 2027 population</span></div>
+      <div class="tile"><span class="n mono" data-t="share"></span><span class="l">Share of the Lok Sabha, now and under the Bills</span></div>
+    </div>
+    <p class="asof">{statesFile.notes.lsByPopulation}</p>
+  </section>
 
   <div class="commission" id="commission" aria-live="polite">
     <div class="voting">
@@ -51,7 +66,7 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
       <p class="tally" data-tally></p>
     </div>
     <div class="associates">
-      <h2>Associate members <span class="muted small">no vote</span></h2>
+      <h2><Term id="associate-member">Associate members</Term> <span class="muted small">no vote</span></h2>
       <p><strong data-assoc-ls>5 Lok Sabha members</strong> from the state, nominated by the Speaker of the Lok Sabha, and <strong data-assoc-mla>5 members of the state Assembly</strong>, nominated by the Assembly's Speaker. {delimitation.associateRule}</p>
       <p class="small muted">Below, the state's Lok Sabha seats rise from the chamber: the Speaker picks the associate members from among them.</p>
       <Hemicycle seats={lokSabha} id="delim-ls" label="Lok Sabha seats, with the selected state's seats raised" />
@@ -60,14 +75,14 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
     </div>
   </div>
 
-  <h2>Lok Sabha seats by state, now and under the Bills</h2>
-  <p>Each state's seats rise by half, rounded up. PRS Legislative Research compares this with what a fresh allocation on projected 2027 population would give; see their table for that comparison.</p>
+  <h2>Every state, now, under the Bills, and by population</h2>
+  <p>Each state's seats rise by half, rounded up. The last column is what projected 2027 population alone would give, from PRS Legislative Research.</p>
   <div class="table-scroll">
     <table id="seat-table">
-      <thead><tr><th>State or UT</th><th class="num">Seats now</th><th class="num">Under the Bills</th><th class="num">Change</th></tr></thead>
+      <thead><tr><th>State or UT</th><th class="num">Now</th><th class="num">Under the Bills</th><th class="num">By population</th><th class="num">Bills vs population</th></tr></thead>
       <tbody>
-        {states.map((s) => <tr data-row={s.slug}><td>{s.name}</td><td class="num">{s.ls}</td><td class="num">{s.lsProposed}</td><td class="num">+{s.lsProposed - s.ls}</td></tr>)}
-        <tr><th>Total</th><th class="num">{totalNow}</th><th class="num">{totalNew}</th><th class="num">+{totalNew - totalNow}</th></tr>
+        {states.map((s) => { const d = s.lsProposed - (s.lsByPopulation ?? s.lsProposed); return <tr data-row={s.slug}><td>{s.name}</td><td class="num">{s.ls}</td><td class="num">{s.lsProposed}</td><td class="num">{s.lsByPopulation}</td><td class:list={['num', { up: d > 0, down: d < 0 }]}>{d > 0 ? `+${d}` : d}</td></tr>; })}
+        <tr><th>Total</th><th class="num">{totalNow}</th><th class="num">{totalNew}</th><th class="num">{states.reduce((a, s) => a + (s.lsByPopulation ?? 0), 0)}</th><th class="num"></th></tr>
       </tbody>
     </table>
   </div>
@@ -85,7 +100,20 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
 </Base>
 
 <style>
-  .picker { margin: 20px 0; display: flex; flex-direction: column; gap: 6px; max-width: 420px; }
+  .picker { margin: 20px 0 12px; display: flex; flex-direction: column; gap: 6px; max-width: 520px; }
+  .picker-row { display: flex; gap: 8px; }
+  .picker-row select { flex: 1; }
+  .impact { margin: 8px 0 36px; }
+  .impact-line { font-family: var(--font-serif); font-weight: 600; font-size: clamp(1.3rem, 3vw, 1.9rem); line-height: 1.2; max-width: 40ch; margin-bottom: 16px; }
+  .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 760px) { .tiles { grid-template-columns: 1fr 1fr; } }
+  .tile { border: 1px solid var(--line-strong); border-radius: 10px; padding: 14px; background: var(--paper-2); display: flex; flex-direction: column; gap: 4px; }
+  .tile.hot { border-color: var(--red-sandstone); }
+  .tile .n { font-size: clamp(1.5rem, 4vw, 2.2rem); color: var(--ink); line-height: 1.1; }
+  .tile.hot .n { color: var(--red-sandstone); }
+  .tile .l { font-size: 0.85rem; color: var(--ink-2); }
+  :global(td.up) { color: #8fc27a; }
+  :global(td.down) { color: #f08a4b; }
   .commission { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; align-items: start; }
   @media (max-width: 900px) { .commission { grid-template-columns: 1fr; } }
   .commission h2 { margin-top: 0.4em; }
@@ -105,7 +133,7 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
 </style>
 
 <script>
-  type S = { slug: string; name: string; type: string; ls: number; lsProposed: number; governing: { name: string; color: string; coalition: string; nda: boolean } | null; third: string; lsParties: { name: string; color: string; count: number; vacant: boolean }[] };
+  type S = { slug: string; name: string; type: string; ls: number; lsProposed: number; lsByPopulation: number | null; governing: { name: string; color: string; coalition: string; nda: boolean } | null; third: string; lsParties: { name: string; color: string; count: number; vacant: boolean }[] };
   const data = JSON.parse(document.getElementById('delim-data')!.textContent!) as { states: S[]; exceptions: Record<string, string> };
   const sel = document.getElementById('state-select') as HTMLSelectElement;
   const hemi = document.getElementById('delim-ls')!;
@@ -115,6 +143,18 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
   function show(slug: string, push = true) {
     const s = data.states.find((x) => x.slug === slug);
     if (!s) return;
+    const now = data.states.reduce((a, x) => a + x.ls, 0), nu = data.states.reduce((a, x) => a + x.lsProposed, 0);
+    const pct = (a: number, b: number) => `${((100 * a) / b).toFixed(2)}%`;
+    q('[data-t="now"]').textContent = String(s.ls);
+    q('[data-t="new"]').textContent = String(s.lsProposed);
+    q('[data-t="pop"]').textContent = s.lsByPopulation == null ? 'n/a' : String(s.lsByPopulation);
+    q('[data-t="share"]').textContent = `${pct(s.ls, now)} → ${pct(s.lsProposed, nu)}`;
+    const gap = s.lsByPopulation == null ? 0 : s.lsProposed - s.lsByPopulation;
+    q('[data-impact-line]').textContent = gap > 0
+      ? `${s.name} goes from ${s.ls} to ${s.lsProposed} seats: ${gap} more than its 2027 population alone would give.`
+      : gap < 0
+      ? `${s.name} goes from ${s.ls} to ${s.lsProposed} seats: ${-gap} fewer than its 2027 population alone would give.`
+      : `${s.name} goes from ${s.ls} to ${s.lsProposed} seats, about what its 2027 population would give.`;
     const who = q('[data-third-who]'), trace = q('[data-third-trace]'), tally = q('[data-tally]');
     if (s.third === 'governor-nominee') {
       who.textContent = 'A person nominated by the Governor (the Bill names no State Election Commissioner for this state).';
@@ -141,6 +181,12 @@ const desc = 'The proposed Delimitation Commission under the Delimitation (Secon
     if (push) history.replaceState(null, '', `?state=${slug}`);
   }
   sel.addEventListener('change', () => show(sel.value));
+  document.querySelector<HTMLButtonElement>('[data-copy]')?.addEventListener('click', async (e) => {
+    const b = e.currentTarget as HTMLButtonElement;
+    try { await navigator.clipboard.writeText(location.href); b.textContent = 'Link copied'; }
+    catch { b.textContent = 'Copy failed: use the address bar'; }
+    setTimeout(() => (b.textContent = 'Copy link'), 2200);
+  });
   const initial = new URLSearchParams(location.search).get('state');
   show(initial && data.states.some((s) => s.slug === initial) ? initial : 'uttar-pradesh', false);
 </script>

@@ -1,0 +1,12 @@
+---
+// Inline jargon link: dotted underline, plain-English meaning on hover, full entry on the glossary page.
+import glossary from '../../data/curated/glossary.json';
+interface Props { id: string }
+const t = glossary.terms.find((x) => x.id === Astro.props.id);
+if (!t) throw new Error(`Unknown glossary term ${Astro.props.id}`);
+---
+<a class="term-link" href={`/glossary/#${t.id}`} title={t.short}><slot /></a>
+<style>
+  .term-link { color: inherit; text-decoration: underline dotted var(--navy); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  .term-link:hover { color: var(--navy); }
+</style>

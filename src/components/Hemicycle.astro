@@ -1,5 +1,5 @@
 ---
-import { hemicycle, type Seat } from '../lib/data';
+import { hemicycle, stateBySlug, coalitions, type Seat } from '../lib/data';
 
 interface Props {
   seats: Seat[];
@@ -12,7 +12,13 @@ interface Props {
 const { seats, id, label, width = 600, neutral = false, stagger = false } = Astro.props;
 const { pts, height } = hemicycle(seats.length, width);
 const pad = 16; // headroom so raised seats are not clipped
-const stateName = (s: Seat) => s.state;
+const stateName = (s: Seat) => (s.state === 'nominated' ? 'Nominated by the President' : stateBySlug(s.state)?.name ?? s.state);
+const describe = (s: Seat) => {
+  if (s.party.code === 'VACANT') return `Vacant seat · ${stateName(s)}`;
+  if (s.party.code === 'UNVERIFIED') return 'Seat';
+  const al = coalitions[s.party.coalition]?.short;
+  return [s.party.name + (al && !['independent', 'nominated'].includes(s.party.coalition) ? ` (${al})` : ''), s.constituency, stateName(s), s.termEnds ? `term ends ${s.termEnds}` : ''].filter(Boolean).join(' · ');
+};
 ---
 <figure class="hemi" id={id} data-house={seats[0]?.house}>
   <svg viewBox={`0 ${-pad} ${width} ${height + pad}`} role="img" aria-label={label} preserveAspectRatio="xMidYMax meet">
@@ -23,12 +29,12 @@ const stateName = (s: Seat) => s.state;
         return (
           <circle
             cx={p.x} cy={p.y} r={p.r}
-            data-seat={s.id} data-party={s.party.code} data-coalition={s.party.coalition} data-state={stateName(s)}
+            data-seat={s.id} data-party={s.party.code} data-coalition={s.party.coalition} data-state={s.state}
             class={vacant ? 'vacant' : neutral ? 'neutral' : undefined}
             fill={vacant || neutral ? undefined : s.party.color}
             style={stagger ? `--i:${i}` : undefined}
           >
-            <title>{vacant ? `Vacant seat, ${s.state}` : `${s.party.name}${s.nominated ? ' (nominated)' : ''}${s.constituency ? `, ${s.constituency}` : ''}`}</title>
+            <title>{describe(s)}</title>
           </circle>
         );
       })}

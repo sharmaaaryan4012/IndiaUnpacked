@@ -20,7 +20,7 @@ const nav = [
   { href: '/committees/', label: 'Committees' },
   { href: '/states/', label: 'States' },
   { href: '/delimitation/', label: 'Delimitation' },
-  { href: '/sources/', label: 'Sources' },
+  { href: '/glossary/', label: 'Jargon' },
 ];
 const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 const year = new Date().getFullYear();
@@ -95,6 +95,7 @@ const siteLd = {
         </div>
         <nav aria-label="Footer">
           <a href="/about/">Method</a>
+          <a href="/glossary/">Jargon buster</a>
           <a href="/sources/">Sources</a>
           <a href="/terms/">Terms</a>
           <a href="/privacy/">Privacy</a>

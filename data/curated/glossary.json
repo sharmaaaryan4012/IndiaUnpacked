@@ -1,0 +1,22 @@
+{
+  "terms": [
+    { "id": "lok-sabha", "term": "Lok Sabha", "short": "House of the People: 543 members elected directly by voters for five years.", "cite": "Art. 81, 83(2)" },
+    { "id": "rajya-sabha", "term": "Rajya Sabha", "short": "Council of States: 233 members elected by state and UT legislators, plus 12 nominated by the President. A third retire every two years.", "cite": "Art. 80, 83(1)" },
+    { "id": "majority", "term": "Majority (272)", "short": "Half of the Lok Sabha's 543 seats plus one. Whoever can command it forms the government.", "cite": "Art. 75(3)" },
+    { "id": "nda", "term": "NDA", "short": "National Democratic Alliance: the BJP-led coalition that governs at the Union. Coalitions are political arrangements, not legal ones.", "cite": "" },
+    { "id": "india-bloc", "term": "INDIA bloc", "short": "Indian National Developmental Inclusive Alliance: the main opposition coalition, led by the Congress.", "cite": "" },
+    { "id": "lop", "term": "Leader of the Opposition (LoP)", "short": "Leader of the largest party not in government, recognised by the Speaker or Chairman. Sits on several selection panels.", "cite": "LoP Act, 1977, s. 2" },
+    { "id": "council-of-ministers", "term": "Council of Ministers", "short": "The PM and all ministers. Its advice binds the President, which is why most 'President appoints' decisions are really the government's.", "cite": "Art. 74, 75" },
+    { "id": "formal-appointment", "term": "Formal appointment", "short": "When the President or a Governor signs an appointment that someone else actually chose. Shown as a dotted line on the chain.", "cite": "Art. 74(1), 163(1)" },
+    { "id": "collegium", "term": "Collegium", "short": "The Chief Justice of India and the four senior-most Supreme Court judges, who recommend judges for appointment. Created by Supreme Court judgments, not by the text of the Constitution.", "cite": "Second Judges Case (1993), Third Judges Case (1998)" },
+    { "id": "selection-panel", "term": "Selection panel", "short": "A committee set up by an Act to pick a post such as the CEC, CBI Director or CVC. The President or Union government then formally appoints the person it picks.", "cite": "e.g. CEC Act 2023, s. 7" },
+    { "id": "cec", "term": "CEC", "short": "Chief Election Commissioner: heads the Election Commission, which runs national and state elections.", "cite": "Art. 324" },
+    { "id": "drsc", "term": "Departmentally related standing committee", "short": "One of 24 committees of MPs from both Houses that examine a group of ministries, their budgets and Bills.", "cite": "Rules of Procedure, Lok Sabha" },
+    { "id": "pac", "term": "Public Accounts Committee", "short": "Examines the CAG's audit of government spending. By convention chaired by an opposition MP.", "cite": "Rules of Procedure, Lok Sabha" },
+    { "id": "delimitation", "term": "Delimitation", "short": "Redrawing constituency boundaries and deciding how many seats each state gets. The share of seats between states has been frozen on the 1971 census since 1976.", "cite": "Art. 82, 170" },
+    { "id": "associate-member", "term": "Associate member", "short": "An MP or MLA who assists the Delimitation Commission for their state but cannot vote on its decisions.", "cite": "Delimitation (Second) Bill, 2026" },
+    { "id": "legislative-council", "term": "Legislative Council", "short": "A state's upper house. Only six states have one: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh.", "cite": "Art. 169, 171" },
+    { "id": "special-majority", "term": "Special majority", "short": "A majority of the House's total membership and two-thirds of those present and voting. Needed to remove a judge or the CEC.", "cite": "Art. 124(4)" },
+    { "id": "nominated-member", "term": "Nominated member", "short": "One of 12 Rajya Sabha members picked by the President for expertise in literature, science, art or social service.", "cite": "Art. 80(3)" }
+  ]
+}

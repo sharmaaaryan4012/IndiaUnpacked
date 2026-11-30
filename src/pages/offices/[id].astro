@@ -11,6 +11,8 @@ const ins = edges.filter((e) => e.to === n.id);
 const outs = edges.filter((e) => e.from === n.id);
 const groups = new Map<string, typeof ins>();
 for (const e of ins) groups.set(incomingVerb(e), [...(groups.get(incomingVerb(e)) ?? []), e]);
+// Every Article and section behind this office, for quick revision.
+const refs = [...new Set(ins.flatMap((e) => e.citation.map(cite)).map((c) => (c.url.includes('constitution') ? c.detail : `${c.label.split(' (')[0].replace(/^Chief Election Commissioner and Other Election Commissioners.*$/, 'CEC Act, 2023')}: ${c.detail}`)))];
 const outVerb = (t: string) => ({ member: 'Sits on', removes: 'Can remove', elects: 'Elects', appoints: 'Appoints', selects: 'Selects', recommends: 'Recommends', nominates: 'Nominates', advises: 'Advises', confidence: 'Its confidence keeps in office', recognises: 'Recognises' } as Record<string, string>)[t] ?? t;
 const desc = `${n.title} (India): who chooses it, who formally appoints it and who can remove it, with each rule cited to the Constitution or the Act behind it.`;
 const ld = {
@@ -24,6 +26,7 @@ const ld = {
   <h1>{n.title}{n.status === 'proposed' && <span class="status proposed">proposed</span>}</h1>
   <p class="lede">{n.summary}</p>
   {n.measure && <p><strong>{n.measure}</strong></p>}
+  {refs.length > 0 && <p class="notes mono"><span>For your notes</span>{refs.join(' · ')}</p>}
   <dl class="facts-dl">
     {n.tenure && <><dt>Tenure</dt><dd>{n.tenure}</dd></>}
     {n.removal && <><dt>Removal</dt><dd>{n.removal}</dd></>}
@@ -68,5 +71,7 @@ const ld = {
   .facts-dl dd { margin: 0; }
   @media (max-width: 560px) { .facts-dl { grid-template-columns: 1fr; } .facts-dl dd { margin-bottom: 8px; } }
   .edge-list { list-style: none; padding: 0; }
+  .notes { margin: 16px 0; padding: 10px 12px; border: 1px dashed var(--line-strong); border-radius: 8px; font-size: 0.8rem; color: var(--ink-2); }
+  .notes span { display: block; color: var(--navy); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.7rem; margin-bottom: 4px; }
   .edge-list > li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 </style>

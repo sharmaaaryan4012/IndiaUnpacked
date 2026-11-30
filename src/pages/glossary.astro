@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import glossary from '../../data/curated/glossary.json';
+const terms = [...glossary.terms].sort((a, b) => a.term.localeCompare(b.term));
+const ld = {
+  '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'India Unpacked jargon buster',
+  hasDefinedTerm: terms.map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.short })),
+};
+---
+<Base title="Jargon buster" description="Plain-English meanings of the terms on India Unpacked: collegium, LoP, NDA, INDIA bloc, delimitation, special majority and more, each with the Article behind it." jsonLd={ld}>
+  <p class="kicker">Jargon buster</p>
+  <h1>Every term, in one line</h1>
+  <p class="lede">The words you will meet on this site, with the Article or law behind each. Tap a letter to jump.</p>
+  <nav class="az" aria-label="Terms">{terms.map((t) => <a href={`#${t.id}`}>{t.term}</a>)}</nav>
+  <dl class="terms">
+    {terms.map((t) => (
+      <div class="term" id={t.id}>
+        <dt>{t.term}</dt>
+        <dd>{t.short}{t.cite && <span class="cite mono">{t.cite}</span>}</dd>
+      </div>
+    ))}
+  </dl>
+</Base>
+<style>
+  .az { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 28px; }
+  .az a { font-size: 0.85rem; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 999px; text-decoration: none; color: var(--ink-2); min-height: 36px; }
+  .az a:hover { border-color: var(--navy); color: var(--ink); }
+  .terms { margin: 0; }
+  .term { padding: 18px 0; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+  .term:target { background: var(--paper-2); padding-inline: 12px; border-radius: 6px; }
+  dt { font-family: var(--font-serif); font-weight: 600; font-size: 1.3rem; margin-bottom: 4px; }
+  dd { margin: 0; color: var(--ink-2); max-width: 70ch; }
+  .cite { display: inline-block; margin-left: 10px; font-size: 0.78rem; color: var(--red-sandstone); }
+</style>

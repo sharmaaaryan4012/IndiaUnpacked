@@ -5,7 +5,8 @@
     "rsSeats": "Rajya Sabha seats per state and UT are fixed by the Fourth Schedule to the Constitution.",
     "assembly": "Assembly strength is fixed by Art. 170 and, for UTs with legislatures, by the relevant Act of Parliament.",
     "governing": "The party of the Chief Minister, cross-checked against Wikipedia's list of current chief ministers on 30 November 2026. To be confirmed against each state government's own website before launch.",
-    "composition": "Party-wise strength of each Assembly and Council is not yet entered. ECI publishes results, not current strength after by-elections and defections, and each Assembly publishes its roll in a different format. Seats are shown without party colour until each roll is checked."
+    "composition": "Party-wise strength of each Assembly and Council is not yet entered. ECI publishes results, not current strength after by-elections and defections, and each Assembly publishes its roll in a different format. Seats are shown without party colour until each roll is checked.",
+    "lsByPopulation": "What each state would get if 824 Lok Sabha seats were shared by projected 2027 population instead (PRS Legislative Research, Table 1, 'Scaled to 824' column, using National Commission on Population projections). Totals 821 because of rounding."
   },
   "governingSource": {
     "label": "Chief minister (India): current list (Wikipedia, cross-check)",
@@ -21,7 +22,8 @@
       "rs": 11,
       "assembly": 175,
       "council": 58,
-      "governing": "TDP"
+      "governing": "TDP",
+      "lsByPopulation": 30
     },
     {
       "slug": "arunachal-pradesh",
@@ -31,7 +33,8 @@
       "lsProposed": 3,
       "rs": 1,
       "assembly": 60,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 3
     },
     {
       "slug": "assam",
@@ -41,7 +44,8 @@
       "lsProposed": 21,
       "rs": 7,
       "assembly": 126,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 21
     },
     {
       "slug": "bihar",
@@ -52,7 +56,8 @@
       "rs": 16,
       "assembly": 243,
       "council": 75,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 75
     },
     {
       "slug": "chhattisgarh",
@@ -62,7 +67,8 @@
       "lsProposed": 17,
       "rs": 5,
       "assembly": 90,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 18
     },
     {
       "slug": "goa",
@@ -72,7 +78,8 @@
       "lsProposed": 3,
       "rs": 1,
       "assembly": 40,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 3
     },
     {
       "slug": "gujarat",
@@ -82,7 +89,8 @@
       "lsProposed": 39,
       "rs": 11,
       "assembly": 182,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 42
     },
     {
       "slug": "haryana",
@@ -92,7 +100,8 @@
       "lsProposed": 15,
       "rs": 5,
       "assembly": 90,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 18
     },
     {
       "slug": "himachal-pradesh",
@@ -102,7 +111,8 @@
       "lsProposed": 6,
       "rs": 3,
       "assembly": 68,
-      "governing": "INC"
+      "governing": "INC",
+      "lsByPopulation": 4
     },
     {
       "slug": "jharkhand",
@@ -112,7 +122,8 @@
       "lsProposed": 21,
       "rs": 6,
       "assembly": 81,
-      "governing": "JMM"
+      "governing": "JMM",
+      "lsByPopulation": 24
     },
     {
       "slug": "karnataka",
@@ -123,7 +134,8 @@
       "rs": 12,
       "assembly": 224,
       "council": 75,
-      "governing": "INC"
+      "governing": "INC",
+      "lsByPopulation": 39
     },
     {
       "slug": "keralam",
@@ -141,7 +153,8 @@
       "nameSource": {
         "label": "Parliament passes Bill to rename Kerala as Keralam (All India Radio News, 12 Aug 2026)",
         "url": "https://newsonair.gov.in/bill-altering-name-of-state-of-kerala-to-keralam-gets-nod-from-parliament/"
-      }
+      },
+      "lsByPopulation": 21
     },
     {
       "slug": "madhya-pradesh",
@@ -151,7 +164,8 @@
       "lsProposed": 44,
       "rs": 11,
       "assembly": 230,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 51
     },
     {
       "slug": "maharashtra",
@@ -162,7 +176,8 @@
       "rs": 19,
       "assembly": 288,
       "council": 78,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 73
     },
     {
       "slug": "manipur",
@@ -172,7 +187,8 @@
       "lsProposed": 3,
       "rs": 1,
       "assembly": 60,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 3
     },
     {
       "slug": "meghalaya",
@@ -183,7 +199,8 @@
       "rs": 1,
       "assembly": 60,
       "governing": "NPP",
-      "delimitationThirdMember": "governor-nominee"
+      "delimitationThirdMember": "governor-nominee",
+      "lsByPopulation": 3
     },
     {
       "slug": "mizoram",
@@ -193,7 +210,8 @@
       "lsProposed": 2,
       "rs": 1,
       "assembly": 40,
-      "governing": "ZPM"
+      "governing": "ZPM",
+      "lsByPopulation": 1
     },
     {
       "slug": "nagaland",
@@ -204,7 +222,8 @@
       "rs": 1,
       "assembly": 60,
       "governing": "NPF",
-      "delimitationThirdMember": "governor-nominee"
+      "delimitationThirdMember": "governor-nominee",
+      "lsByPopulation": 1
     },
     {
       "slug": "odisha",
@@ -214,7 +233,8 @@
       "lsProposed": 32,
       "rs": 10,
       "assembly": 147,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 27
     },
     {
       "slug": "punjab",
@@ -224,7 +244,8 @@
       "lsProposed": 20,
       "rs": 7,
       "assembly": 117,
-      "governing": "AAP"
+      "governing": "AAP",
+      "lsByPopulation": 18
     },
     {
       "slug": "rajasthan",
@@ -234,7 +255,8 @@
       "lsProposed": 38,
       "rs": 10,
       "assembly": 200,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 48
     },
     {
       "slug": "sikkim",
@@ -244,7 +266,8 @@
       "lsProposed": 2,
       "rs": 1,
       "assembly": 32,
-      "governing": "SKM"
+      "governing": "SKM",
+      "lsByPopulation": 1
     },
     {
       "slug": "tamil-nadu",
@@ -254,7 +277,8 @@
       "lsProposed": 59,
       "rs": 18,
       "assembly": 234,
-      "governing": "TVK"
+      "governing": "TVK",
+      "lsByPopulation": 43
     },
     {
       "slug": "telangana",
@@ -265,7 +289,8 @@
       "rs": 7,
       "assembly": 119,
       "council": 40,
-      "governing": "INC"
+      "governing": "INC",
+      "lsByPopulation": 22
     },
     {
       "slug": "tripura",
@@ -275,7 +300,8 @@
       "lsProposed": 3,
       "rs": 1,
       "assembly": 60,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 3
     },
     {
       "slug": "uttar-pradesh",
@@ -286,7 +312,8 @@
       "rs": 31,
       "assembly": 403,
       "council": 100,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 137
     },
     {
       "slug": "uttarakhand",
@@ -296,7 +323,8 @@
       "lsProposed": 8,
       "rs": 3,
       "assembly": 70,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 7
     },
     {
       "slug": "west-bengal",
@@ -306,7 +334,8 @@
       "lsProposed": 63,
       "rs": 16,
       "assembly": 294,
-      "governing": "BJP"
+      "governing": "BJP",
+      "lsByPopulation": 57
     },
     {
       "slug": "delhi",
@@ -322,7 +351,8 @@
       "assembly": 70,
       "governing": "BJP",
       "head": "Lieutenant Governor",
-      "headCitation": "Art. 239, 239AA"
+      "headCitation": "Art. 239, 239AA",
+      "lsByPopulation": 13
     },
     {
       "slug": "jammu-and-kashmir",
@@ -339,7 +369,8 @@
       "assemblyNominated": "Up to 5 members nominated by the Lieutenant Governor",
       "governing": "J&KNC",
       "head": "Lieutenant Governor",
-      "headCitation": "Art. 239; Jammu and Kashmir Reorganisation Act, 2019"
+      "headCitation": "Art. 239; Jammu and Kashmir Reorganisation Act, 2019",
+      "lsByPopulation": 7
     },
     {
       "slug": "puducherry",
@@ -352,7 +383,8 @@
       "assemblyNominated": "Up to 3 members nominated by the Union government",
       "governing": "AINRC",
       "head": "Lieutenant Governor",
-      "headCitation": "Art. 239, 239A; Government of Union Territories Act, 1963"
+      "headCitation": "Art. 239, 239A; Government of Union Territories Act, 1963",
+      "lsByPopulation": 1
     },
     {
       "slug": "andaman-and-nicobar-islands",
@@ -362,7 +394,8 @@
       "lsProposed": 2,
       "rs": 0,
       "head": "Lieutenant Governor",
-      "headCitation": "Art. 239"
+      "headCitation": "Art. 239",
+      "lsByPopulation": 1
     },
     {
       "slug": "chandigarh",
@@ -372,7 +405,8 @@
       "lsProposed": 2,
       "rs": 0,
       "head": "Administrator (the Governor of Punjab)",
-      "headCitation": "Art. 239"
+      "headCitation": "Art. 239",
+      "lsByPopulation": 1
     },
     {
       "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
@@ -382,7 +416,8 @@
       "lsProposed": 3,
       "rs": 0,
       "head": "Administrator",
-      "headCitation": "Art. 239"
+      "headCitation": "Art. 239",
+      "lsByPopulation": 3
     },
     {
       "slug": "ladakh",
@@ -392,7 +427,8 @@
       "lsProposed": 2,
       "rs": 0,
       "head": "Lieutenant Governor",
-      "headCitation": "Art. 239; Jammu and Kashmir Reorganisation Act, 2019"
+      "headCitation": "Art. 239; Jammu and Kashmir Reorganisation Act, 2019",
+      "lsByPopulation": 1
     },
     {
       "slug": "lakshadweep",
@@ -402,7 +438,8 @@
       "lsProposed": 2,
       "rs": 0,
       "head": "Administrator",
-      "headCitation": "Art. 239"
+      "headCitation": "Art. 239",
+      "lsByPopulation": 1
     }
   ],
   "extraParties": {

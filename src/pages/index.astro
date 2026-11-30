@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Hemicycle from '../components/Hemicycle.astro';
+import Term from '../components/Term.astro';
 import { SITE, lokSabha, coalitionCounts, houseMeta, committees } from '../lib/data';
 import vista from '../../data/curated/vista.json';
 
@@ -43,8 +44,9 @@ const ld = {
       <div class="step-grid">
         <div>
           <h2>543 seats. One majority line.</h2>
-          <p>Every five years, voters in 543 constituencies each send one member to the Lok Sabha. Cross <span class="mono">272</span> and you form the government. Right now the NDA holds <strong class="count" data-to={n('nda')}>{n('nda')}</strong>.</p>
+          <p>Every five years, voters in 543 constituencies each send one member to the Lok Sabha. Cross <Term id="majority"><span class="mono">272</span></Term> and you form the government. Right now the <Term id="nda">NDA</Term> holds <strong class="count" data-to={n('nda')}>{n('nda')}</strong>.</p>
           <p class="small muted">Lok Sabha Secretariat, fetched {houseMeta.ls.fetchedOn}. <a href="/parliament/">Every seat, by party</a></p>
+          <p class="notes mono"><span>For your notes</span> Art. 81 (543 seats) · Art. 83(2) (five years) · Art. 75(3) (majority)</p>
         </div>
         <div class="fill"><Hemicycle seats={lokSabha} id="story-ls" label={`Lok Sabha: NDA ${n('nda')}, INDIA ${n('india')}, others and vacant seats`} stagger /></div>
       </div>
@@ -55,8 +57,9 @@ const ld = {
       <div class="step-grid">
         <div>
           <h2>The President appoints. The majority decides.</h2>
-          <p>The President appoints as Prime Minister whoever commands the Lok Sabha (Art. 75). The PM then picks the ministers, and their advice binds the President (Art. 74). So most "appointed by the President" posts are really chosen one step upstream.</p>
+          <p>The President appoints as Prime Minister whoever commands the Lok Sabha (Art. 75). The PM then picks the ministers, and the <Term id="council-of-ministers">Council of Ministers'</Term> advice binds the President (Art. 74). So most "appointed by the President" posts are really chosen one step upstream.</p>
           <p><a href="/chain/#pm">Watch the PM's chain draw itself</a></p>
+          <p class="notes mono"><span>For your notes</span> Art. 75(1) (PM and ministers) · Art. 74(1) (advice binds the President)</p>
         </div>
         <ol class="flow mono" aria-label="Voters to Lok Sabha to Prime Minister to President">
           <li>Voters</li><li>Lok Sabha</li><li>Prime Minister</li><li>Council of Ministers</li><li class="soft">President signs</li>
@@ -71,6 +74,7 @@ const ld = {
           <h2>Six watchdogs. One chair.</h2>
           <p>The Prime Minister chairs the panels that pick the Chief Election Commissioner, the CBI Director, the Central Vigilance Commissioner, the Chief Information Commissioner, the Lokpal and the NHRC chair. Count who else sits on each and the maths changes.</p>
           <p><a href="/committees/">See each panel's split</a></p>
+          <p class="notes mono"><span>For your notes</span> CEC Act 2023, s. 7 · DSPE Act, s. 4A · CVC Act, s. 4 · RTI Act, s. 12(3) · Lokpal Act, s. 4 · PHRA, s. 4</p>
         </div>
         <ul class="panels">
           <li><a href="/parliament/?committee=stat-cec"><span class="mono big">2/3</span> CEC panel from the governing side</a></li>
@@ -86,8 +90,9 @@ const ld = {
       <div class="step-grid">
         <div>
           <h2>The one chain that skips the ballot.</h2>
-          <p>Supreme Court and High Court judges are picked by the collegium: the Chief Justice and the senior-most judges. The government can send a name back once. Removing a judge takes a special majority in both Houses.</p>
+          <p>Supreme Court and High Court judges are picked by the <Term id="collegium">collegium</Term>: the Chief Justice and the senior-most judges. The government can send a name back once. Removing a judge takes a special majority in both Houses.</p>
           <p><a href="/chain/#sc-judges">Trace a Supreme Court judge</a></p>
+          <p class="notes mono"><span>For your notes</span> Art. 124(2), 217(1) (appointment) · Art. 124(4) (removal)</p>
         </div>
         <ol class="flow mono" aria-label="Collegium to President to judges">
           <li>CJI + 4 senior judges</li><li class="soft">Government may return once</li><li class="soft">President signs</li><li>Supreme Court judge</li>
@@ -100,8 +105,9 @@ const ld = {
       <div class="step-grid">
         <div>
           <h2><span class="count mono" data-from="543" data-to="824">824</span> seats, if the Bills pass.</h2>
-          <p>Introduced on 30 November 2026: every state's Lok Sabha seats up by half, each state's share frozen until 2051, and a three-member Commission to redraw the boundaries. Two of its three voting members trace to the Union government.</p>
+          <p>Introduced on 30 November 2026: every state's Lok Sabha seats up by half, each state's share frozen until 2051, and a three-member Commission to redraw the boundaries (<Term id="delimitation">delimitation</Term>). Two of its three voting members trace to the Union government.</p>
           <p><a href="/delimitation/">Pick your state</a></p>
+          <p class="notes mono"><span>For your notes</span> Art. 81, 82, 170 · Constitution (132nd Amendment) Bill, 2026</p>
         </div>
         <div class="bars" aria-hidden="true"><span style="--w:66%">543 now</span><span style="--w:100%">824 proposed</span></div>
       </div>
@@ -140,10 +146,13 @@ const ld = {
   .vista-card .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted); font: 500 0.8rem var(--font-mono); padding: 10px; cursor: pointer; min-height: 44px; }
   .vista-note { margin: 8px 0 0; }
   .nojs { position: absolute; bottom: 60px; left: var(--gutter); }
-  @media (max-width: 700px) {
+  @media (max-width: 1199px) {
     .hero { height: auto; min-height: 0; }
-    .hero-copy { position: relative; left: auto; top: auto; padding: 24px var(--gutter) 8px; }
-    .scene { position: relative; height: 62svh; min-height: 380px; }
+    .hero-copy { position: relative; left: auto; top: auto; padding: 28px var(--gutter) 8px; max-width: 720px; }
+    .scene { position: relative; height: 64svh; min-height: 380px; }
+    .hero.focused .hero-copy { opacity: 1; }
+  }
+  @media (max-width: 700px) {
     .hero-copy h1 { font-size: 2.3rem; }
     .hero-copy .lede { font-size: 1rem; }
     .vista-card { bottom: 40px; left: var(--gutter); right: var(--gutter); width: auto; }
@@ -170,6 +179,8 @@ const ld = {
   .panels a { display: block; padding: 16px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--paper-2); color: var(--ink-2); text-decoration: none; min-height: 44px; }
   .panels a:hover { border-color: var(--navy); }
   .panels .big { display: block; font-size: 2rem; color: var(--red-sandstone); line-height: 1.1; }
+  .notes { margin-top: 18px; padding: 10px 12px; border-left: 0; border: 1px dashed var(--line-strong); border-radius: 8px; font-size: 0.8rem; color: var(--ink-2); max-width: 60ch; }
+  .notes span { display: block; color: var(--navy); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.7rem; margin-bottom: 4px; }
   .bars { display: flex; flex-direction: column; gap: 12px; }
   .bars span { display: block; width: 0; padding: 12px 14px; border-radius: 6px; background: var(--paper-3); color: var(--ink); font: 500 0.9rem var(--font-mono); white-space: nowrap; transition: width 1200ms cubic-bezier(.2,.7,.2,1); }
   .bars span + span { background: var(--red-sandstone); color: #1a0f08; }

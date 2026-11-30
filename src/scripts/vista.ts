@@ -293,10 +293,11 @@ export function mountVista(o: VistaOptions) {
     camera.fov = portrait ? 50 : 38;
     // Phones: look along the diagonal so the whole axis fits a tall screen.
     if (portrait) { home.pos.set(100, 150, 112); home.target.set(-12, 0, 8); }
+    else if (w < 1150) { home.pos.set(-2, 98, 132); home.target.set(-6, 0, 10); }
     else { home.pos.set(-2, 140, 190); home.target.set(-2, 0, 12); }
     if (!selected && !fly) { camera.position.copy(home.pos); controls.target.copy(home.target); }
     // On wide screens, shift the scene right so the headline has clear space on the left.
-    if (w >= 900) camera.setViewOffset(w, h, -w * 0.13, -h * 0.06, w, h);
+    if (w >= 1150) camera.setViewOffset(w, h, -w * 0.13, -h * 0.06, w, h);
     else if (portrait) camera.setViewOffset(w, h, -w * 0.06, h * 0.2, w, h);
     else camera.clearViewOffset();
     camera.updateProjectionMatrix();
@@ -329,10 +330,21 @@ export function mountVista(o: VistaOptions) {
     controls.update();
     renderer.render(scene, camera);
     const w = o.canvas.clientWidth, h = o.canvas.clientHeight;
+    // Place labels, nudging any that would overlap an earlier one upward so names never stack.
+    const placed: { x: number; y: number; w: number; h: number }[] = [];
     for (const [id, el] of labelEls) {
       v.copy(anchors.get(id)!).project(camera);
       const off = v.z > 1 || Math.abs(v.x) > 1.05 || Math.abs(v.y) > 1.05;
-      el.style.transform = `translate(${((v.x + 1) / 2) * w}px, ${((1 - v.y) / 2) * h}px) translate(-50%, -100%)`;
+      const lw = el.offsetWidth, lh = el.offsetHeight;
+      const x = ((v.x + 1) / 2) * w;
+      let y = ((1 - v.y) / 2) * h;
+      for (let k = 0; k < 2; k++) {
+        const hit = placed.find((p) => Math.abs(p.x - x) < (p.w + lw) / 2 + 2 && Math.abs(p.y - y) < (p.h + lh) / 2 + 2);
+        if (!hit) break;
+        y = hit.y - (hit.h + lh) / 2 - 3;
+      }
+      if (!off) placed.push({ x, y, w: lw, h: lh });
+      el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -100%)`;
       el.style.visibility = off ? 'hidden' : 'visible';
     }
   };
