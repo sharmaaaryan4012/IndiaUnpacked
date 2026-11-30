@@ -1,0 +1,50 @@
+---
+import { hemicycle, type Seat } from '../lib/data';
+
+interface Props {
+  seats: Seat[];
+  id: string;
+  label: string;
+  width?: number;
+  neutral?: boolean; // draw without party colour (e.g. unverified Assembly rolls)
+}
+const { seats, id, label, width = 600, neutral = false } = Astro.props;
+const { pts, height } = hemicycle(seats.length, width);
+const pad = 16; // headroom so raised seats are not clipped
+const stateName = (s: Seat) => s.state;
+---
+<figure class="hemi" id={id} data-house={seats[0]?.house}>
+  <svg viewBox={`0 ${-pad} ${width} ${height + pad}`} role="img" aria-label={label} preserveAspectRatio="xMidYMax meet">
+    <g class="seats">
+      {seats.map((s, i) => {
+        const p = pts[i];
+        const vacant = s.party.code === 'VACANT';
+        return (
+          <circle
+            cx={p.x} cy={p.y} r={p.r}
+            data-seat={s.id} data-party={s.party.code} data-coalition={s.party.coalition} data-state={stateName(s)}
+            class={vacant ? 'vacant' : neutral ? 'neutral' : undefined}
+            fill={vacant || neutral ? undefined : s.party.color}
+          >
+            <title>{vacant ? `Vacant seat, ${s.state}` : `${s.party.name}${s.nominated ? ' (nominated)' : ''}${s.constituency ? `, ${s.constituency}` : ''}`}</title>
+          </circle>
+        );
+      })}
+    </g>
+  </svg>
+  <figcaption class="sr-only">{label}</figcaption>
+</figure>
+
+<style>
+  .hemi { margin: 0; }
+  .hemi svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .hemi circle { stroke: rgba(43, 36, 31, 0.28); stroke-width: 0.6; transform-box: fill-box; transform-origin: center; transition: transform 420ms cubic-bezier(.2,.8,.2,1), opacity 300ms ease; }
+  .hemi circle.vacant { fill: var(--vacant); stroke: var(--line-strong); stroke-width: 1; }
+  .hemi circle.neutral { fill: var(--paper-3); stroke: var(--line-strong); }
+  :global(.hemi.has-selection) circle { opacity: 0.16; }
+  :global(.hemi.has-selection) circle.raised { opacity: 1; stroke: var(--ink); stroke-width: 1.2; }
+  :global(.hemi) circle.raised { transform: translateY(-12px) scale(1.9); }
+  :global(.hemi) circle.raised.chair { stroke-width: 2.2; }
+  :global(.hemi.many) circle.raised { transform: translateY(-7px) scale(1.3); }
+  :global(.hemi.has-selection) circle.pool { opacity: 0.85; }
+</style>

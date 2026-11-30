@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-11-30",
+  "note": "The same constitutional chain applies in every state. Union territories differ: see each UT's page.",
+  "nodes": [
+    { "id": "s-voters", "title": "Voters of the state", "kind": "electorate", "political": false },
+    { "id": "s-assembly", "title": "Legislative Assembly", "kind": "house", "political": true },
+    { "id": "s-council", "title": "Legislative Council", "kind": "house", "political": true, "bicameralOnly": true },
+    { "id": "s-governor", "title": "Governor", "kind": "office", "political": false },
+    { "id": "s-cm", "title": "Chief Minister", "kind": "office", "political": true },
+    { "id": "s-com", "title": "State Council of Ministers", "kind": "collective", "political": true },
+    { "id": "s-speaker", "title": "Speaker of the Assembly", "kind": "office", "political": true },
+    { "id": "s-council-chair", "title": "Chairman of the Council", "kind": "office", "political": true, "bicameralOnly": true },
+    { "id": "s-sec", "title": "State Election Commissioner", "kind": "office", "political": false },
+    { "id": "s-psc", "title": "State Public Service Commission", "kind": "office", "political": false },
+    { "id": "s-ag", "title": "Advocate General", "kind": "office", "political": false },
+    { "id": "s-hc", "title": "High Court judges", "kind": "office", "political": false }
+  ],
+  "edges": [
+    { "from": "s-voters", "to": "s-assembly", "type": "elects", "citation": ["constitution:Art. 170, 326"] },
+    { "from": "s-assembly", "to": "s-council", "type": "elects", "condition": "One third of Council members are elected by MLAs; others by local bodies, graduates and teachers", "citation": ["constitution:Art. 171(3)"], "bicameralOnly": true },
+    { "from": "s-governor", "to": "s-council", "type": "nominates", "formal": true, "condition": "About one sixth of the Council, on the state government's advice", "citation": ["constitution:Art. 171(3)(e), 171(5)"], "bicameralOnly": true },
+    { "from": "president-union", "to": "s-governor", "type": "appoints", "formal": true, "condition": "On the advice of the Union Council of Ministers; holds office during the President's pleasure", "citation": ["constitution:Art. 155, 156(1), 74(1)"] },
+    { "from": "s-assembly", "to": "s-cm", "type": "confidence", "condition": "The Council of Ministers is collectively responsible to the Assembly", "citation": ["constitution:Art. 164(2)"] },
+    { "from": "s-governor", "to": "s-cm", "type": "appoints", "formal": true, "condition": "The person who commands an Assembly majority", "citation": ["constitution:Art. 164(1)"] },
+    { "from": "s-cm", "to": "s-com", "type": "recommends", "condition": "Other ministers are appointed by the Governor on the CM's advice", "citation": ["constitution:Art. 164(1)"] },
+    { "from": "s-com", "to": "s-governor", "type": "advises", "condition": "Except where the Constitution leaves a matter to the Governor's discretion", "citation": ["constitution:Art. 163(1)"] },
+    { "from": "s-assembly", "to": "s-speaker", "type": "elects", "citation": ["constitution:Art. 178, 179(c)"] },
+    { "from": "s-council", "to": "s-council-chair", "type": "elects", "citation": ["constitution:Art. 182"], "bicameralOnly": true },
+    { "from": "s-governor", "to": "s-sec", "type": "appoints", "formal": true, "condition": "On the state government's advice", "citation": ["constitution:Art. 243K(1), 163(1)"] },
+    { "from": "s-com", "to": "s-sec", "type": "recommends", "condition": "The state government's choice; the Constitution sets no selection panel", "citation": ["constitution:Art. 243K(1)"] },
+    { "from": "parliament-union", "to": "s-sec", "type": "removes", "condition": "Only in the manner of a High Court judge: an address by both Houses of Parliament", "citation": ["constitution:Art. 243K(2), 217(1)(b)"] },
+    { "from": "s-governor", "to": "s-psc", "type": "appoints", "formal": true, "condition": "On the state government's advice", "citation": ["constitution:Art. 316(1)"] },
+    { "from": "president-union", "to": "s-psc", "type": "removes", "condition": "After a Supreme Court inquiry, or for listed disqualifications", "citation": ["constitution:Art. 317"] },
+    { "from": "s-governor", "to": "s-ag", "type": "appoints", "formal": true, "condition": "On the state government's advice; holds office during the Governor's pleasure", "citation": ["constitution:Art. 165"] },
+    { "from": "sc-collegium-union", "to": "s-hc", "type": "selects", "condition": "SC collegium with the High Court collegium; the Governor is consulted", "citation": ["constitution:Art. 217(1)"] },
+    { "from": "president-union", "to": "s-hc", "type": "appoints", "formal": true, "citation": ["constitution:Art. 217(1)"] }
+  ]
+}

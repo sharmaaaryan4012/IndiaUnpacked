@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/data';
+---
+<Base title="Method" description="How India Unpacked is built: what counts as a source, why it shows titles and not names, where party colour is and is not used, and how often the data is refreshed.">
+  <p class="kicker">Method</p>
+  <h1>How this site is built</h1>
+  <h2>Structure, not verdicts</h2>
+  <p>The site shows who elects, selects, appoints and can remove each office, and counts how many selectors come from the governing side. It does not describe any office as captured, biased or independent. Readers draw their own conclusions.</p>
+  <h2>Every link is cited</h2>
+  <p>Each arrow on the appointment graph carries the Article of the Constitution or the section of the Act that creates it. The build fails if an arrow has no citation. Where a rule is before the courts or only proposed, the arrow is marked as such.</p>
+  <h2>Formal and effective appointment</h2>
+  <p>The President formally appoints most of the posts here, but acts on the advice of the Council of Ministers (Article 74). Where a panel or the government actually makes the choice, the site shows both: the panel's choice as a solid line and the President's formal appointment as a dotted one.</p>
+  <h2>Titles, not names</h2>
+  <p>Offices are shown by title. Seats are shown by party and constituency. The site uses officeholders' seats only to place a dot in the right chamber; it does not publish their names.</p>
+  <h2>Where party colour appears</h2>
+  <p>Party colour is used only for elected and political offices: Members of Parliament, ministers, presiding officers and the party leading each state government. Judges, the Election Commission, the CAG, commissions and other independent posts are always drawn without party colour.</p>
+  <h2>Where the numbers come from</h2>
+  <p>The Election Commission publishes election results but not the current strength of each House after by-elections, resignations and defections. Current seats come from the Lok Sabha and Rajya Sabha Secretariats through Digital Sansad, and committee rosters from the same Secretariats. Each count shows the date it was fetched. Coalition membership is not an official status, so it is compiled from party announcements and listed on the <a href="/sources/">Sources</a> page.</p>
+  <h2>What is not finished</h2>
+  <p>Party-wise strength of the state Assemblies and Legislative Councils is not yet entered; those chambers are drawn without party colour until each roll has been checked against the Assembly's own records. Links to central Acts point to India Code until section-level links are added.</p>
+  <h2>Corrections</h2>
+  <p>If something is wrong, get in touch through <a href={SITE.portfolio}>saaryan.com</a> with the page and the official source, and it will be fixed and dated.</p>
+</Base>

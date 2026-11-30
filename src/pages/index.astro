@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import AppointmentGraph from '../components/AppointmentGraph.astro';
+import { SITE, nodes, graph, lokSabha, rajyaSabha, coalitionCounts, coalitions, houseMeta } from '../lib/data';
+
+const ls = coalitionCounts(lokSabha);
+const rs = coalitionCounts(rajyaSabha);
+const get = (arr: { coalition: string; count: number }[], c: string) => arr.find((x) => x.coalition === c)?.count ?? 0;
+const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={SITE.name} description={SITE.description}>
+  <p class="kicker">Who appoints whom</p>
+  <h1>The chain of choice behind India's institutions</h1>
+  <p class="lede">Every arrow on this page is a rule from the Constitution or an Act of Parliament. Pick an office and follow it back to the voters: who elects, who selects, who formally appoints on whose advice, and who can remove.</p>
+
+  <ul class="facts">
+    <li><span class="big">{get(ls, 'nda')} of 543</span> Lok Sabha seats held by the NDA <span class="muted">({get(ls, 'india')} INDIA, {get(ls, 'vacant')} vacant)</span></li>
+    <li><span class="big">{get(rs, 'nda')} of 245</span> Rajya Sabha seats held by the NDA <span class="muted">({get(rs, 'india')} INDIA, {get(rs, 'nominated')} nominated without party)</span></li>
+    <li><span class="big">2 of 3</span> members of the panel that selects the Chief Election Commissioner come from the governing side</li>
+  </ul>
+  <p class="asof">Seat counts from the Lok Sabha and Rajya Sabha Secretariats, fetched {fmt(houseMeta.ls.fetchedOn)}. Coalitions are compiled from party announcements; see <a href="/sources/">Sources</a>.</p>
+
+  <AppointmentGraph />
+
+  <h2>Every office on the map</h2>
+  <div class="offices">
+    {graph.columns.map((c) => (
+      <section>
+        <h3>{c.label}</h3>
+        <ul class="card-list">
+          {nodes.filter((n) => n.col === c.id).sort((a, b) => a.row - b.row).map((n) => (
+            <li><a href={`/offices/${n.id}/`}>{n.title}{n.status === 'proposed' && <span class="meta">Proposed</span>}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .facts { list-style: none; padding: 0; margin: 24px 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .facts li { padding: 14px 16px 14px 0; }
+  .facts li + li { border-left: 1px solid var(--line); padding-left: 16px; }
+  @media (max-width: 700px) { .facts li + li { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); } }
+  .big { display: block; font-family: var(--font-serif); font-size: 1.6rem; color: var(--ink); }
+</style>

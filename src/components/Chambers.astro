@@ -1,0 +1,170 @@
+---
+// Both Houses side by side, plus a committee picker that raises each member out of their seat.
+import Hemicycle from './Hemicycle.astro';
+import {
+  lokSabha, rajyaSabha, partyCounts, coalitionCounts, coalitions, houseMeta, committees, committeeGroups,
+  committeeSplit, governingShare, committeesFetchedOn, partiesFile,
+} from '../lib/data';
+
+interface Props { showPicker?: boolean }
+const { showPicker = true } = Astro.props;
+const fmt = (d?: string | null) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
+
+const houses = [
+  { key: 'ls', id: 'lok-sabha', seats: lokSabha, meta: houseMeta.ls, majority: 272 },
+  { key: 'rs', id: 'rajya-sabha', seats: rajyaSabha, meta: houseMeta.rs, majority: 123 },
+] as const;
+
+const clientCommittees = committees.map((c) => {
+  const share = governingShare(c);
+  return {
+    id: c.id, name: c.name, group: c.group, constitutedOn: fmt(c.constitutedOn), servicedBy: c.servicedBy ?? '',
+    source: c.source ?? '', statutory: !!c.statutory, selects: c.selects ?? '', summary: c.summary ?? '',
+    members: c.members.map((m) => ({ seat: m.seat, house: m.house, role: m.role, label: m.label ?? '', political: m.political ?? true })),
+    split: committeeSplit(c), gov: share.gov, total: share.total,
+    cites: (c.citation ?? []).map((x) => ({ url: x.url, detail: x.detail })),
+  };
+});
+---
+<div class="chambers" data-chambers>
+  {showPicker && (
+    <div class="picker">
+      <label for="committee-select">Show a committee rising from its seats</label>
+      <div class="picker-row">
+        <select id="committee-select">
+          <option value="">No committee selected</option>
+          {committeeGroups.map((g) => (
+            <optgroup label={g}>
+              {committees.filter((c) => c.group === g).map((c) => <option value={c.id}>{c.name}</option>)}
+            </optgroup>
+          ))}
+        </select>
+        <button type="button" class="btn" id="committee-clear">Clear</button>
+      </div>
+    </div>
+  )}
+
+  <div class="chamber-grid">
+    {houses.map((h) => {
+      const cc = coalitionCounts(h.seats);
+      return (
+        <section class="chamber" id={h.id} aria-labelledby={`${h.id}-h`}>
+          <h2 id={`${h.id}-h`}>{h.meta.title} <span class="muted small">{h.meta.total} seats · majority {h.majority}</span></h2>
+          <Hemicycle seats={h.seats} id={`hemi-${h.key}`} label={`${h.meta.title}: ${h.meta.total} seats coloured by party, opposition on the left and the governing NDA on the right.`} />
+          <p class="coalition-line">
+            {cc.map((c) => <span><strong>{c.count}</strong> {c.coalition === 'vacant' ? 'vacant' : coalitions[c.coalition].short}</span>)}
+          </p>
+          <details class="party-table">
+            <summary>Party-wise seats</summary>
+            <div class="table-scroll">
+              <table>
+                <thead><tr><th>Party</th><th>Alliance</th><th class="num">Seats</th></tr></thead>
+                <tbody>
+                  {partyCounts(h.seats).map((pc) => (
+                    <tr>
+                      <td><span class:list={['swatch', { vacant: pc.party.code === 'VACANT' }]} style={pc.party.code === 'VACANT' ? undefined : `background:${pc.party.color}`}></span>{pc.party.name}{pc.party.note && <div class="small muted">{pc.party.note}</div>}</td>
+                      <td>{pc.party.code === 'VACANT' ? '' : coalitions[pc.party.coalition].short}</td>
+                      <td class="num">{pc.count}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </details>
+          <p class="asof">Source: <a href={h.meta.source}>{h.meta.title} Secretariat, Digital Sansad</a>, fetched {fmt(h.meta.fetchedOn)}.</p>
+        </section>
+      );
+    })}
+  </div>
+
+  {showPicker && (
+    <section class="panel committee-panel" id="committee-panel" aria-live="polite" hidden>
+      <div id="committee-body"></div>
+    </section>
+  )}
+  <p class="asof">{partiesFile.note} Committee rosters fetched {fmt(committeesFetchedOn)}.</p>
+  <script type="application/json" id="committee-data" set:html={JSON.stringify(clientCommittees)} />
+</div>
+
+<style>
+  .picker { margin: 8px 0 20px; }
+  .picker-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .picker-row select { flex: 1 1 280px; max-width: 640px; }
+  .chamber-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 28px; }
+  .chamber h2 { margin-top: 0.6em; }
+  .coalition-line { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.95rem; margin: 8px 0; }
+  .party-table summary { cursor: pointer; padding: 8px 0; color: var(--navy); min-height: 44px; }
+  .committee-panel { margin-top: 24px; }
+</style>
+
+<style is:global>
+  .split-bar { display: flex; height: 14px; border: 1px solid var(--line-strong); border-radius: 2px; overflow: hidden; margin: 8px 0; }
+  .split-bar span { display: block; height: 100%; }
+  .split-bar span.hollow { background: repeating-linear-gradient(45deg, var(--paper), var(--paper) 3px, var(--paper-3) 3px, var(--paper-3) 6px); }
+  .off-chamber { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .off-chamber li { border: 1.5px solid var(--ink-2); border-radius: 2px; padding: 6px 10px; background: var(--paper); font-size: 0.92rem; }
+  .off-chamber li.political { border-style: dashed; }
+</style>
+
+<script>
+  type Member = { seat: string | null; house: string; role: string; label: string; political: boolean };
+  type C = { id: string; name: string; group: string; constitutedOn: string; servicedBy: string; source: string; statutory: boolean; selects: string; summary: string; members: Member[]; split: { label: string; color: string; count: number }[]; gov: number; total: number; cites: { url: string; detail: string }[] };
+  const root = document.querySelector<HTMLElement>('[data-chambers]');
+  const dataEl = document.getElementById('committee-data');
+  const select = document.getElementById('committee-select') as HTMLSelectElement | null;
+  if (root && dataEl && select) {
+    const list = JSON.parse(dataEl.textContent!) as C[];
+    const byId = new Map(list.map((c) => [c.id, c]));
+    const panel = document.getElementById('committee-panel')!;
+    const body = document.getElementById('committee-body')!;
+    const hemis = root.querySelectorAll<HTMLElement>('.hemi');
+    const esc = (s: string) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]!);
+
+    function clear() {
+      for (const h of hemis) h.classList.remove('has-selection');
+      for (const c of root!.querySelectorAll('circle.raised')) c.classList.remove('raised', 'chair');
+      panel.hidden = true;
+    }
+
+    function show(id: string, updateUrl = true) {
+      const c = byId.get(id);
+      clear();
+      if (!c) { if (updateUrl) history.replaceState(null, '', location.pathname); return; }
+      const seats = c.members.filter((m) => m.seat);
+      let delay = 0;
+      for (const m of seats) {
+        const el = root!.querySelector<SVGCircleElement>(`circle[data-seat="${m.seat}"]`);
+        if (!el) continue;
+        el.style.transitionDelay = `${Math.min(delay, 900)}ms`;
+        delay += 18;
+        requestAnimationFrame(() => el.classList.add('raised'));
+        if (m.role === 'chair') el.classList.add('chair');
+      }
+      for (const h of hemis) { h.classList.add('has-selection'); h.classList.toggle('many', seats.length > 15); }
+      const off = c.members.filter((m) => !m.seat);
+      const lsN = c.members.filter((m) => m.house === 'ls').length, rsN = c.members.filter((m) => m.house === 'rs').length;
+      const totalSplit = c.split.reduce((a, s) => a + s.count, 0);
+      const chair = c.members.find((m) => m.role === 'chair');
+      let html = `<p class="kicker">${esc(c.group)}</p><h2 style="margin-top:0">${esc(c.name)}</h2>`;
+      if (c.summary) html += `<p>${esc(c.summary)}</p>`;
+      if (c.selects) html += `<p>Selects: <strong>${esc(c.selects)}</strong></p>`;
+      html += `<p>${c.members.length} members${lsN ? `, ${lsN} from the Lok Sabha` : ''}${rsN ? `, ${rsN} from the Rajya Sabha` : ''}${off.length ? `, ${off.length} from outside Parliament or not fixed by law` : ''}. Raised seats show where each member sits; the outlined seat is the chair.</p>`;
+      if (c.total) html += `<p><strong>${c.gov} of ${c.total}</strong> members with a party seat are from the governing NDA.</p>`;
+      html += `<div class="split-bar" role="img" aria-label="Party split">${c.split.map((s) => `<span title="${esc(s.label)}: ${s.count}" class="${s.color.endsWith('00') ? 'hollow' : ''}" style="width:${(100 * s.count) / totalSplit}%;${s.color.endsWith('00') ? '' : `background:${s.color}`}"></span>`).join('')}</div>`;
+      html += `<ul class="legend">${c.split.map((s) => `<li><span class="swatch${s.color.endsWith('00') ? ' neutral' : ''}" style="${s.color.endsWith('00') ? '' : `background:${s.color}`}"></span>${esc(s.label)} ${s.count}</li>`).join('')}</ul>`;
+      if (off.length) html += `<h3>Members who do not sit in either House, or whose seat is not fixed</h3><ul class="off-chamber">${off.map((m) => `<li class="${m.political ? 'political' : ''}">${esc(m.label || 'Member')}</li>`).join('')}</ul><p class="small muted">Non-political offices such as the Chief Justice of India are drawn without party colour.</p>`;
+      if (chair && !chair.seat && chair.label) html += `<p class="small">Chair: ${esc(chair.label)}</p>`;
+      const meta = [c.constitutedOn && `Constituted ${esc(c.constitutedOn)}`, c.servicedBy && `serviced by the ${esc(c.servicedBy)}`].filter(Boolean).join(', ');
+      if (meta) html += `<p class="asof">${meta}. <a href="${esc(c.source)}">Official roster</a></p>`;
+      if (c.cites.length) html += `<h3>Law</h3><ul class="cites">${c.cites.map((x) => `<li><a href="${esc(x.url)}">${esc(x.detail)}</a></li>`).join('')}</ul>`;
+      body.innerHTML = html;
+      panel.hidden = false;
+      if (updateUrl) history.replaceState(null, '', `?committee=${encodeURIComponent(id)}`);
+    }
+
+    select.addEventListener('change', () => show(select.value));
+    document.getElementById('committee-clear')?.addEventListener('click', () => { select.value = ''; show(''); });
+    const initial = new URLSearchParams(location.search).get('committee');
+    if (initial && byId.has(initial)) { select.value = initial; show(initial, false); }
+  }
+</script>

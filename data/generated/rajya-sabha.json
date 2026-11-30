@@ -1,0 +1,1715 @@
+{
+ "fetchedOn": "2026-11-30",
+ "source": "https://sansad.in/rs/members",
+ "totalSeats": 245,
+ "seats": [
+  {
+   "id": "rs-1929",
+   "state": "Keralam",
+   "party": "IUML",
+   "partyName": "Indian Union Muslim League",
+   "termEnds": "2027-04-23"
+  },
+  {
+   "id": "rs-2556",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2690",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2562",
+   "state": "Bihar",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2628",
+   "state": "Jharkhand",
+   "party": "JMM",
+   "partyName": "Jharkhand Mukti Morcha",
+   "termEnds": "2030-05-03"
+  },
+  {
+   "id": "rs-2572",
+   "state": "Nominated",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-09-13"
+  },
+  {
+   "id": "rs-2710",
+   "state": "Uttarakhand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2248",
+   "state": "Maharashtra",
+   "party": "RPI (ATWL)",
+   "partyName": "Republican Party of India (ATHAWALE)",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2641",
+   "state": "Andhra Pradesh",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2586",
+   "state": "Andhra Pradesh",
+   "party": "YSRCP",
+   "partyName": "Yuvajana Sramika Rythu Congress Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-1964",
+   "state": "Uttar Pradesh",
+   "party": "SP",
+   "partyName": "Samajwadi Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2064",
+   "state": "Assam",
+   "party": "AGP",
+   "partyName": "Asom Gana Parishad",
+   "termEnds": "2031-06-14"
+  },
+  {
+   "id": "rs-2558",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2533",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2617",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2577",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2677",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2597",
+   "state": "Haryana",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2527",
+   "state": "Andhra Pradesh",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party",
+   "termEnds": "2028-06-21"
+  },
+  {
+   "id": "rs-2631",
+   "state": "Keralam",
+   "party": "IUML",
+   "partyName": "Indian Union Muslim League",
+   "termEnds": "2030-07-01"
+  },
+  {
+   "id": "rs-2600",
+   "state": "Karnataka",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2667",
+   "state": "Haryana",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2618",
+   "state": "Uttarakhand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2640",
+   "state": "Tripura",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2620",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2543",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2664",
+   "state": "Assam",
+   "party": "UPP(L)",
+   "partyName": "UNITED PEOPLES PARTY (LIBERAL)",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2666",
+   "state": "Haryana",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2498",
+   "state": "Keralam",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)",
+   "termEnds": "2027-04-23"
+  },
+  {
+   "id": "rs-2522",
+   "state": "Punjab",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-09"
+  },
+  {
+   "id": "rs-2687",
+   "state": "Tamil Nadu",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2384",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2551",
+   "state": "Uttar Pradesh",
+   "party": "RLD",
+   "partyName": "Rashtriya Lok Dal",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2607",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2343",
+   "state": "Tamil Nadu",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2694",
+   "state": "Andhra Pradesh",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-503",
+   "state": "Telangana",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2691",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2477",
+   "state": "Rajasthan",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2541",
+   "state": "Odisha",
+   "party": "BJD",
+   "partyName": "Biju Janata Dal",
+   "termEnds": "2028-07-01"
+  },
+  {
+   "id": "rs-2608",
+   "state": "Maharashtra",
+   "party": "SS",
+   "partyName": "Shiv Sena",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2576",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2507",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2695",
+   "state": "Manipur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2653",
+   "state": "Tamil Nadu",
+   "party": "AIADMK",
+   "partyName": "All India Anna Dravida Munnetra Kazhagam",
+   "termEnds": "2031-07-24"
+  },
+  {
+   "id": "rs-2537",
+   "state": "Tamil Nadu",
+   "party": "AIADMK",
+   "partyName": "All India Anna Dravida Munnetra Kazhagam",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2594",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2529",
+   "state": "Telangana",
+   "party": "BRS",
+   "partyName": "Bharat Rashtra Samithi",
+   "termEnds": "2028-06-21"
+  },
+  {
+   "id": "rs-2435",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2626",
+   "state": "Rajasthan",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-03"
+  },
+  {
+   "id": "rs-2717",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2624",
+   "state": "Rajasthan",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-03"
+  },
+  {
+   "id": "rs-2621",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2535",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2606",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2661",
+   "state": "Assam",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2589",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2374",
+   "state": "National Capital Territory of Delhi",
+   "party": "AAP",
+   "partyName": "Aam Aadmi Party",
+   "termEnds": "2030-01-27"
+  },
+  {
+   "id": "rs-2654",
+   "state": "Punjab",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-09"
+  },
+  {
+   "id": "rs-2688",
+   "state": "Rajasthan",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2603",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2678",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2649",
+   "state": "Tamil Nadu",
+   "party": "MNM",
+   "partyName": "Makkal Needhi Maiam",
+   "termEnds": "2031-07-24"
+  },
+  {
+   "id": "rs-2609",
+   "state": "Maharashtra",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2198",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2567",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2028-07-06"
+  },
+  {
+   "id": "rs-2386",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2566",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2028-07-06"
+  },
+  {
+   "id": "rs-2652",
+   "state": "Tamil Nadu",
+   "party": "AIADMK",
+   "partyName": "All India Anna Dravida Munnetra Kazhagam",
+   "termEnds": "2031-07-24"
+  },
+  {
+   "id": "rs-2578",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2660",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2538",
+   "state": "Karnataka",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-30"
+  },
+  {
+   "id": "rs-2648",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2031-07-12"
+  },
+  {
+   "id": "rs-2613",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2686",
+   "state": "Maharashtra",
+   "party": "NCP",
+   "partyName": "Nationalist Congress Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2426",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2379",
+   "state": "Bihar",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2591",
+   "state": "Bihar",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2579",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2534",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2700",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2704",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2295",
+   "state": "Uttar Pradesh",
+   "party": "SP",
+   "partyName": "Samajwadi Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2703",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-06-25"
+  },
+  {
+   "id": "rs-2482",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-06-25"
+  },
+  {
+   "id": "rs-2702",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-06-25"
+  },
+  {
+   "id": "rs-2623",
+   "state": "Odisha",
+   "party": "BJD",
+   "partyName": "Biju Janata Dal",
+   "termEnds": "2030-04-03"
+  },
+  {
+   "id": "rs-2656",
+   "state": "Jammu & Kashmir",
+   "party": "J&KNC",
+   "partyName": "J&K National Conference",
+   "termEnds": "2031-10-24"
+  },
+  {
+   "id": "rs-2516",
+   "state": "Nagaland",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2528",
+   "state": "Andhra Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-21"
+  },
+  {
+   "id": "rs-2605",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2512",
+   "state": "Himachal Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2555",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2685",
+   "state": "Bihar",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2679",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2684",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2447",
+   "state": "Odisha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2168",
+   "state": "Bihar",
+   "party": "RLM",
+   "partyName": "Rashtriya Lok Morcha",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2705",
+   "state": "Mizoram",
+   "party": "ZPM",
+   "partyName": "Zoram Peoples Movement",
+   "termEnds": "2032-07-19"
+  },
+  {
+   "id": "rs-2557",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2584",
+   "state": "Sikkim",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-02-23"
+  },
+  {
+   "id": "rs-2544",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2598",
+   "state": "Himachal Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2561",
+   "state": "Bihar",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2565",
+   "state": "Jharkhand",
+   "party": "JMM",
+   "partyName": "Jharkhand Mukti Morcha",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2599",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2582",
+   "state": "National Capital Territory of Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-01-27"
+  },
+  {
+   "id": "rs-2680",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2026-07-16"
+  },
+  {
+   "id": "rs-2610",
+   "state": "Telangana",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2540",
+   "state": "Odisha",
+   "party": "BJD",
+   "partyName": "Biju Janata Dal",
+   "termEnds": "2028-07-01"
+  },
+  {
+   "id": "rs-2416",
+   "state": "Keralam",
+   "party": "KC(M)",
+   "partyName": "Kerala Congress (M)",
+   "termEnds": "2030-07-01"
+  },
+  {
+   "id": "rs-2659",
+   "state": "Tamil Nadu",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2510",
+   "state": "Assam",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2646",
+   "state": "Nominated",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2031-07-12"
+  },
+  {
+   "id": "rs-2513",
+   "state": "Keralam",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2611",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2634",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2673",
+   "state": "Odisha",
+   "party": "BJD",
+   "partyName": "Biju Janata Dal",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2518",
+   "state": "Punjab",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-09"
+  },
+  {
+   "id": "rs-2663",
+   "state": "Assam",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2585",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2030-03-07"
+  },
+  {
+   "id": "rs-2683",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2204",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2353",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2701",
+   "state": "Karnataka",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-25"
+  },
+  {
+   "id": "rs-2604",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2511",
+   "state": "Assam",
+   "party": "UPP(L)",
+   "partyName": "UNITED PEOPLES PARTY (LIBERAL)",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2709",
+   "state": "Uttar Pradesh",
+   "party": "SP",
+   "partyName": "Samajwadi Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2596",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2460",
+   "state": "Chhattisgarh",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2645",
+   "state": "Nominated",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2031-07-12"
+  },
+  {
+   "id": "rs-2288",
+   "state": "Karnataka",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-30"
+  },
+  {
+   "id": "rs-2554",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2181",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2658",
+   "state": "Jammu & Kashmir",
+   "party": "J&KNC",
+   "partyName": "J&K National Conference",
+   "termEnds": "2031-10-24"
+  },
+  {
+   "id": "rs-2708",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2515",
+   "state": "Keralam",
+   "party": "CPI",
+   "partyName": "Communist Party of India",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2714",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2711",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2081",
+   "state": "Jharkhand",
+   "party": "IND.",
+   "partyName": "Independent & Others",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2699",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-208",
+   "state": "Maharashtra",
+   "party": "NCP",
+   "partyName": "Nationalist Congress Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2563",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2521",
+   "state": "Punjab",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-09"
+  },
+  {
+   "id": "rs-2532",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2638",
+   "state": "Maharashtra",
+   "party": "NCP",
+   "partyName": "Nationalist Congress Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2423",
+   "state": "Odisha",
+   "party": "BJD",
+   "partyName": "Biju Janata Dal",
+   "termEnds": "2028-07-01"
+  },
+  {
+   "id": "rs-2669",
+   "state": "Maharashtra",
+   "party": "NCP",
+   "partyName": "Nationalist Congress Party",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2251",
+   "state": "Maharashtra",
+   "party": "NCP-SCP",
+   "partyName": "Nationalist Congress Party-SHARADCHANDRA PAWAR",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2706",
+   "state": "Rajasthan",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2564",
+   "state": "Jharkhand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-07"
+  },
+  {
+   "id": "rs-2569",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2028-07-06"
+  },
+  {
+   "id": "rs-2542",
+   "state": "Maharashtra",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2371",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2644",
+   "state": "Assam",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2031-06-14"
+  },
+  {
+   "id": "rs-2514",
+   "state": "Keralam",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)",
+   "termEnds": "2028-04-02"
+  },
+  {
+   "id": "rs-2506",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2707",
+   "state": "Jharkhand",
+   "party": "JMM",
+   "partyName": "Jharkhand Mukti Morcha",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2692",
+   "state": "Andhra Pradesh",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-1949",
+   "state": "Tamil Nadu",
+   "party": "PMK",
+   "partyName": "Pattali Makkal Katchi",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-1935",
+   "state": "Karnataka",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-06-30"
+  },
+  {
+   "id": "rs-2693",
+   "state": "Andhra Pradesh",
+   "party": "JSP",
+   "partyName": "Janasena Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2655",
+   "state": "Jammu & Kashmir",
+   "party": "J&KNC",
+   "partyName": "J&K National Conference",
+   "termEnds": "2031-10-24"
+  },
+  {
+   "id": "rs-2531",
+   "state": "Chhattisgarh",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2625",
+   "state": "Rajasthan",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-03"
+  },
+  {
+   "id": "rs-2698",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-1945",
+   "state": "Maharashtra",
+   "party": "SS-UBT",
+   "partyName": "Shiv Sena-Uddhav Balasaheb Thackeray",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2672",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2713",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-236",
+   "state": "Odisha",
+   "party": "IND.",
+   "partyName": "Independent & Others",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2580",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2184",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2530",
+   "state": "Telangana",
+   "party": "BRS",
+   "partyName": "Bharat Rashtra Samithi",
+   "termEnds": "2028-06-21"
+  },
+  {
+   "id": "rs-2587",
+   "state": "Andhra Pradesh",
+   "party": "YSRCP",
+   "partyName": "Yuvajana Sramika Rythu Congress Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2526",
+   "state": "Andhra Pradesh",
+   "party": "YSRCP",
+   "partyName": "Yuvajana Sramika Rythu Congress Party",
+   "termEnds": "2028-06-21"
+  },
+  {
+   "id": "rs-2682",
+   "state": "Telangana",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2588",
+   "state": "Andhra Pradesh",
+   "party": "YSRCP",
+   "partyName": "Yuvajana Sramika Rythu Congress Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2546",
+   "state": "Punjab",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2560",
+   "state": "Uttarakhand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2595",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-174",
+   "state": "Odisha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2622",
+   "state": "Odisha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-03"
+  },
+  {
+   "id": "rs-2583",
+   "state": "Nominated",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-01-29"
+  },
+  {
+   "id": "rs-2689",
+   "state": "Meghalaya",
+   "party": "NPP",
+   "partyName": "National Peoples Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-2643",
+   "state": "Andhra Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-21"
+  },
+  {
+   "id": "rs-2508",
+   "state": "Puducherry",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2027-10-06"
+  },
+  {
+   "id": "rs-2307",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2029-08-18"
+  },
+  {
+   "id": "rs-2351",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2668",
+   "state": "Himachal Pradesh",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2571",
+   "state": "Haryana",
+   "party": "IND.",
+   "partyName": "Independent & Others",
+   "termEnds": "2028-08-01"
+  },
+  {
+   "id": "rs-2657",
+   "state": "Jammu & Kashmir",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2031-10-24"
+  },
+  {
+   "id": "rs-2642",
+   "state": "Haryana",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-08-01"
+  },
+  {
+   "id": "rs-2269",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2647",
+   "state": "Nominated",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2031-07-12"
+  },
+  {
+   "id": "rs-175",
+   "state": "Chhattisgarh",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2697",
+   "state": "Gujarat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-21"
+  },
+  {
+   "id": "rs-74",
+   "state": "Uttar Pradesh",
+   "party": "IND.",
+   "partyName": "Independent & Others",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2590",
+   "state": "Bihar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2377",
+   "state": "Bihar",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2601",
+   "state": "Madhya Pradesh",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2593",
+   "state": "Chhattisgarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2712",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2520",
+   "state": "Punjab",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-04-09"
+  },
+  {
+   "id": "rs-2715",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2614",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2372",
+   "state": "National Capital Territory of Delhi",
+   "party": "AAP",
+   "partyName": "Aam Aadmi Party",
+   "termEnds": "2030-01-27"
+  },
+  {
+   "id": "rs-2545",
+   "state": "Punjab",
+   "party": "AAP",
+   "partyName": "Aam Aadmi Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2612",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2553",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2616",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2029",
+   "state": "Telangana",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2681",
+   "state": "West Bengal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2539",
+   "state": "Karnataka",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-06-30"
+  },
+  {
+   "id": "rs-177",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2499",
+   "state": "Keralam",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)",
+   "termEnds": "2027-04-23"
+  },
+  {
+   "id": "rs-2651",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2031-07-24"
+  },
+  {
+   "id": "rs-2650",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2031-07-24"
+  },
+  {
+   "id": "rs-2716",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2676",
+   "state": "Tamil Nadu",
+   "party": "DMDK",
+   "partyName": "Desiya Murpokku Dravida Kazhagam",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2615",
+   "state": "Uttar Pradesh",
+   "party": "SP",
+   "partyName": "Samajwadi Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2630",
+   "state": "Keralam",
+   "party": "CPI",
+   "partyName": "Communist Party of India",
+   "termEnds": "2030-07-01"
+  },
+  {
+   "id": "rs-2548",
+   "state": "Rajasthan",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2696",
+   "state": "Arunachal Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-06-23"
+  },
+  {
+   "id": "rs-2575",
+   "state": "Goa",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2029-07-28"
+  },
+  {
+   "id": "rs-2333",
+   "state": "Madhya Pradesh",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-06-29"
+  },
+  {
+   "id": "rs-2662",
+   "state": "Maharashtra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2268",
+   "state": "Bihar",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2619",
+   "state": "West Bengal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2451",
+   "state": "Tamil Nadu",
+   "party": "AIADMK",
+   "partyName": "All India Anna Dravida Munnetra Kazhagam",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2547",
+   "state": "Rajasthan",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2245",
+   "state": "Rajasthan",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2436",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2602",
+   "state": "Madhya Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2568",
+   "state": "Nominated",
+   "party": "NOM.",
+   "partyName": "Nominated",
+   "termEnds": "2028-07-06"
+  },
+  {
+   "id": "rs-2524",
+   "state": "Telangana",
+   "party": "BRS",
+   "partyName": "Bharat Rashtra Samithi",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2425",
+   "state": "Odisha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-04-03"
+  },
+  {
+   "id": "rs-2627",
+   "state": "Jharkhand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2030-05-03"
+  },
+  {
+   "id": "rs-2665",
+   "state": "Chhattisgarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2032-04-09"
+  },
+  {
+   "id": "rs-2671",
+   "state": "Maharashtra",
+   "party": "SS",
+   "partyName": "Shiv Sena",
+   "termEnds": "2032-04-02"
+  },
+  {
+   "id": "rs-2549",
+   "state": "Rajasthan",
+   "party": "INC",
+   "partyName": "Indian National Congress",
+   "termEnds": "2028-07-04"
+  },
+  {
+   "id": "rs-2431",
+   "state": "Tamil Nadu",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam",
+   "termEnds": "2031-07-24"
+  },
+  {
+   "id": "rs-109",
+   "state": "Uttar Pradesh",
+   "party": "SP",
+   "partyName": "Samajwadi Party",
+   "termEnds": "2032-11-25"
+  },
+  {
+   "id": "rs-2592",
+   "state": "Bihar",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal",
+   "termEnds": "2030-04-02"
+  },
+  {
+   "id": "rs-2559",
+   "state": "Uttar Pradesh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party",
+   "termEnds": "2028-07-04"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { states, party, statesFile } from '../../lib/data';
+const groups = [
+  { title: 'States', list: states.filter((s) => s.type === 'state') },
+  { title: 'Union territories with a legislature', list: states.filter((s) => s.type === 'ut-legislature') },
+  { title: 'Union territories without a legislature', list: states.filter((s) => s.type === 'ut') },
+];
+---
+<Base title="States and union territories" description="All 28 states and 8 union territories: who governs, how many seats each holds in Parliament and its Assembly, the six Legislative Councils, and how the Governor, Chief Minister and State Election Commissioner are chosen.">
+  <p class="kicker">States</p>
+  <h1>States and union territories</h1>
+  <p class="lede">Every state follows the same constitutional chain, with its own Assembly, and in six states a Legislative Council. Pick a state to see its seats in Parliament, its legislature and who appoints whom.</p>
+  {groups.map((g) => (
+    <section>
+      <h2>{g.title} <span class="muted small">{g.list.length}</span></h2>
+      <ul class="card-list">
+        {g.list.map((s) => {
+          const p = s.governing ? party(s.governing) : null;
+          return (
+            <li>
+              <a href={`/states/${s.slug}/`}>
+                {s.name}
+                <span class="meta">
+                  {p ? <><span class="swatch" style={`background:${p.color}`}></span>{p.name}</> : s.head}
+                </span>
+                <span class="meta">{s.ls} Lok Sabha{s.rs ? ` · ${s.rs} Rajya Sabha` : ''}{s.assembly ? ` · ${s.assembly} MLAs` : ''}{s.council ? ` · Council of ${s.council}` : ''}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))}
+  <p class="asof">Governing party: {statesFile.notes.governing}</p>
+</Base>

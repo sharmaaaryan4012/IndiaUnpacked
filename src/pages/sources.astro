@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { graph, partiesFile, delimitation, statesFile, houseMeta, committeesFetchedOn } from '../lib/data';
+---
+<Base title="Sources" description="Every source behind India Unpacked: the Constitution, central Acts, the Lok Sabha and Rajya Sabha Secretariats, PRS Legislative Research, and dated coalition announcements.">
+  <p class="kicker">Sources</p>
+  <h1>Sources</h1>
+  <h2>Law</h2>
+  <ul>{Object.values(graph.sources).map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+  <h2>Seats and committees</h2>
+  <ul>
+    <li><a href={houseMeta.ls.source}>Lok Sabha Secretariat: sitting members</a>, fetched {houseMeta.ls.fetchedOn}</li>
+    <li><a href={houseMeta.rs.source}>Rajya Sabha Secretariat: sitting members</a>, fetched {houseMeta.rs.fetchedOn}</li>
+    <li><a href="https://sansad.in/ls/committee/all-committees">Lok Sabha committees</a> and <a href="https://sansad.in/rs/committees/departmentally-related-standing-committees">Rajya Sabha committees</a>, fetched {committeesFetchedOn}</li>
+  </ul>
+  <h2>Coalitions</h2>
+  <p>{partiesFile.note}</p>
+  <ul>{partiesFile.coalitionSources.map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+  <h2>States</h2>
+  <ul>
+    <li>{statesFile.notes.lsSeats}</li>
+    <li>{statesFile.notes.rsSeats}</li>
+    <li>{statesFile.notes.governing} <a href={statesFile.governingSource.url}>Source</a></li>
+  </ul>
+  <h2>Delimitation</h2>
+  <ul>{delimitation.sources.map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+  <h2>Reuse</h2>
+  <p>The structural data (offices, links and citations) is compiled from public law. Seat data belongs to the Secretariats that publish it.</p>
+</Base>

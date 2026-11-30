@@ -1,0 +1,7526 @@
+{
+ "fetchedOn": "2026-11-30",
+ "source": "https://sansad.in",
+ "committees": [
+  {
+   "id": "ls-4",
+   "name": "Committee on Absence of Members from the sittings of the House",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-02-24",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5671",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5815",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4875",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5040",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5760",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5729",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5535",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-159",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5776",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5667",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5826",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5128",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5176",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-501",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-5",
+   "name": "Agriculture, Animal Husbandry and Food Processing",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5750",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5142",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5115",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5663",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5730",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5571",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5052",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5530",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5689",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5819",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5580",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5615",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5704",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4647",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4005",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-477",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5744",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5790",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4385",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4779",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2543",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2603",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2704",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2638",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2625",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2689",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2651",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2615",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2630",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2548",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-39",
+   "name": "Business Advisory Committee",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2024-07-18",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4716",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-38",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4788",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5222",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4144",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-477",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4249",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5794",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-45",
+   "name": "Chemicals & Fertilizers",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4489",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5677",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5714",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5003",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5629",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5024",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5575",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4735",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5767",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5809",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5583",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5599",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4322",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5641",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-554",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5798",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5830",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5211",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5604",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5706",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2597",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2511",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2693",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-174",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2377",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2612",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2676",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-46",
+   "name": "Coal, Mines and Steel",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4249",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5742",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5779",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5803",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5707",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5725",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5709",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5559",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5011",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4705",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4640",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-275",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5015",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5696",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-292",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5622",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-407",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5618",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4468",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5748",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5802",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2628",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2656",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2565",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2610",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2701",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2423",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2564",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2593",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2627",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-7",
+   "name": "Defence",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-451",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5557",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5695",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5824",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5561",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4967",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5621",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5710",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4074",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-157",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4981",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5144",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5049",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3999",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-371",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5055",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5733",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5651",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5667",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4549",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5600",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2529",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2649",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2702",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2673",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2645",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2669",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2508",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2553",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-8",
+   "name": "Empowerment of Women",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-04-21",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4022",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-3464",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5703",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4433",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5611",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5795",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5575",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5831",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5783",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5011",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4619",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5683",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5536",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5650",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4506",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5070",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5787",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5723",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2621",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2582",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2513",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2585",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2532",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2642",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2650",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2568",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2665",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2559",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-9",
+   "name": "Energy",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4781",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5736",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5833",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4858",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5766",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5627",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5817",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4671",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5746",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5664",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5214",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5623",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5603",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5727",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4295",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5535",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5793",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5617",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4664",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4580",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2572",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2064",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2537",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2661",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2295",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2598",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2682",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-175",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2431",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-10",
+   "name": "Estimates",
+   "type": "Financial Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-05-01",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5677",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5655",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4937",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5750",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5547",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4858",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5795",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-426",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5648",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4615",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4207",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5673",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4041",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4720",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3589",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4144",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4321",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4871",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-292",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5780",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4560",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-371",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4816",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-385",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4605",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4606",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5120",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3955",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-11",
+   "name": "External Affairs",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4569",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5703",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5007",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5018",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4843",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5564",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4207",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4041",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4962",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4086",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5644",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5720",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4091",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5708",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5219",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4816",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4988",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5804",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5759",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5588",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2498",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2522",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2621",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2583",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2647",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-175",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2697",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2029",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-12",
+   "name": "Finance",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4865",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4788",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5718",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5113",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4972",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5546",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5797",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5544",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-2554",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5058",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4688",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5045",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5602",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4430",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4021",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4206",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2343",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2608",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2374",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2518",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-208",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2588",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2351",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2662",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2451",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2245",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-13",
+   "name": "Consumer Affairs, Food and Public Distribution",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4960",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4571",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-38",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5640",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5205",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4857",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5624",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5223",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5071",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5673",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5578",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5609",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5784",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5637",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5560",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5752",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5666",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5632",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5749",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5127",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2562",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2533",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2577",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2528",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2554",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2699",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2655",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2531",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2657",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-14",
+   "name": "Committee on Government Assurances",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-03-04",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5631",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5557",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5142",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5587",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5724",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5820",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5753",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5214",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5050",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4960",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4664",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4647",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5823",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-35",
+   "name": "House Committee",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-10-05",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4642",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5608",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5106",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5589",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4022",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5752",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3907",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4988",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4961",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4779",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-527",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-18",
+   "name": "Communications and Information Technology",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4969",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5595",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5562",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5606",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5534",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4866",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5567",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5185",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4751",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5170",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5737",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5698",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4971",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5652",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5678",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5716",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5532",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5656",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5066",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2690",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2667",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2679",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2659",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2611",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2644",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2692",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2526",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2571",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2539",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-36",
+   "name": "Joint Committee on Offices of Profit",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2024-10-08",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5731",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5124",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5003",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5082",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4741",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4728",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5733",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4959",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5794",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2541",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2534",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2532",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2657",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2547",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-37",
+   "name": "Joint Committee on Salaries and Allowances of Members of Parliament",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-05-25",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "rs-2064",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5620",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5223",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5151",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5771",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5718",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5635",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4871",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5600",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5692",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2584",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-175",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2614",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-19",
+   "name": "Labour, Textiles and Skill Development",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5688",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5814",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5782",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5722",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5660",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5587",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4859",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5040",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5810",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5805",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5691",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5728",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5668",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4666",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5163",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5633",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5642",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5659",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5128",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5596",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5835",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-1929",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2664",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2594",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2654",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2386",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2700",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2658",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2706",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2560",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-22",
+   "name": "Petitions",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-04-24",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4671",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4571",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5018",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5742",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5042",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5829",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5601",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5550",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5565",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5656",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5066",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5619",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5646",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4606",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5127",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-23",
+   "name": "Petroleum & Natural Gas",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5199",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4940",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5655",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5124",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5815",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5222",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5726",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4741",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4871",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5801",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-159",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5107",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5565",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4638",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5169",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5712",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5120",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4757",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4959",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2558",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2624",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2609",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2379",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2555",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2584",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2540",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2506",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2499",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2524",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-3",
+   "name": "Privileges",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-03-03",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5219",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5677",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-2664",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4552",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-26",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4781",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5543",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-426",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4295",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5556",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5733",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4430",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4206",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-26",
+   "name": "Public Accounts",
+   "type": "Financial Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-05-01",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4567",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-26",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4295",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3289",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5219",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5544",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3907",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4988",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5169",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4249",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4021",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4206",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2607",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-208",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2184",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2377",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-177",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-27",
+   "name": "Public Undertakings",
+   "type": "Financial Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-05-01",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-2664",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4671",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4467",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5065",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4751",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4570",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5769",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4960",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4666",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5752",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-2554",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4985",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-477",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5765",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2498",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2608",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2198",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2386",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2353",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-28",
+   "name": "Railways",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4615",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5620",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-2664",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-26",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5762",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5740",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-426",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4467",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5821",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4796",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5693",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5050",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5123",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5780",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4560",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4506",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3586",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4605",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5616",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5176",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5533",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2688",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2686",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2703",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2623",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2168",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2561",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-236",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2587",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2616",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-32",
+   "name": "Rural Development and Panchayati Raj",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4996",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5781",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5684",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4552",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5741",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5042",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5151",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5734",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5738",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4720",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5584",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5672",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5589",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4728",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5594",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5711",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5598",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5542",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3986",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5712",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2650",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2653",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2578",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2532",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2707",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2580",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2666",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2545",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2568",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-47",
+   "name": "Social Justice & Empowerment",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4321",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4561",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5577",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5657",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5566",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5831",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-170",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5702",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5717",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5777",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5732",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5601",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4804",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5067",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5764",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5775",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5681",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5647",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5576",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-501",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5692",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2533",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2566",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2660",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2648",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2596",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2460",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2569",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2619",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-30",
+   "name": "Subordinate Legislation",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-08-17",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4021",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-344",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4967",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5216",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5049",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5769",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5573",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5211",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5680",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5712",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5605",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-41",
+   "name": "Housing and Urban Affairs",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-3907",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-3464",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4583",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5585",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5125",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4963",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5785",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5065",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5694",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4619",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5683",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5813",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5786",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4393",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5679",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5755",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4582",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5674",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4607",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5164",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-1964",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2384",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2507",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2535",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2663",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2604",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2521",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2514",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2622",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-44",
+   "name": "Water Resources",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-385",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4389",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5834",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5569",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4432",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5774",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5724",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5690",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5791",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4702",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5665",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5756",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5670",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5107",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4985",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4005",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5111",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5686",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5723",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5217",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2607",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2589",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2567",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2513",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2698",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2668",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2696",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2602",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-2",
+   "name": "Welfare of Scheduled Castes and Scheduled Tribes",
+   "type": "Other Parliamentary Standing Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-05-01",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-207",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-344",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5582",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5740",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5071",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3973",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5774",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5559",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4640",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-275",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5670",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3534",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5163",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5055",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5804",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5681",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5647",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5211",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4757",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2533",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2653",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2609",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2516",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2555",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2593",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2499",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2619",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2602",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2431",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-79",
+   "name": "Joint Committee on the Waqf (Amendment) Bill, 2024",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2024-08-13",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4295",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5633",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-344",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5703",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5740",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5591",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4788",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5216",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5222",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5589",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5693",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5644",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4091",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5107",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4988",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2556",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2572",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2198",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2567",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2386",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2605",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2372",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-80",
+   "name": "Joint Committee on the Constitution (One Hundred and Twenty-Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2024-12-23",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5685",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5722",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5557",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5742",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5547",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4859",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5648",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5599",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5812",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5544",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5598",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-407",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5066",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4659",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5588",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4430",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4249",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5836",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4021",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4206",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2621",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2540",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2532",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2588",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-174",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2372",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2548",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2547",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2431",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-81",
+   "name": "Select Committee of Lok Sabha to Examine the Income-Tax Bill 2025",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2025-02-14",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5557",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5124",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5042",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5574",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4615",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4207",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5724",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4041",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4467",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5688",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5049",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5760",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5670",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5775",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5148",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5733",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5169",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5600",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5533",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4959",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5794",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5701",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-82",
+   "name": "Select Committee on The Insolvency And Bankruptcy Code (Amendment) Bill, 2025",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2025-08-12",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5528",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4967",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5115",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5671",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5071",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5734",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4962",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4875",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5612",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5530",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5590",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5637",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5049",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5018",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5751",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4022",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4688",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5550",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4659",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5835",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-83",
+   "name": "Select Committee on the Jan Vishwas (Amendment of Provisions) Bill, 2025",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2025-08-18",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5620",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5782",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5608",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5629",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5574",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5199",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5624",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5113",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5661",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5578",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5214",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5187",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5623",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5050",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5727",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4800",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5804",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5749",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4961",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4965",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5605",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-84",
+   "name": "JCCA and UTB",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2025-11-12",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4988",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5677",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5703",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5655",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4937",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5548",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5199",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5187",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4091",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5219",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5598",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5111",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4249",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5662",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4021",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5605",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2064",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2634",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2585",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2645",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2526",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-86",
+   "name": "Joint Committee on the Corporate Laws (Amendment) Bill, 2026",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-05-19",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4615",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5545",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5574",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4654",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5688",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4144",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5693",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5049",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5650",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4800",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3907",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5565",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5748",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5662",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4580",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2527",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2535",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2678",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2447",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2645",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2526",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2647",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2333",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2662",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-87",
+   "name": "Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-09-02",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4455",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-344",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4571",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4561",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5574",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5082",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5710",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5709",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4467",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5693",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5810",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-275",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5822",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4349",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4392",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2688",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2678",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2659",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2646",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2645",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-208",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2657",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2647",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2431",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "ls-85",
+   "name": "Joint Committee on Viksit Bharat Shiksha Adhishthan Bill, 2025",
+   "type": "Other Committees",
+   "servicedBy": "Lok Sabha Secretariat",
+   "constitutedOn": "2026-02-10",
+   "source": "https://sansad.in/ls/committee/all-committees",
+   "members": [
+    {
+     "seat": "ls-4022",
+     "house": "ls",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-5677",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5788",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-26",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4561",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5648",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5771",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5754",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5570",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-225",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5623",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5599",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-2554",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4659",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5111",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5211",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5588",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4249",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5712",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5794",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2621",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2648",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2353",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2423",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2627",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-109",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-13",
+   "name": "Commerce",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2641",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2617",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2687",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-503",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2705",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2544",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2546",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2307",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2575",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5818",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": null,
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5608",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5758",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4847",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4324",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5549",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5719",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5661",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5106",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5729",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4422",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5643",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5751",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5649",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5685",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5634",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4965",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5701",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3830",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-16",
+   "name": "Education, Women, Children, Youth and Sports",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2549",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2677",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2672",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2642",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2646",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2081",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2590",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2547",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2512",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2582",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5788",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5611",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5613",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5591",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5808",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5216",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-25",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5570",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5825",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5126",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5599",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4022",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5769",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5189",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5776",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5822",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5581",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5588",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4739",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4961",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-527",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-14",
+   "name": "Health and Family Welfare",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-109",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2640",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2576",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2606",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2563",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-1949",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2530",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2601",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2520",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2665",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4433",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5548",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5543",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5607",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5795",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5574",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5773",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4676",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5783",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5753",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5590",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5579",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4988",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5768",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5669",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5687",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4642",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5645",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5787",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5675",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5605",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-15",
+   "name": "Home Affairs",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2556",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2631",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2620",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2691",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2599",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2181",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2592",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2372",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-1945",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4170",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5638",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5699",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4603",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5829",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4041",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5697",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4875",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5053",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4144",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5536",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3289",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5812",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4570",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4731",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5048",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5550",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4349",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5836",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5747",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-17",
+   "name": "Industry",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-177",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2527",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2618",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2694",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2477",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2541",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2416",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2595",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2559",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5547",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5082",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5721",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5827",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5187",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5807",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5017",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5628",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5650",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5046",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4305",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5544",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5743",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3534",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4800",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5598",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3916",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4459",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4423",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5823",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5765",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-18",
+   "name": "Personnel, Public Grievances, Law and Justice",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2447",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2678",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2613",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2634",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2184",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-74",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2333",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2671",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4498",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5778",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3984",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4597",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3261",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5545",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-207",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5760",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5757",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-344",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5573",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5553",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5619",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5061",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5826",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4558",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5680",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5662",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5800",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5794",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-19",
+   "name": "Science and Technology, Environment, Forests and Climate Change",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2605",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2600",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2695",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2652",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2684",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2515",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2251",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-1935",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2643",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2681",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4944",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5582",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5671",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5771",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3973",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-138",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5806",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5820",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5626",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5612",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5631",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4295",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5572",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5556",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5070",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5182",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5828",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5682",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-564",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3955",
+     "house": "ls",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-20",
+   "name": "Transport, Tourism and Culture",
+   "type": "Departmentally Related Standing Committees",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-09-26",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "ls-4937",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5648",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5096",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3973",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5554",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4654",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5635",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5816",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5770",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-385",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4713",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-3589",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5610",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5148",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4523",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4659",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5646",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5676",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-5658",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4606",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "ls-4567",
+     "house": "ls",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2586",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2198",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2538",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2579",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2534",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2516",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2585",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2353",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2542",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-1",
+   "name": "Business Advisory Committee",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-11-25",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2269",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-1935",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2372",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2556",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2558",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2245",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2181",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2641",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-2",
+   "name": "Ethics",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-10-10",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2547",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2245",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2181",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2372",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2605",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2587",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2647",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2540",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2351",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2651",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-3",
+   "name": "General Purposes Committee",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2025-11-13",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2269",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2204",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-109",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2556",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-177",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2591",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2608",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2451",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2558",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2547",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2181",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2372",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2423",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2606",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2482",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2549",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2605",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2522",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2531",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2540",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2641",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-175",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2516",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2447",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-4",
+   "name": "Government Assurances",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-10-22",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2451",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2064",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2576",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2535",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2198",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2564",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2553",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2539",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2631",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-175",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-5",
+   "name": "House Committee",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-04-02",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2384",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2516",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2307",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2549",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2561",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2540",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2527",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2676",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2534",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-10",
+   "name": "Information and Communication Technology Management in Rajya Sabha",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-10-23",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2531",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2572",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2610",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2518",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2379",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2526",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2684",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2578",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2672",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-6",
+   "name": "MPLADS",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-10-23",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2269",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2555",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2245",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2506",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2522",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2541",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2592",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2168",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2498",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2416",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-7",
+   "name": "Papers Laid on the table",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-10-22",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2558",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2522",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2544",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2565",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2610",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2701",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2699",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2606",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2705",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2689",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-8",
+   "name": "Petitions",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2026-05-20",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2522",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2598",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2572",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2563",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2596",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2527",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2513",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2623",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2511",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2515",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-9",
+   "name": "Privileges",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2025-10-31",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2269",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2436",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2353",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2634",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2571",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2691",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2555",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2590",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2377",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-177",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-11",
+   "name": "Rules",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-12-31",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": null,
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2269",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2557",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2184",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2547",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2549",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2562",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-208",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-109",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2608",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2515",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2571",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2543",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2642",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2558",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  },
+  {
+   "id": "rs-12",
+   "name": "Subordinate Legislation",
+   "type": "Standing Committees of Rajya Sabha",
+   "servicedBy": "Rajya Sabha Secretariat",
+   "constitutedOn": "2024-10-22",
+   "source": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+   "members": [
+    {
+     "seat": "rs-2608",
+     "house": "rs",
+     "role": "chair"
+    },
+    {
+     "seat": "rs-2586",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2507",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2579",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2416",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2531",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2571",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2575",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2559",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2624",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2582",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2598",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2477",
+     "house": "rs",
+     "role": "member"
+    },
+    {
+     "seat": "rs-2652",
+     "house": "rs",
+     "role": "member"
+    }
+   ]
+  }
+ ]
+}

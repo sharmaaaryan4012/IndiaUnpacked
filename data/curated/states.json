@@ -1,0 +1,57 @@
+{
+  "asOf": "2026-11-30",
+  "notes": {
+    "lsSeats": "Lok Sabha seats per state are fixed on the 1971 census (Art. 81, 82). Proposed seats are from PRS Legislative Research, Table 1 of 'Issues for Consideration: Delimitation Bills of November 2026'.",
+    "rsSeats": "Rajya Sabha seats per state and UT are fixed by the Fourth Schedule to the Constitution.",
+    "assembly": "Assembly strength is fixed by Art. 170 and, for UTs with legislatures, by the relevant Act of Parliament.",
+    "governing": "The party of the Chief Minister, cross-checked against Wikipedia's list of current chief ministers on 30 November 2026. To be confirmed against each state government's own website before launch.",
+    "composition": "Party-wise strength of each Assembly and Council is not yet entered. ECI publishes results, not current strength after by-elections and defections, and each Assembly publishes its roll in a different format. Seats are shown without party colour until each roll is checked."
+  },
+  "governingSource": { "label": "Chief minister (India): current list (Wikipedia, cross-check)", "url": "https://en.wikipedia.org/wiki/Chief_minister_(India)#Current_list" },
+  "states": [
+    { "slug": "andhra-pradesh", "name": "Andhra Pradesh", "type": "state", "ls": 25, "lsProposed": 38, "rs": 11, "assembly": 175, "council": 58, "governing": "TDP" },
+    { "slug": "arunachal-pradesh", "name": "Arunachal Pradesh", "type": "state", "ls": 2, "lsProposed": 3, "rs": 1, "assembly": 60, "governing": "BJP" },
+    { "slug": "assam", "name": "Assam", "type": "state", "ls": 14, "lsProposed": 21, "rs": 7, "assembly": 126, "governing": "BJP" },
+    { "slug": "bihar", "name": "Bihar", "type": "state", "ls": 40, "lsProposed": 60, "rs": 16, "assembly": 243, "council": 75, "governing": "BJP" },
+    { "slug": "chhattisgarh", "name": "Chhattisgarh", "type": "state", "ls": 11, "lsProposed": 17, "rs": 5, "assembly": 90, "governing": "BJP" },
+    { "slug": "goa", "name": "Goa", "type": "state", "ls": 2, "lsProposed": 3, "rs": 1, "assembly": 40, "governing": "BJP" },
+    { "slug": "gujarat", "name": "Gujarat", "type": "state", "ls": 26, "lsProposed": 39, "rs": 11, "assembly": 182, "governing": "BJP" },
+    { "slug": "haryana", "name": "Haryana", "type": "state", "ls": 10, "lsProposed": 15, "rs": 5, "assembly": 90, "governing": "BJP" },
+    { "slug": "himachal-pradesh", "name": "Himachal Pradesh", "type": "state", "ls": 4, "lsProposed": 6, "rs": 3, "assembly": 68, "governing": "INC" },
+    { "slug": "jharkhand", "name": "Jharkhand", "type": "state", "ls": 14, "lsProposed": 21, "rs": 6, "assembly": 81, "governing": "JMM" },
+    { "slug": "karnataka", "name": "Karnataka", "type": "state", "ls": 28, "lsProposed": 42, "rs": 12, "assembly": 224, "council": 75, "governing": "INC" },
+    { "slug": "keralam", "name": "Keralam", "aliases": ["Kerala"], "type": "state", "ls": 20, "lsProposed": 30, "rs": 9, "assembly": 140, "governing": "INC",
+      "nameNote": "Renamed from Kerala by the Kerala (Alteration of Name) Act, 2026. The Lok Sabha Secretariat's member list still uses 'Kerala'.",
+      "nameSource": { "label": "Parliament passes Bill to rename Kerala as Keralam (All India Radio News, 12 Aug 2026)", "url": "https://newsonair.gov.in/bill-altering-name-of-state-of-kerala-to-keralam-gets-nod-from-parliament/" } },
+    { "slug": "madhya-pradesh", "name": "Madhya Pradesh", "type": "state", "ls": 29, "lsProposed": 44, "rs": 11, "assembly": 230, "governing": "BJP" },
+    { "slug": "maharashtra", "name": "Maharashtra", "type": "state", "ls": 48, "lsProposed": 72, "rs": 19, "assembly": 288, "council": 78, "governing": "BJP" },
+    { "slug": "manipur", "name": "Manipur", "type": "state", "ls": 2, "lsProposed": 3, "rs": 1, "assembly": 60, "governing": "BJP" },
+    { "slug": "meghalaya", "name": "Meghalaya", "type": "state", "ls": 2, "lsProposed": 3, "rs": 1, "assembly": 60, "governing": "NPP", "delimitationThirdMember": "governor-nominee" },
+    { "slug": "mizoram", "name": "Mizoram", "type": "state", "ls": 1, "lsProposed": 2, "rs": 1, "assembly": 40, "governing": "ZPM" },
+    { "slug": "nagaland", "name": "Nagaland", "type": "state", "ls": 1, "lsProposed": 2, "rs": 1, "assembly": 60, "governing": "NPF", "delimitationThirdMember": "governor-nominee" },
+    { "slug": "odisha", "name": "Odisha", "type": "state", "ls": 21, "lsProposed": 32, "rs": 10, "assembly": 147, "governing": "BJP" },
+    { "slug": "punjab", "name": "Punjab", "type": "state", "ls": 13, "lsProposed": 20, "rs": 7, "assembly": 117, "governing": "AAP" },
+    { "slug": "rajasthan", "name": "Rajasthan", "type": "state", "ls": 25, "lsProposed": 38, "rs": 10, "assembly": 200, "governing": "BJP" },
+    { "slug": "sikkim", "name": "Sikkim", "type": "state", "ls": 1, "lsProposed": 2, "rs": 1, "assembly": 32, "governing": "SKM" },
+    { "slug": "tamil-nadu", "name": "Tamil Nadu", "type": "state", "ls": 39, "lsProposed": 59, "rs": 18, "assembly": 234, "governing": "TVK" },
+    { "slug": "telangana", "name": "Telangana", "type": "state", "ls": 17, "lsProposed": 26, "rs": 7, "assembly": 119, "council": 40, "governing": "INC" },
+    { "slug": "tripura", "name": "Tripura", "type": "state", "ls": 2, "lsProposed": 3, "rs": 1, "assembly": 60, "governing": "BJP" },
+    { "slug": "uttar-pradesh", "name": "Uttar Pradesh", "type": "state", "ls": 80, "lsProposed": 120, "rs": 31, "assembly": 403, "council": 100, "governing": "BJP" },
+    { "slug": "uttarakhand", "name": "Uttarakhand", "type": "state", "ls": 5, "lsProposed": 8, "rs": 3, "assembly": 70, "governing": "BJP" },
+    { "slug": "west-bengal", "name": "West Bengal", "type": "state", "ls": 42, "lsProposed": 63, "rs": 16, "assembly": 294, "governing": "BJP" },
+
+    { "slug": "delhi", "name": "Delhi", "sansadNames": ["NCT of Delhi", "National Capital Territory of Delhi"], "type": "ut-legislature", "ls": 7, "lsProposed": 11, "rs": 3, "assembly": 70, "governing": "BJP", "head": "Lieutenant Governor", "headCitation": "Art. 239, 239AA" },
+    { "slug": "jammu-and-kashmir", "name": "Jammu and Kashmir", "sansadNames": ["Jammu and Kashmir", "Jammu & Kashmir"], "type": "ut-legislature", "ls": 5, "lsProposed": 8, "rs": 4, "assembly": 90, "assemblyNominated": "Up to 5 members nominated by the Lieutenant Governor", "governing": "J&KNC", "head": "Lieutenant Governor", "headCitation": "Art. 239; Jammu and Kashmir Reorganisation Act, 2019" },
+    { "slug": "puducherry", "name": "Puducherry", "type": "ut-legislature", "ls": 1, "lsProposed": 2, "rs": 1, "assembly": 30, "assemblyNominated": "Up to 3 members nominated by the Union government", "governing": "AINRC", "head": "Lieutenant Governor", "headCitation": "Art. 239, 239A; Government of Union Territories Act, 1963" },
+    { "slug": "andaman-and-nicobar-islands", "name": "Andaman and Nicobar Islands", "type": "ut", "ls": 1, "lsProposed": 2, "rs": 0, "head": "Lieutenant Governor", "headCitation": "Art. 239" },
+    { "slug": "chandigarh", "name": "Chandigarh", "type": "ut", "ls": 1, "lsProposed": 2, "rs": 0, "head": "Administrator (the Governor of Punjab)", "headCitation": "Art. 239" },
+    { "slug": "dadra-and-nagar-haveli-and-daman-and-diu", "name": "Dadra and Nagar Haveli and Daman and Diu", "type": "ut", "ls": 2, "lsProposed": 3, "rs": 0, "head": "Administrator", "headCitation": "Art. 239" },
+    { "slug": "ladakh", "name": "Ladakh", "type": "ut", "ls": 1, "lsProposed": 2, "rs": 0, "head": "Lieutenant Governor", "headCitation": "Art. 239; Jammu and Kashmir Reorganisation Act, 2019" },
+    { "slug": "lakshadweep", "name": "Lakshadweep", "type": "ut", "ls": 1, "lsProposed": 2, "rs": 0, "head": "Administrator", "headCitation": "Art. 239" }
+  ],
+  "extraParties": {
+    "TVK": { "name": "Tamilaga Vettri Kazhagam", "coalition": "india", "color": "#7FA0BE", "note": "Joined the INDIA bloc in October 2026. No members in Parliament." },
+    "NPF": { "name": "Naga People's Front", "coalition": "nda", "color": "#D9A86A" },
+    "AINRC": { "name": "All India N.R. Congress", "coalition": "nda", "color": "#D9A86A" }
+  }
+}

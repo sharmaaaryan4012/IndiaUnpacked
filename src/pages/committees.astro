@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { committees, committeeGroups, committeeSplit, governingShare, committeesFetchedOn } from '../lib/data';
+const fmt = (d?: string | null) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
+---
+<Base title="Parliamentary committees and selection panels" description={`All ${committees.length} parliamentary committees and statutory selection panels, with members by party and how many come from the governing side. Rosters from the Lok Sabha and Rajya Sabha Secretariats.`}>
+  <p class="kicker">Committees</p>
+  <h1>Committees and selection panels</h1>
+  <p class="lede">Each row shows the party split of the committee's members and how many sit with the governing NDA. Open one to watch its members rise from their seats.</p>
+  <p class="asof">Rosters fetched {fmt(committeesFetchedOn)} from the Lok Sabha and Rajya Sabha Secretariats. Statutory panels are built from the Act that creates them.</p>
+  {committeeGroups.map((g) => (
+    <section>
+      <h2>{g}</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Committee</th><th>Party split</th><th class="num">Governing side</th><th>Constituted</th></tr></thead>
+          <tbody>
+            {committees.filter((c) => c.group === g).map((c) => {
+              const split = committeeSplit(c);
+              const total = split.reduce((a, s) => a + s.count, 0);
+              const { gov, total: t } = governingShare(c);
+              return (
+                <tr>
+                  <td><a href={`/parliament/?committee=${c.id}`}>{c.name}</a>{c.selects && <div class="small muted">Selects the {c.selects}</div>}</td>
+                  <td style="min-width:160px">
+                    <div class="split-bar" role="img" aria-label={split.map((s) => `${s.label} ${s.count}`).join(', ')}>
+                      {split.map((s) => <span class:list={[{ hollow: s.color.endsWith('00') }]} style={`width:${(100 * s.count) / total}%;${s.color.endsWith('00') ? '' : `background:${s.color}`}`} title={`${s.label}: ${s.count}`}></span>)}
+                    </div>
+                  </td>
+                  <td class="num">{t ? `${gov} of ${t}` : 'n/a'}</td>
+                  <td>{fmt(c.constitutedOn)}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+  <p class="small muted">Joint and select committees on Bills stop meeting once they report; the Secretariats keep them listed until they are formally discharged. A member shown as "seat not matched" no longer appears in the House's sitting list, usually because their term ended.</p>
+</Base>
+<style is:global>
+  .split-bar { display: flex; height: 14px; border: 1px solid var(--line-strong); border-radius: 2px; overflow: hidden; margin: 8px 0; }
+  .split-bar span { display: block; height: 100%; }
+  .split-bar span.hollow { background: repeating-linear-gradient(45deg, var(--paper), var(--paper) 3px, var(--paper-3) 3px, var(--paper-3) 6px); }
+</style>

@@ -1,0 +1,146 @@
+---
+import Base from '../layouts/Base.astro';
+import Hemicycle from '../components/Hemicycle.astro';
+import { delimitation, states, party, coalitions, lokSabha, partyCounts, houseMeta } from '../lib/data';
+
+const clientStates = states.map((s) => {
+  const p = s.governing ? party(s.governing) : null;
+  return {
+    slug: s.slug, name: s.name, type: s.type, ls: s.ls, lsProposed: s.lsProposed,
+    governing: p ? { name: p.name, color: p.color, coalition: coalitions[p.coalition].short, nda: p.coalition === 'nda' } : null,
+    third: s.delimitationThirdMember ?? 'sec',
+    lsParties: partyCounts(lokSabha.filter((x) => x.state === s.slug)).map((pc) => ({ name: pc.party.name, color: pc.party.color, count: pc.count, vacant: pc.party.code === 'VACANT' })),
+  };
+});
+const totalNow = states.reduce((a, s) => a + s.ls, 0);
+const totalNew = states.reduce((a, s) => a + s.lsProposed, 0);
+const desc = 'The proposed Delimitation Commission under the Delimitation (Second) Bill, 2026: who picks each member, state by state, and how many Lok Sabha seats each state would get.';
+---
+<Base title="The proposed Delimitation Commission" description={desc}>
+  <p class="kicker">Delimitation · introduced 30 November 2026</p>
+  <h1>Who would redraw India's constituencies</h1>
+  <p class="lede">{delimitation.status} The Bills would raise every state's Lok Sabha seats by half, from {totalNow} to {totalNew}, keep each state's share frozen on the 1971 census until 2051, and hand the redrawing of boundaries to a three-member Commission. Pick a state to see who would sit on the Commission for it, and where each member's appointment comes from.</p>
+
+  <div class="picker">
+    <label for="state-select">State or union territory</label>
+    <select id="state-select">
+      {states.map((s) => <option value={s.slug}>{s.name}</option>)}
+    </select>
+  </div>
+
+  <div class="commission" id="commission" aria-live="polite">
+    <div class="voting">
+      <h2>Voting members</h2>
+      <ol class="members">
+        <li>
+          <h3>Chairperson</h3>
+          <p>A serving or retired Supreme Court judge.</p>
+          <p class="trace"><span class="tag union">Union government</span> appointed by the central government, which also fixes the Commission's term.</p>
+        </li>
+        <li>
+          <h3>Election Commission member</h3>
+          <p>The Chief Election Commissioner, or an Election Commissioner the CEC nominates.</p>
+          <p class="trace"><span class="tag union">Union government</span> the CEC was chosen by the panel of the Prime Minister, a Cabinet Minister the Prime Minister picks, and the Leader of the Opposition: <a href="/offices/cec-selection/">2 of 3 from the governing side</a>.</p>
+        </li>
+        <li id="third-member">
+          <h3>State member</h3>
+          <p data-third-who>The State Election Commissioner of the state concerned.</p>
+          <p class="trace" data-third-trace></p>
+        </li>
+      </ol>
+      <p class="tally" data-tally></p>
+    </div>
+    <div class="associates">
+      <h2>Associate members <span class="muted small">no vote</span></h2>
+      <p><strong data-assoc-ls>5 Lok Sabha members</strong> from the state, nominated by the Speaker of the Lok Sabha, and <strong data-assoc-mla>5 members of the state Assembly</strong>, nominated by the Assembly's Speaker. {delimitation.associateRule}</p>
+      <p class="small muted">Below, the state's Lok Sabha seats rise from the chamber: the Speaker picks the associate members from among them.</p>
+      <Hemicycle seats={lokSabha} id="delim-ls" label="Lok Sabha seats, with the selected state's seats raised" />
+      <ul class="legend" data-legend></ul>
+      <p class="asof">Seats: Lok Sabha Secretariat, fetched {houseMeta.ls.fetchedOn}.</p>
+    </div>
+  </div>
+
+  <h2>Lok Sabha seats by state, now and under the Bills</h2>
+  <p>Each state's seats rise by half, rounded up. PRS Legislative Research compares this with what a fresh allocation on projected 2027 population would give; see their table for that comparison.</p>
+  <div class="table-scroll">
+    <table id="seat-table">
+      <thead><tr><th>State or UT</th><th class="num">Seats now</th><th class="num">Under the Bills</th><th class="num">Change</th></tr></thead>
+      <tbody>
+        {states.map((s) => <tr data-row={s.slug}><td>{s.name}</td><td class="num">{s.ls}</td><td class="num">{s.lsProposed}</td><td class="num">+{s.lsProposed - s.ls}</td></tr>)}
+        <tr><th>Total</th><th class="num">{totalNow}</th><th class="num">{totalNew}</th><th class="num">+{totalNew - totalNow}</th></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>How the Bills got here</h2>
+  <ul class="timeline">
+    {delimitation.history.map((h) => <li><time datetime={h.date}>{new Date(h.date + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time> {h.text}</li>)}
+  </ul>
+  <h3>The three Bills</h3>
+  <ul>{delimitation.bills.map((b) => <li><strong>{b.title}.</strong> {b.role}</li>)}</ul>
+  <h3>Sources</h3>
+  <ul class="cites">{delimitation.sources.map((s) => <li><a href={s.url}>{s.label}</a></li>)}</ul>
+
+  <script type="application/json" id="delim-data" set:html={JSON.stringify({ states: clientStates, exceptions: delimitation.exceptions })} />
+</Base>
+
+<style>
+  .picker { margin: 20px 0; display: flex; flex-direction: column; gap: 6px; max-width: 420px; }
+  .commission { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; align-items: start; }
+  @media (max-width: 900px) { .commission { grid-template-columns: 1fr; } }
+  .commission h2 { margin-top: 0.4em; }
+  .members { list-style: none; padding: 0; margin: 0; counter-reset: m; }
+  .members li { border: 1.5px solid var(--ink-2); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 12px; background: var(--paper); }
+  .members h3 { margin: 0 0 4px; }
+  .members p { margin: 0 0 6px; }
+  .trace { font-size: 0.95rem; color: var(--ink-2); }
+  .tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 1px 7px; border-radius: 2px; margin-right: 6px; border: 1px solid; }
+  .tag.union { color: var(--navy); border-color: var(--navy); }
+  :global(.tag.state) { color: var(--red-sandstone); border-color: var(--red-sandstone); }
+  .tally { font-family: var(--font-serif); font-size: 1.15rem; }
+  :global(tr.current td) { background: #e9dcc4; font-weight: 600; }
+  .timeline { list-style: none; padding: 0; }
+  .timeline li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .timeline time { font-weight: 600; margin-right: 8px; }
+</style>
+
+<script>
+  type S = { slug: string; name: string; type: string; ls: number; lsProposed: number; governing: { name: string; color: string; coalition: string; nda: boolean } | null; third: string; lsParties: { name: string; color: string; count: number; vacant: boolean }[] };
+  const data = JSON.parse(document.getElementById('delim-data')!.textContent!) as { states: S[]; exceptions: Record<string, string> };
+  const sel = document.getElementById('state-select') as HTMLSelectElement;
+  const hemi = document.getElementById('delim-ls')!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const q = (a: string) => document.querySelector<HTMLElement>(a)!;
+
+  function show(slug: string, push = true) {
+    const s = data.states.find((x) => x.slug === slug);
+    if (!s) return;
+    const who = q('[data-third-who]'), trace = q('[data-third-trace]'), tally = q('[data-tally]');
+    if (s.third === 'governor-nominee') {
+      who.textContent = 'A person nominated by the Governor (the Bill names no State Election Commissioner for this state).';
+      trace.innerHTML = `<span class="tag union">Union government</span> ${esc(data.exceptions['governor-nominee'])}`;
+      tally.textContent = 'For this state, all 3 voting members trace to the Union government.';
+    } else if (s.type === 'state') {
+      who.textContent = `The State Election Commissioner of ${s.name}.`;
+      const g = s.governing;
+      trace.innerHTML = `<span class="tag state">State government</span> appointed by the Governor on the advice of ${s.name}'s government (Art. 243K)${g ? `, now led by the <span class="swatch" style="background:${g.color}"></span>${esc(g.name)} (${esc(g.coalition)})` : ''}.`;
+      tally.textContent = `For ${s.name}: 2 of 3 voting members trace to the Union government, 1 to the state government${g ? (g.nda ? ', which is also from the NDA' : `, which is not from the NDA`) : ''}.`;
+    } else {
+      who.textContent = 'The third member for union territories.';
+      trace.innerHTML = `The PRS summary of the Bill does not say who fills this seat for a union territory. ${s.type === 'ut' ? `${esc(s.name)} has no legislature, so it also has no Assembly associate members.` : ''}`;
+      tally.textContent = 'For union territories, the chair and the Election Commission member trace to the Union government.';
+    }
+    q('[data-assoc-ls]').textContent = s.ls <= 5 ? `All ${s.ls} Lok Sabha member${s.ls > 1 ? 's' : ''}` : '5 Lok Sabha members';
+    q('[data-assoc-mla]').textContent = s.type === 'ut' ? 'no Assembly members (no legislature)' : '5 members of the Assembly';
+    q('[data-legend]').innerHTML = s.lsParties.map((p) => `<li><span class="swatch${p.vacant ? ' vacant' : ''}" style="${p.vacant ? '' : `background:${p.color}`}"></span>${esc(p.name)} ${p.count}</li>`).join('');
+    hemi.classList.add('has-selection');
+    hemi.classList.toggle('many', s.ls > 15);
+    for (const c of hemi.querySelectorAll<SVGCircleElement>('circle')) c.classList.toggle('raised', c.dataset.state === slug);
+    for (const r of document.querySelectorAll<HTMLTableRowElement>('#seat-table tr[data-row]')) r.classList.toggle('current', r.dataset.row === slug);
+    sel.value = slug;
+    if (push) history.replaceState(null, '', `?state=${slug}`);
+  }
+  sel.addEventListener('change', () => show(sel.value));
+  const initial = new URLSearchParams(location.search).get('state');
+  show(initial && data.states.some((s) => s.slug === initial) ? initial : 'uttar-pradesh', false);
+</script>

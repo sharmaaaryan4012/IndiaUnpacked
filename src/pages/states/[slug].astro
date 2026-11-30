@@ -1,0 +1,114 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hemicycle from '../../components/Hemicycle.astro';
+import {
+  states, party, lokSabha, rajyaSabha, orderSeats, partyCounts, stateTemplate, statesFile, cite, coalitions,
+  VACANT, type Seat, type Party,
+} from '../../lib/data';
+
+export function getStaticPaths() {
+  return states.map((s) => ({ params: { slug: s.slug } }));
+}
+const s = states.find((x) => x.slug === Astro.params.slug)!;
+const gov = s.governing ? party(s.governing) : null;
+const ls = orderSeats(lokSabha.filter((x) => x.state === s.slug));
+const rs = orderSeats(rajyaSabha.filter((x) => x.state === s.slug));
+const NEUTRAL: Party = { code: 'UNVERIFIED', name: 'Party not yet verified', coalition: 'other', color: '' };
+const blank = (n: number, prefix: string): Seat[] =>
+  Array.from({ length: n }, (_, i) => ({ id: `${prefix}-${i}`, house: 'ls', state: s.slug, party: NEUTRAL }));
+const bicameral = !!s.council;
+const tNodes = new Map(stateTemplate.nodes.map((n) => [n.id, n]));
+const extTitle: Record<string, string> = {
+  'president-union': 'President (on Union advice)', 'sc-collegium-union': 'Supreme Court Collegium', 'parliament-union': 'Parliament (both Houses)',
+};
+const title = (id: string) => (tNodes.get(id)?.title ?? extTitle[id] ?? id);
+const tEdges = stateTemplate.edges.filter((e: any) => bicameral || !e.bicameralOnly);
+const verb: Record<string, string> = { elects: 'elects', appoints: 'formally appoints', selects: 'selects', recommends: 'chooses', nominates: 'nominates', removes: 'can remove', confidence: 'must keep the confidence of', advises: 'advises' };
+const isState = s.type === 'state';
+const kind = s.type === 'state' ? 'State' : 'Union territory';
+const desc = `${s.name}: ${s.ls} Lok Sabha seats${s.rs ? `, ${s.rs} Rajya Sabha` : ''}${s.assembly ? `, an Assembly of ${s.assembly}` : ''}${s.council ? ` and a Legislative Council of ${s.council}` : ''}. Who governs, and how the Governor, Chief Minister and State Election Commissioner are chosen.`;
+---
+<Base title={`${s.name}: who governs and who appoints`} description={desc}>
+  <p class="kicker"><a href="/states/">States</a> / {kind}</p>
+  <h1>{s.name}</h1>
+  {s.nameNote && <p class="small muted">{s.nameNote} {s.nameSource && <a href={s.nameSource.url}>Source</a>}</p>}
+
+  <dl class="facts-dl">
+    {gov && <><dt>Chief Minister's party</dt><dd><span class="swatch" style={`background:${gov.color}`}></span>{gov.name} <span class="muted small">({coalitions[gov.coalition].short})</span></dd></>}
+    {s.head && <><dt>Head</dt><dd>{s.head}, appointed by the President <span class="muted small">({s.headCitation})</span></dd></>}
+    {!s.head && <><dt>Head of state</dt><dd>Governor, appointed by the President on the Union government's advice <span class="muted small">(Art. 155)</span></dd></>}
+    <dt>Lok Sabha seats</dt><dd>{s.ls} now; {s.lsProposed} under the Bills introduced on 30 November 2026 <a href={`/delimitation/?state=${s.slug}`} class="small">(details)</a></dd>
+    {s.rs > 0 && <><dt>Rajya Sabha seats</dt><dd>{s.rs}</dd></>}
+    {s.assembly && <><dt>Legislative Assembly</dt><dd>{s.assembly} elected members{s.assemblyNominated && <>; {s.assemblyNominated}</>}</dd></>}
+    {s.council && <><dt>Legislative Council</dt><dd>{s.council} members</dd></>}
+  </dl>
+  {gov && <p class="asof">Chief Minister's party: <a href={statesFile.governingSource.url}>cross-checked source</a>, 30 November 2026. To be confirmed against the state government's own site.</p>}
+
+  <h2>Members of Parliament from {s.name}</h2>
+  <div class="cols-2">
+    <section>
+      <h3>Lok Sabha <span class="muted small">{s.ls} seats</span></h3>
+      <div class="mini"><Hemicycle seats={ls} id={`ls-${s.slug}`} label={`Lok Sabha seats from ${s.name}, by party`} width={360} /></div>
+      <ul class="legend">{partyCounts(ls).map((pc) => <li><span class:list={['swatch', { vacant: pc.party === VACANT }]} style={pc.party === VACANT ? undefined : `background:${pc.party.color}`}></span>{pc.party.name} {pc.count}</li>)}</ul>
+    </section>
+    {rs.length > 0 && (
+      <section>
+        <h3>Rajya Sabha <span class="muted small">{s.rs} seats</span></h3>
+        <div class="mini"><Hemicycle seats={rs} id={`rs-${s.slug}`} label={`Rajya Sabha seats from ${s.name}, by party`} width={360} /></div>
+        <ul class="legend">{partyCounts(rs).map((pc) => <li><span class:list={['swatch', { vacant: pc.party === VACANT }]} style={pc.party === VACANT ? undefined : `background:${pc.party.color}`}></span>{pc.party.name} {pc.count}</li>)}</ul>
+      </section>
+    )}
+  </div>
+  <p class="asof">From the Lok Sabha and Rajya Sabha Secretariats' sitting-member lists. <a href="/parliament/">See all of Parliament</a></p>
+
+  {s.assembly && (
+    <>
+      <h2>The legislature</h2>
+      <div class="cols-2">
+        <section>
+          <h3>Legislative Assembly <span class="muted small">{s.assembly} seats</span></h3>
+          <div class="mini"><Hemicycle seats={blank(s.assembly, `la-${s.slug}`)} id={`la-${s.slug}`} label={`${s.name} Legislative Assembly, ${s.assembly} seats`} width={360} neutral /></div>
+        </section>
+        {s.council && (
+          <section>
+            <h3>Legislative Council <span class="muted small">{s.council} seats</span></h3>
+            <div class="mini"><Hemicycle seats={blank(s.council, `lc-${s.slug}`)} id={`lc-${s.slug}`} label={`${s.name} Legislative Council, ${s.council} seats`} width={360} neutral /></div>
+          </section>
+        )}
+      </div>
+      <p class="small muted">{statesFile.notes.composition}</p>
+    </>
+  )}
+
+  {isState && (
+    <>
+      <h2>Who appoints whom in {s.name}</h2>
+      <p>{stateTemplate.note}</p>
+      <ul class="edge-list">
+        {tEdges.map((e: any) => (
+          <li>
+            <strong>{title(e.from)}</strong> {verb[e.type] ?? e.type} <strong>{title(e.to)}</strong>
+            {e.condition && <div class="muted">{e.condition}</div>}
+            <ul class="cites">{e.citation.map(cite).map((c: any) => <li><a href={c.url} rel="noopener">{c.detail}</a> <span class="muted">({c.label})</span></li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+  {!isState && (
+    <>
+      <h2>How {s.name} is run</h2>
+      <p>{s.name} is administered by the President through {s.head === 'Lieutenant Governor' ? 'a Lieutenant Governor' : `an ${s.head}`} the President appoints on the Union government's advice ({s.headCitation}).{s.type === 'ut-legislature' && ' It also has an elected Assembly and a Chief Minister, whose powers are narrower than a state\'s and are set by Parliament.'}</p>
+    </>
+  )}
+</Base>
+
+<style>
+  .facts-dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 18px; margin: 16px 0; }
+  .facts-dl dt { font-weight: 600; color: var(--ink-2); }
+  .facts-dl dd { margin: 0; }
+  @media (max-width: 560px) { .facts-dl { grid-template-columns: 1fr; gap: 2px; } .facts-dl dd { margin-bottom: 10px; } }
+  .mini { max-width: 420px; }
+  .edge-list { list-style: none; padding: 0; }
+  .edge-list > li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+</style>

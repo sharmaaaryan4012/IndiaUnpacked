@@ -1,0 +1,3787 @@
+{
+ "fetchedOn": "2026-11-30",
+ "source": "https://sansad.in/ls/members",
+ "totalSeats": 543,
+ "seats": [
+  {
+   "id": "ls-5814",
+   "state": "Tamil Nadu",
+   "constituency": "Dharmapuri",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-344",
+   "state": "Tamil Nadu",
+   "constituency": "Nilgiris",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5677",
+   "state": "Chhattisgarh",
+   "constituency": "Raipur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5620",
+   "state": "Rajasthan",
+   "constituency": "Bhilwara",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5782",
+   "state": "Uttar Pradesh",
+   "constituency": "Jalaun",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5781",
+   "state": "Jammu and Kashmir",
+   "constituency": "Anantnag-Rajouri",
+   "party": "J&KNC",
+   "partyName": "Jammu and Kashmir National Conference"
+  },
+  {
+   "id": "ls-4944",
+   "state": "West Bengal",
+   "constituency": "Uluberia",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5788",
+   "state": "Manipur",
+   "constituency": "Inner Manipur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5528",
+   "state": "Tamil Nadu",
+   "constituency": "Vellore",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-3464",
+   "state": "Bihar",
+   "constituency": "Sheohar",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-4969",
+   "state": "Tamil Nadu",
+   "constituency": "Tiruvannamalai",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4170",
+   "state": "Uttar Pradesh",
+   "constituency": "Ghazipur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4571",
+   "state": "Kerala",
+   "constituency": "Pathanamthitta",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-2664",
+   "state": "Bihar",
+   "constituency": "Katihar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5582",
+   "state": "Manipur",
+   "constituency": "Outer Manipur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5703",
+   "state": "Telangana",
+   "constituency": "Mahbubnagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5684",
+   "state": "Maharashtra",
+   "constituency": "Aurangabad",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-4940",
+   "state": "Punjab",
+   "constituency": "Amritsar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5608",
+   "state": "Uttar Pradesh",
+   "constituency": "Kanpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4552",
+   "state": "Tamil Nadu",
+   "constituency": "Virudhunagar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-26",
+   "state": "Tamil Nadu",
+   "constituency": "Sriperumbudur",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5655",
+   "state": "Karnataka",
+   "constituency": "Kolar",
+   "party": "JD(S)",
+   "partyName": "Janata Dal (Secular)"
+  },
+  {
+   "id": "ls-5714",
+   "state": "Dadra and Nagar Haveli and Daman and Diu",
+   "constituency": "Daman and Diu",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-4433",
+   "state": "Punjab",
+   "constituency": "Bathinda",
+   "party": "SAD",
+   "partyName": "Shiromani Akali Dal"
+  },
+  {
+   "id": "ls-31",
+   "state": "Uttar Pradesh",
+   "constituency": "Agra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5007",
+   "state": "Chhattisgarh",
+   "constituency": "Durg",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5722",
+   "state": "Andhra Pradesh",
+   "constituency": "Amalapuram",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5557",
+   "state": "Uttarakhand",
+   "constituency": "Garhwal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5614",
+   "state": "Gujarat",
+   "constituency": "Bhavnagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-38",
+   "state": "West Bengal",
+   "constituency": "Kolkata Uttar",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4843",
+   "state": "West Bengal",
+   "constituency": "Diamond Harbour",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4498",
+   "state": "West Bengal",
+   "constituency": "Sreerampur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4583",
+   "state": "West Bengal",
+   "constituency": "Howrah",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5638",
+   "state": "West Bengal",
+   "constituency": "Hooghly",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5640",
+   "state": "Maharashtra",
+   "constituency": "Hingoli",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5611",
+   "state": "Gujarat",
+   "constituency": "Sabarkantha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4781",
+   "state": "Maharashtra",
+   "constituency": "Maval",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-4937",
+   "state": "Assam",
+   "constituency": "Lakhimpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5736",
+   "state": "Maharashtra",
+   "constituency": "Ramtek",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4561",
+   "state": "Kerala",
+   "constituency": "Malappuram",
+   "party": "IUML",
+   "partyName": "Indian Union Muslim League"
+  },
+  {
+   "id": "ls-5548",
+   "state": "Assam",
+   "constituency": "Kokrajhar",
+   "party": "UPPL",
+   "partyName": "United Peoples Party, Liberal"
+  },
+  {
+   "id": "ls-5833",
+   "state": "West Bengal",
+   "constituency": "Coochbehar",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5124",
+   "state": "Kerala",
+   "constituency": "Chalakudy",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5595",
+   "state": "Odisha",
+   "constituency": "Jajpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5205",
+   "state": "Rajasthan",
+   "constituency": "Nagaur",
+   "party": "RLP",
+   "partyName": "Rashtriya Loktantrik Party"
+  },
+  {
+   "id": "ls-5762",
+   "state": "Rajasthan",
+   "constituency": "Barmer",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4857",
+   "state": "Gujarat",
+   "constituency": "Dahod",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5815",
+   "state": "Uttar Pradesh",
+   "constituency": "Dhaurahra",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5741",
+   "state": "Maharashtra",
+   "constituency": "Dindori",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5742",
+   "state": "Jharkhand",
+   "constituency": "Lohardaga",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5695",
+   "state": "Himachal Pradesh",
+   "constituency": "Kangra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5740",
+   "state": "Bihar",
+   "constituency": "Jamui",
+   "party": "LJSP(RV)",
+   "partyName": "Lok Jan Shakti Party (Ram Vilas)"
+  },
+  {
+   "id": "ls-5824",
+   "state": "Bihar",
+   "constituency": "Pataliputra",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal"
+  },
+  {
+   "id": "ls-5003",
+   "state": "Uttarakhand",
+   "constituency": "Nainital-Udhamsingh Nagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4389",
+   "state": "Maharashtra",
+   "constituency": "Satara",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5660",
+   "state": "West Bengal",
+   "constituency": "Barrackpur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5745",
+   "state": "Andhra Pradesh",
+   "constituency": "Narsapuram",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5543",
+   "state": "NCT of Delhi",
+   "constituency": "South Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5607",
+   "state": "Uttar Pradesh",
+   "constituency": "Bhadohi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4716",
+   "state": "Rajasthan",
+   "constituency": "Kota",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5042",
+   "state": "West Bengal",
+   "constituency": "Darjeeling",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5561",
+   "state": "Karnataka",
+   "constituency": "Haveri",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5758",
+   "state": "Karnataka",
+   "constituency": "Chamarajanagar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5585",
+   "state": "Haryana",
+   "constituency": "Sonipat",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5629",
+   "state": "Tamil Nadu",
+   "constituency": "Tirunelveli",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5779",
+   "state": "Punjab",
+   "constituency": "Hoshiarpur",
+   "party": "AAP",
+   "partyName": "Aam Aadmi Party"
+  },
+  {
+   "id": "ls-5142",
+   "state": "Uttar Pradesh",
+   "constituency": "Fatehpur Sikri",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5778",
+   "state": "West Bengal",
+   "constituency": "Bankura",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-3984",
+   "state": "Karnataka",
+   "constituency": "Bagalkot",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5587",
+   "state": "NCT of Delhi",
+   "constituency": "North West Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5750",
+   "state": "Punjab",
+   "constituency": "Jalandhar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4597",
+   "state": "Rajasthan",
+   "constituency": "Pali",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5803",
+   "state": "Uttar Pradesh",
+   "constituency": "Mohanlalganj",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-3261",
+   "state": "Uttar Pradesh",
+   "constituency": "Basti",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5545",
+   "state": "Haryana",
+   "constituency": "Ambala",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5547",
+   "state": "Uttar Pradesh",
+   "constituency": "Bijnor",
+   "party": "RLD",
+   "partyName": "Rashtriya Lok Dal"
+  },
+  {
+   "id": "ls-4858",
+   "state": "Gujarat",
+   "constituency": "Kheda",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5766",
+   "state": "Maharashtra",
+   "constituency": "Kolhapur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4859",
+   "state": "Uttar Pradesh",
+   "constituency": "Robertsganj",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4967",
+   "state": "Tamil Nadu",
+   "constituency": "Sivaganga",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5568",
+   "state": "Bihar",
+   "constituency": "Muzaffarpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5795",
+   "state": "Uttar Pradesh",
+   "constituency": "Kairana",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5203",
+   "state": "Rajasthan",
+   "constituency": "Ajmer",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5115",
+   "state": "Jharkhand",
+   "constituency": "Giridih",
+   "party": "AJSU",
+   "partyName": "AJSU Party"
+  },
+  {
+   "id": "ls-5613",
+   "state": "Madhya Pradesh",
+   "constituency": "Hoshangabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5621",
+   "state": "Rajasthan",
+   "constituency": "Jalore",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3479",
+   "state": "Uttar Pradesh",
+   "constituency": "Maharajganj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5707",
+   "state": "Chhattisgarh",
+   "constituency": "Mahasamund",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5834",
+   "state": "West Bengal",
+   "constituency": "Maldaha Dakshin",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5569",
+   "state": "Assam",
+   "constituency": "Barpeta",
+   "party": "AGP",
+   "partyName": "Asom Gana Parishad"
+  },
+  {
+   "id": "ls-96",
+   "state": "Madhya Pradesh",
+   "constituency": "Vidisha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5663",
+   "state": "Madhya Pradesh",
+   "constituency": "Ratlam",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5627",
+   "state": "Karnataka",
+   "constituency": "Dakshina Kannada",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4865",
+   "state": "Gujarat",
+   "constituency": "Junagadh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5817",
+   "state": "Tamil Nadu",
+   "constituency": "Kallakurichi",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5024",
+   "state": "Gujarat",
+   "constituency": "Patan",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5574",
+   "state": "Gujarat",
+   "constituency": "Surat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4489",
+   "state": "West Bengal",
+   "constituency": "Barasat",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5199",
+   "state": "Maharashtra",
+   "constituency": "Raigad",
+   "party": "NCP",
+   "partyName": "Nationalist Congress Party"
+  },
+  {
+   "id": "ls-5671",
+   "state": "Tripura",
+   "constituency": "Tripura West",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5575",
+   "state": "Tripura",
+   "constituency": "Tripura East",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-426",
+   "state": "Odisha",
+   "constituency": "Bolangir",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5648",
+   "state": "Maharashtra",
+   "constituency": "Mumbai South Central",
+   "party": "SHSUBT",
+   "partyName": "Shiv Sena (Uddhav Balasaheb Thackrey)"
+  },
+  {
+   "id": "ls-5725",
+   "state": "Maharashtra",
+   "constituency": "Yavatmal-Washim",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-4847",
+   "state": "West Bengal",
+   "constituency": "Ghatal",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5096",
+   "state": "Andhra Pradesh",
+   "constituency": "Narasaraopet",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5116",
+   "state": "Jharkhand",
+   "constituency": "Kodarma",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5624",
+   "state": "Odisha",
+   "constituency": "Kalahandi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5223",
+   "state": "Bihar",
+   "constituency": "Vaishali",
+   "party": "LJSP(RV)",
+   "partyName": "Lok Jan Shakti Party (Ram Vilas)"
+  },
+  {
+   "id": "ls-5577",
+   "state": "Bihar",
+   "constituency": "Siwan",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-5082",
+   "state": "Telangana",
+   "constituency": "Nizamabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5562",
+   "state": "Maharashtra",
+   "constituency": "Akola",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5773",
+   "state": "Maharashtra",
+   "constituency": "Dhule",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5657",
+   "state": "Uttar Pradesh",
+   "constituency": "Etawah",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4324",
+   "state": "Jharkhand",
+   "constituency": "Godda",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5699",
+   "state": "Madhya Pradesh",
+   "constituency": "Jabalpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5151",
+   "state": "Uttar Pradesh",
+   "constituency": "Kushi Nagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5606",
+   "state": "Assam",
+   "constituency": "Sonitpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5125",
+   "state": "Kerala",
+   "constituency": "Ernakulam",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5710",
+   "state": "Goa",
+   "constituency": "South Goa",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5071",
+   "state": "Madhya Pradesh",
+   "constituency": "Ujjain",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4963",
+   "state": "Tamil Nadu",
+   "constituency": "Kancheepuram",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5771",
+   "state": "Telangana",
+   "constituency": "Peddapalle",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4923",
+   "state": "Maharashtra",
+   "constituency": "Nagpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5754",
+   "state": "Maharashtra",
+   "constituency": "Mumbai North Central",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4676",
+   "state": "Punjab",
+   "constituency": "Patiala",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4074",
+   "state": "Uttar Pradesh",
+   "constituency": "Rae Bareli",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5591",
+   "state": "West Bengal",
+   "constituency": "Tamluk",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5566",
+   "state": "Uttar Pradesh",
+   "constituency": "Bareilly",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3973",
+   "state": "Arunachal Pradesh",
+   "constituency": "Arunachal East",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5549",
+   "state": "Uttar Pradesh",
+   "constituency": "Ghaziabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4603",
+   "state": "Uttar Pradesh",
+   "constituency": "Aligarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-138",
+   "state": "Kerala",
+   "constituency": "Kottayam",
+   "party": "KEC",
+   "partyName": "Kerala Congress"
+  },
+  {
+   "id": "ls-5785",
+   "state": "West Bengal",
+   "constituency": "Jadavpur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4432",
+   "state": "Punjab",
+   "constituency": "Firozpur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4788",
+   "state": "Assam",
+   "constituency": "Jorhat",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5552",
+   "state": "Kerala",
+   "constituency": "Thrissur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5718",
+   "state": "Tamil Nadu",
+   "constituency": "Krishnagiri",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5564",
+   "state": "Uttar Pradesh",
+   "constituency": "Meerut",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5551",
+   "state": "Maharashtra",
+   "constituency": "Mumbai North",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4615",
+   "state": "Madhya Pradesh",
+   "constituency": "Mandsour",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4629",
+   "state": "Haryana",
+   "constituency": "Faridabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5534",
+   "state": "Andhra Pradesh",
+   "constituency": "Tirupati",
+   "party": "YSR Congress Party",
+   "partyName": "Yuvajana Sramika Rythu Congress Party"
+  },
+  {
+   "id": "ls-5774",
+   "state": "West Bengal",
+   "constituency": "Mathurapur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5808",
+   "state": "Ladakh",
+   "constituency": "Ladakh",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-4866",
+   "state": "Jharkhand",
+   "constituency": "Rajmahal",
+   "party": "JMM",
+   "partyName": "Jharkhand Mukti Morcha"
+  },
+  {
+   "id": "ls-5829",
+   "state": "Punjab",
+   "constituency": "Sangrur",
+   "party": "AAP",
+   "partyName": "Aam Aadmi Party"
+  },
+  {
+   "id": "ls-5719",
+   "state": "Karnataka",
+   "constituency": "Koppal",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4207",
+   "state": "Haryana",
+   "constituency": "Rohtak",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5724",
+   "state": "Assam",
+   "constituency": "Dhubri",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5730",
+   "state": "Rajasthan",
+   "constituency": "Ganganagar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5571",
+   "state": "Gujarat",
+   "constituency": "Panchmahal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4373",
+   "state": "Maharashtra",
+   "constituency": "Buldhana",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-4735",
+   "state": "Maharashtra",
+   "constituency": "Parbhani",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-157",
+   "state": "Tamil Nadu",
+   "constituency": "Arakkonam",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4455",
+   "state": "Bihar",
+   "constituency": "Paschim Champaran",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5673",
+   "state": "Jharkhand",
+   "constituency": "Hazaribagh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5567",
+   "state": "Nagaland",
+   "constituency": "Nagaland",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5709",
+   "state": "Chhattisgarh",
+   "constituency": "Janjgir-Champa",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5831",
+   "state": "Karnataka",
+   "constituency": "Chikkodi",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5734",
+   "state": "Rajasthan",
+   "constituency": "Karauli-Dholpur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5690",
+   "state": "Rajasthan",
+   "constituency": "Bharatpur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5216",
+   "state": "Bihar",
+   "constituency": "Kishanganj",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-25",
+   "state": "West Bengal",
+   "constituency": "Bardhaman-Durgapur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-170",
+   "state": "Karnataka",
+   "constituency": "Bijapur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4041",
+   "state": "Haryana",
+   "constituency": "Kurukshetra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5570",
+   "state": "Gujarat",
+   "constituency": "Vadodara",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4671",
+   "state": "Rajasthan",
+   "constituency": "Chittorgarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3982",
+   "state": "Karnataka",
+   "constituency": "Dharwad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4981",
+   "state": "Tamil Nadu",
+   "constituency": "Karur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5806",
+   "state": "Tamil Nadu",
+   "constituency": "Pollachi",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4962",
+   "state": "Tamil Nadu",
+   "constituency": "Ramanathapuram",
+   "party": "IUML",
+   "partyName": "Indian Union Muslim League"
+  },
+  {
+   "id": "ls-4086",
+   "state": "Tamil Nadu",
+   "constituency": "Tiruppur",
+   "party": "CPI",
+   "partyName": "Communist Party of India"
+  },
+  {
+   "id": "ls-5554",
+   "state": "Karnataka",
+   "constituency": "Uttara Kannada",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5767",
+   "state": "Maharashtra",
+   "constituency": "Jalna",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5820",
+   "state": "Maharashtra",
+   "constituency": "Wardha",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5746",
+   "state": "Maharashtra",
+   "constituency": "Latur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5697",
+   "state": "Andhra Pradesh",
+   "constituency": "Vizianagaram",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5222",
+   "state": "Bihar",
+   "constituency": "Supaul",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-5721",
+   "state": "Punjab",
+   "constituency": "Anandpur Sahib",
+   "party": "AAP",
+   "partyName": "Aam Aadmi Party"
+  },
+  {
+   "id": "ls-4616",
+   "state": "Karnataka",
+   "constituency": "Bangalore North",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5559",
+   "state": "Karnataka",
+   "constituency": "Chitradurga",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5626",
+   "state": "Chhattisgarh",
+   "constituency": "Bastar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5113",
+   "state": "Himachal Pradesh",
+   "constituency": "Shimla",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4654",
+   "state": "Rajasthan",
+   "constituency": "Churu",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5783",
+   "state": "Telangana",
+   "constituency": "Warangal",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4722",
+   "state": "Maharashtra",
+   "constituency": "Raver",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5738",
+   "state": "Punjab",
+   "constituency": "Faridkot",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-5052",
+   "state": "West Bengal",
+   "constituency": "Murshidabad",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4875",
+   "state": "West Bengal",
+   "constituency": "Bishnupur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5661",
+   "state": "NCT of Delhi",
+   "constituency": "Chandni Chowk",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5791",
+   "state": "Karnataka",
+   "constituency": "Bidar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5825",
+   "state": "West Bengal",
+   "constituency": "Jhargram",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5144",
+   "state": "Uttar Pradesh",
+   "constituency": "Gorakhpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4720",
+   "state": "Jammu and Kashmir",
+   "constituency": "Jammu",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5185",
+   "state": "Maharashtra",
+   "constituency": "Shirur",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-207",
+   "state": "Madhya Pradesh",
+   "constituency": "Mandla",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5612",
+   "state": "Uttar Pradesh",
+   "constituency": "Bahraich",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4972",
+   "state": "Tamil Nadu",
+   "constituency": "Viluppuram",
+   "party": "VCK",
+   "partyName": "Viduthalai Chiruthaigal Katchi"
+  },
+  {
+   "id": "ls-515",
+   "state": "Madhya Pradesh",
+   "constituency": "Tikamgarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5076",
+   "state": "Telangana",
+   "constituency": "Karimnagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4467",
+   "state": "Bihar",
+   "constituency": "Nalanda",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-5578",
+   "state": "Bihar",
+   "constituency": "Sasaram",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5726",
+   "state": "Andhra Pradesh",
+   "constituency": "Eluru",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5530",
+   "state": "Bihar",
+   "constituency": "Valmiki Nagar",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-3711",
+   "state": "Karnataka",
+   "constituency": "Mandya",
+   "party": "JD(S)",
+   "partyName": "Janata Dal (Secular)"
+  },
+  {
+   "id": "ls-3589",
+   "state": "Haryana",
+   "constituency": "Sirsa",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5126",
+   "state": "Kerala",
+   "constituency": "Idukki",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5609",
+   "state": "Madhya Pradesh",
+   "constituency": "Gwalior",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5635",
+   "state": "Uttar Pradesh",
+   "constituency": "Jaunpur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4741",
+   "state": "Gujarat",
+   "constituency": "Kachchh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5584",
+   "state": "Andhra Pradesh",
+   "constituency": "Anantapur",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5546",
+   "state": "Uttar Pradesh",
+   "constituency": "Amethi",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5792",
+   "state": "Haryana",
+   "constituency": "Karnal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5065",
+   "state": "Madhya Pradesh",
+   "constituency": "Indore",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5821",
+   "state": "Maharashtra",
+   "constituency": "Ahmednagar",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5784",
+   "state": "Uttar Pradesh",
+   "constituency": "Hamirpur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5689",
+   "state": "Madhya Pradesh",
+   "constituency": "Damoh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5819",
+   "state": "Tamil Nadu",
+   "constituency": "Arani",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4751",
+   "state": "Gujarat",
+   "constituency": "Jamnagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5809",
+   "state": "Uttar Pradesh",
+   "constituency": "Kheri",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5011",
+   "state": "Chhattisgarh",
+   "constituency": "Korba",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5702",
+   "state": "Chhattisgarh",
+   "constituency": "Surguja",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4705",
+   "state": "Jharkhand",
+   "constituency": "Jamshedpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5664",
+   "state": "Jharkhand",
+   "constituency": "Dhanbad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5053",
+   "state": "West Bengal",
+   "constituency": "Purulia",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-225",
+   "state": "Odisha",
+   "constituency": "Cuttack",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4796",
+   "state": "Odisha",
+   "constituency": "Nabarangpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5672",
+   "state": "Odisha",
+   "constituency": "Mayurbhanj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5827",
+   "state": "Jharkhand",
+   "constituency": "Singhbhum",
+   "party": "JMM",
+   "partyName": "Jharkhand Mukti Morcha"
+  },
+  {
+   "id": "ls-5035",
+   "state": "West Bengal",
+   "constituency": "Balurghat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5694",
+   "state": "Gujarat",
+   "constituency": "Ahmedabad West",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5040",
+   "state": "West Bengal",
+   "constituency": "Bolpur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5563",
+   "state": "NCT of Delhi",
+   "constituency": "East Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5816",
+   "state": "West Bengal",
+   "constituency": "Medinipur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5631",
+   "state": "Uttar Pradesh",
+   "constituency": "Muzaffarnagar",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4619",
+   "state": "Uttar Pradesh",
+   "constituency": "Mathura",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5106",
+   "state": "Assam",
+   "constituency": "Karimganj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5753",
+   "state": "Karnataka",
+   "constituency": "Davanagere",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5170",
+   "state": "Bihar",
+   "constituency": "Bhagalpur",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-5214",
+   "state": "Bihar",
+   "constituency": "Jhanjharpur",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-5555",
+   "state": "Gujarat",
+   "constituency": "Porbandar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5187",
+   "state": "Maharashtra",
+   "constituency": "Hatkanangle",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5688",
+   "state": "Uttar Pradesh",
+   "constituency": "Deoria",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5558",
+   "state": "Bihar",
+   "constituency": "Gaya",
+   "party": "HAM (S)",
+   "partyName": "Hindustani Awam Morcha (Secular)"
+  },
+  {
+   "id": "ls-5590",
+   "state": "Karnataka",
+   "constituency": "Bangalore Rural",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4144",
+   "state": "Tamil Nadu",
+   "constituency": "Chennai Central",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5589",
+   "state": "Uttar Pradesh",
+   "constituency": "Saharanpur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5623",
+   "state": "Andhra Pradesh",
+   "constituency": "Visakhapatnam",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5637",
+   "state": "Uttar Pradesh",
+   "constituency": "Aonla",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5603",
+   "state": "Assam",
+   "constituency": "Guwahati",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4640",
+   "state": "Rajasthan",
+   "constituency": "Tonk-Sawai Madhopur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5717",
+   "state": "Rajasthan",
+   "constituency": "Dausa",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4399",
+   "state": "Rajasthan",
+   "constituency": "Bikaner",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5683",
+   "state": "Rajasthan",
+   "constituency": "Rajsamand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5693",
+   "state": "Maharashtra",
+   "constituency": "Thane",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5644",
+   "state": "Maharashtra",
+   "constituency": "Bhiwandi",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5579",
+   "state": "Madhya Pradesh",
+   "constituency": "Sidhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4728",
+   "state": "Madhya Pradesh",
+   "constituency": "Rewa",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5777",
+   "state": "West Bengal",
+   "constituency": "Arambag",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4589",
+   "state": "Uttar Pradesh",
+   "constituency": "Varanasi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4321",
+   "state": "Karnataka",
+   "constituency": "Bangalore Central",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5536",
+   "state": "Dadra and Nagar Haveli and Daman and Diu",
+   "constituency": "Dadra and Nagar Haveli",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5705",
+   "state": "Maharashtra",
+   "constituency": "Pune",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5049",
+   "state": "West Bengal",
+   "constituency": "Krishnanagar",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4871",
+   "state": "West Bengal",
+   "constituency": "Jaynagar",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5810",
+   "state": "Jharkhand",
+   "constituency": "Khunti",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5050",
+   "state": "West Bengal",
+   "constituency": "Maldaha Uttar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5732",
+   "state": "Chhattisgarh",
+   "constituency": "Kanker",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4702",
+   "state": "Madhya Pradesh",
+   "constituency": "Rajgarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5601",
+   "state": "Andhra Pradesh",
+   "constituency": "Kurnool",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-4804",
+   "state": "Telangana",
+   "constituency": "Adilabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4771",
+   "state": "Andhra Pradesh",
+   "constituency": "Srikakulam",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5737",
+   "state": "Karnataka",
+   "constituency": "Raichur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-273",
+   "state": "Goa",
+   "constituency": "North Goa",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5727",
+   "state": "Maharashtra",
+   "constituency": "Gadchiroli-Chimur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-275",
+   "state": "Odisha",
+   "constituency": "Keonjhar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5797",
+   "state": "Tamil Nadu",
+   "constituency": "Perambalur",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5813",
+   "state": "Uttar Pradesh",
+   "constituency": "Sant Kabir Nagar",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5786",
+   "state": "Uttar Pradesh",
+   "constituency": "Sultanpur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5720",
+   "state": "Rajasthan",
+   "constituency": "Jhunjhunu",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-279",
+   "state": "Odisha",
+   "constituency": "Sundargarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4091",
+   "state": "Telangana",
+   "constituency": "Hyderabad",
+   "party": "AIMIM",
+   "partyName": "All India Majlis-E-Ittehadul Muslimeen"
+  },
+  {
+   "id": "ls-5807",
+   "state": "Tamil Nadu",
+   "constituency": "Coimbatore",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5760",
+   "state": "Maharashtra",
+   "constituency": "Nandurbar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5729",
+   "state": "Maharashtra",
+   "constituency": "Bhandara-Gondiya",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4295",
+   "state": "Uttar Pradesh",
+   "constituency": "Domariyaganj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4422",
+   "state": "Odisha",
+   "constituency": "Kendrapara",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5580",
+   "state": "Uttar Pradesh",
+   "constituency": "Ballia",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5015",
+   "state": "Chhattisgarh",
+   "constituency": "Rajnandgaon",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5615",
+   "state": "Odisha",
+   "constituency": "Kandhamal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5708",
+   "state": "Odisha",
+   "constituency": "Berhampur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5805",
+   "state": "Odisha",
+   "constituency": "Dhenkanal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5698",
+   "state": "Kerala",
+   "constituency": "Vadakara",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5696",
+   "state": "Madhya Pradesh",
+   "constituency": "Balaghat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3289",
+   "state": "Haryana",
+   "constituency": "Hisar",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-292",
+   "state": "Andhra Pradesh",
+   "constituency": "Hindupur",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-4777",
+   "state": "Bihar",
+   "constituency": "Hajipur",
+   "party": "LJSP(RV)",
+   "partyName": "Lok Jan Shakti Party (Ram Vilas)"
+  },
+  {
+   "id": "ls-4303",
+   "state": "Uttar Pradesh",
+   "constituency": "Bansgaon",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5643",
+   "state": "Uttar Pradesh",
+   "constituency": "Pratapgarh",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5665",
+   "state": "Gujarat",
+   "constituency": "Valsad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5067",
+   "state": "Madhya Pradesh",
+   "constituency": "Khargone",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5560",
+   "state": "Gujarat",
+   "constituency": "Mahesana",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5017",
+   "state": "Gujarat",
+   "constituency": "Ahmedabad East",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5018",
+   "state": "Gujarat",
+   "constituency": "Anand",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5801",
+   "state": "Uttar Pradesh",
+   "constituency": "Fatehpur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5583",
+   "state": "Uttar Pradesh",
+   "constituency": "Phulpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5751",
+   "state": "Karnataka",
+   "constituency": "Hassan",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4662",
+   "state": "Uttar Pradesh",
+   "constituency": "Mirzapur",
+   "party": "Apna Dal (S)",
+   "partyName": "Apna Dal (Soneylal)"
+  },
+  {
+   "id": "ls-5594",
+   "state": "Uttar Pradesh",
+   "constituency": "Banda",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4452",
+   "state": "Gujarat",
+   "constituency": "Navsari",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5535",
+   "state": "Madhya Pradesh",
+   "constituency": "Khandwa",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4393",
+   "state": "Maharashtra",
+   "constituency": "Mumbai North East",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5756",
+   "state": "Maharashtra",
+   "constituency": "Sangli",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-5599",
+   "state": "Odisha",
+   "constituency": "Puri",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5691",
+   "state": "West Bengal",
+   "constituency": "Raiganj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5636",
+   "state": "Andhra Pradesh",
+   "constituency": "Guntur",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5711",
+   "state": "Karnataka",
+   "constituency": "Udupi Chikmagalur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4322",
+   "state": "Telangana",
+   "constituency": "Mahabubabad",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-3999",
+   "state": "Odisha",
+   "constituency": "Sambalpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5123",
+   "state": "Kerala",
+   "constituency": "Attingal",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-159",
+   "state": "Uttar Pradesh",
+   "constituency": "Hardoi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5770",
+   "state": "Tamil Nadu",
+   "constituency": "Erode",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4971",
+   "state": "Tamil Nadu",
+   "constituency": "Cuddalore",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5780",
+   "state": "Uttar Pradesh",
+   "constituency": "Faizabad",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5219",
+   "state": "Bihar",
+   "constituency": "Patna Sahib",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5641",
+   "state": "Bihar",
+   "constituency": "Arrah",
+   "party": "CPI(ML)(L)",
+   "partyName": "Communist Party of India (Marxist-Leninist) Liberation"
+  },
+  {
+   "id": "ls-4065",
+   "state": "Uttar Pradesh",
+   "constituency": "Pilibhit",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3754",
+   "state": "Kerala",
+   "constituency": "Kollam",
+   "party": "RSP",
+   "partyName": "Revolutionary Socialist Party"
+  },
+  {
+   "id": "ls-5728",
+   "state": "Uttar Pradesh",
+   "constituency": "Barabanki",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4022",
+   "state": "Andhra Pradesh",
+   "constituency": "Rajahmundry",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5668",
+   "state": "Odisha",
+   "constituency": "Bargarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5650",
+   "state": "Tamil Nadu",
+   "constituency": "Mayiladuthurai",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5628",
+   "state": "Tamil Nadu",
+   "constituency": "Dindigul",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)"
+  },
+  {
+   "id": "ls-5757",
+   "state": "Karnataka",
+   "constituency": "Gulbarga",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5812",
+   "state": "Kerala",
+   "constituency": "Alathur",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)"
+  },
+  {
+   "id": "ls-4560",
+   "state": "Kerala",
+   "constituency": "Kozhikode",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4570",
+   "state": "Karnataka",
+   "constituency": "Shimoga",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5793",
+   "state": "Telangana",
+   "constituency": "Nalgonda",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5046",
+   "state": "West Bengal",
+   "constituency": "Jangipur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4625",
+   "state": "Bihar",
+   "constituency": "Ujiarpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5769",
+   "state": "Uttar Pradesh",
+   "constituency": "Ghosi",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4960",
+   "state": "Tamil Nadu",
+   "constituency": "Thoothukkudi",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4305",
+   "state": "Uttar Pradesh",
+   "constituency": "Salempur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5731",
+   "state": "Telangana",
+   "constituency": "Malkajgiri",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5189",
+   "state": "Maharashtra",
+   "constituency": "Osmanabad",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-4666",
+   "state": "Uttar Pradesh",
+   "constituency": "Farrukhabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5649",
+   "state": "Maharashtra",
+   "constituency": "Madha",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5776",
+   "state": "Rajasthan",
+   "constituency": "Sikar",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)"
+  },
+  {
+   "id": "ls-4731",
+   "state": "Jharkhand",
+   "constituency": "Palamu",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5544",
+   "state": "Andhra Pradesh",
+   "constituency": "Anakapalle",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5652",
+   "state": "Himachal Pradesh",
+   "constituency": "Mandi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5752",
+   "state": "Punjab",
+   "constituency": "Gurdaspur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5704",
+   "state": "Maharashtra",
+   "constituency": "Ratnagiri-Sindhudurg",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5679",
+   "state": "Andhra Pradesh",
+   "constituency": "Araku",
+   "party": "YSR Congress Party",
+   "partyName": "Yuvajana Sramika Rythu Congress Party"
+  },
+  {
+   "id": "ls-554",
+   "state": "Bihar",
+   "constituency": "Purnia",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-5670",
+   "state": "Andhra Pradesh",
+   "constituency": "Chittoor",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5573",
+   "state": "Telangana",
+   "constituency": "Medak",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5678",
+   "state": "Chhattisgarh",
+   "constituency": "Raigarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5743",
+   "state": "Uttar Pradesh",
+   "constituency": "Sitapur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5572",
+   "state": "Gujarat",
+   "constituency": "Chhota Udaipur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3534",
+   "state": "Telangana",
+   "constituency": "Nagarkurnool",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5622",
+   "state": "Rajasthan",
+   "constituency": "Udaipur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4096",
+   "state": "Uttar Pradesh",
+   "constituency": "Misrikh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5556",
+   "state": "Uttarakhand",
+   "constituency": "Hardwar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-2554",
+   "state": "West Bengal",
+   "constituency": "Dum Dum",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-371",
+   "state": "Andaman and Nicobar Islands",
+   "constituency": "Andaman and Nicobar Islands",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5058",
+   "state": "Madhya Pradesh",
+   "constituency": "Bhind",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5755",
+   "state": "Telangana",
+   "constituency": "Bhongir",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5084",
+   "state": "Telangana",
+   "constituency": "Secunderabad",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4800",
+   "state": "Telangana",
+   "constituency": "Chevella",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3907",
+   "state": "Andhra Pradesh",
+   "constituency": "Ongole",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-4688",
+   "state": "Andhra Pradesh",
+   "constituency": "Rajampet",
+   "party": "YSR Congress Party",
+   "partyName": "Yuvajana Sramika Rythu Congress Party"
+  },
+  {
+   "id": "ls-5716",
+   "state": "Telangana",
+   "constituency": "Khammam",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4816",
+   "state": "Andhra Pradesh",
+   "constituency": "Kadapa",
+   "party": "YSR Congress Party",
+   "partyName": "Yuvajana Sramika Rythu Congress Party"
+  },
+  {
+   "id": "ls-5822",
+   "state": "Uttar Pradesh",
+   "constituency": "Sambhal",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-3972",
+   "state": "Arunachal Pradesh",
+   "constituency": "Arunachal West",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5764",
+   "state": "Rajasthan",
+   "constituency": "Banswara",
+   "party": "BAP",
+   "partyName": "Bharat Adivasi Party"
+  },
+  {
+   "id": "ls-5045",
+   "state": "West Bengal",
+   "constituency": "Jalpaiguri",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5048",
+   "state": "West Bengal",
+   "constituency": "Kolkata Dakshin",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-4506",
+   "state": "West Bengal",
+   "constituency": "Birbhum",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-385",
+   "state": "Bihar",
+   "constituency": "Saran",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5598",
+   "state": "Gujarat",
+   "constituency": "Rajkot",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5542",
+   "state": "Tamil Nadu",
+   "constituency": "Namakkal",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5798",
+   "state": "Tamil Nadu",
+   "constituency": "Thanjavur",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5163",
+   "state": "Uttar Pradesh",
+   "constituency": "Shahjahanpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5666",
+   "state": "Madhya Pradesh",
+   "constituency": "Chhindwara",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5700",
+   "state": "Chhattisgarh",
+   "constituency": "Bilaspur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5107",
+   "state": "Assam",
+   "constituency": "Darrang Udalguri",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3586",
+   "state": "Uttar Pradesh",
+   "constituency": "Unnao",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5532",
+   "state": "Kerala",
+   "constituency": "Ponnani",
+   "party": "IUML",
+   "partyName": "Indian Union Muslim League"
+  },
+  {
+   "id": "ls-5553",
+   "state": "Meghalaya",
+   "constituency": "Tura",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5550",
+   "state": "Uttar Pradesh",
+   "constituency": "Baghpat",
+   "party": "RLD",
+   "partyName": "Rashtriya Lok Dal"
+  },
+  {
+   "id": "ls-4985",
+   "state": "Odisha",
+   "constituency": "Balasore",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4988",
+   "state": "Odisha",
+   "constituency": "Bhubaneswar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5768",
+   "state": "West Bengal",
+   "constituency": "Bardhaman Purba",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5055",
+   "state": "West Bengal",
+   "constituency": "Ranaghat",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5775",
+   "state": "Uttar Pradesh",
+   "constituency": "Machhlishahr",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-3916",
+   "state": "Uttar Pradesh",
+   "constituency": "Lalganj",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5804",
+   "state": "Uttar Pradesh",
+   "constituency": "Kaushambi",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5669",
+   "state": "Maharashtra",
+   "constituency": "Palghar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4713",
+   "state": "Maharashtra",
+   "constituency": "Mumbai South",
+   "party": "SHSUBT",
+   "partyName": "Shiv Sena (Uddhav Balasaheb Thackrey)"
+  },
+  {
+   "id": "ls-4349",
+   "state": "Lakshadweep",
+   "constituency": "Lakshadweep",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-3958",
+   "state": "Madhya Pradesh",
+   "constituency": "Guna",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5565",
+   "state": "NCT of Delhi",
+   "constituency": "West Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-407",
+   "state": "Tamil Nadu",
+   "constituency": "Salem",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5681",
+   "state": "Tamil Nadu",
+   "constituency": "Tiruvallur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5117",
+   "state": "Jharkhand",
+   "constituency": "Ranchi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5610",
+   "state": "Odisha",
+   "constituency": "Bhadrak",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5687",
+   "state": "Andhra Pradesh",
+   "constituency": "Nandyal",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5021",
+   "state": "Gujarat",
+   "constituency": "Gandhinagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4582",
+   "state": "Uttarakhand",
+   "constituency": "Tehri Garhwal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5656",
+   "state": "Uttar Pradesh",
+   "constituency": "Etah",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4642",
+   "state": "Uttar Pradesh",
+   "constituency": "Gautam Buddha Nagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5674",
+   "state": "Madhya Pradesh",
+   "constituency": "Bhopal",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5148",
+   "state": "Uttar Pradesh",
+   "constituency": "Jhansi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5837",
+   "state": "Assam",
+   "constituency": "Nagaon",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5066",
+   "state": "Madhya Pradesh",
+   "constituency": "Khajuraho",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5619",
+   "state": "Rajasthan",
+   "constituency": "Jaipur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5830",
+   "state": "Jammu and Kashmir",
+   "constituency": "Baramulla",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-5647",
+   "state": "Uttar Pradesh",
+   "constituency": "Nagina",
+   "party": "ASP (KR)",
+   "partyName": "Azad Samaj Party (Kanshi Ram)"
+  },
+  {
+   "id": "ls-4670",
+   "state": "Rajasthan",
+   "constituency": "Jodhpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4523",
+   "state": "Telangana",
+   "constituency": "Zahirabad",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5733",
+   "state": "Karnataka",
+   "constituency": "Belgaum",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5617",
+   "state": "Gujarat",
+   "constituency": "Surendranagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4659",
+   "state": "Maharashtra",
+   "constituency": "Kalyan",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5759",
+   "state": "Maharashtra",
+   "constituency": "Solapur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5633",
+   "state": "Uttar Pradesh",
+   "constituency": "Rampur",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4638",
+   "state": "Bihar",
+   "constituency": "Maharajganj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5169",
+   "state": "Punjab",
+   "constituency": "Fatehgarh Sahib",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4605",
+   "state": "Uttar Pradesh",
+   "constituency": "Bulandshahr",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4718",
+   "state": "Jammu and Kashmir",
+   "constituency": "Udhampur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5832",
+   "state": "Punjab",
+   "constituency": "Khadoor Sahib",
+   "party": "Ind.",
+   "partyName": "Independent"
+  },
+  {
+   "id": "ls-4664",
+   "state": "Uttar Pradesh",
+   "constituency": "Akbarpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4647",
+   "state": "Haryana",
+   "constituency": "Bhiwani-Mahendragarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4005",
+   "state": "Rajasthan",
+   "constituency": "Jhalawar-Baran",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3986",
+   "state": "Madhya Pradesh",
+   "constituency": "Satna",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4641",
+   "state": "Bihar",
+   "constituency": "Begusarai",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5618",
+   "state": "Jharkhand",
+   "constituency": "Chatra",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5581",
+   "state": "Uttar Pradesh",
+   "constituency": "Kaiserganj",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3926",
+   "state": "Uttar Pradesh",
+   "constituency": "Gonda",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4459",
+   "state": "Bihar",
+   "constituency": "Araria",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-451",
+   "state": "Bihar",
+   "constituency": "Purvi Champaran",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5642",
+   "state": "Bihar",
+   "constituency": "Karakat",
+   "party": "CPI(ML)(L)",
+   "partyName": "Communist Party of India (Marxist-Leninist) Liberation"
+  },
+  {
+   "id": "ls-4134",
+   "state": "Bihar",
+   "constituency": "Munger",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-4268",
+   "state": "Uttar Pradesh",
+   "constituency": "Lucknow",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-3904",
+   "state": "Haryana",
+   "constituency": "Gurgaon",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5632",
+   "state": "Rajasthan",
+   "constituency": "Jaipur Rural",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5634",
+   "state": "Bihar",
+   "constituency": "Buxar",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal"
+  },
+  {
+   "id": "ls-5749",
+   "state": "Uttar Pradesh",
+   "constituency": "Allahabad",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5651",
+   "state": "Uttar Pradesh",
+   "constituency": "Chandauli",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5070",
+   "state": "Madhya Pradesh",
+   "constituency": "Shahdol",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5646",
+   "state": "Bihar",
+   "constituency": "Aurangabad",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal"
+  },
+  {
+   "id": "ls-4468",
+   "state": "West Bengal",
+   "constituency": "Asansol",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  },
+  {
+   "id": "ls-5667",
+   "state": "Andhra Pradesh",
+   "constituency": "Vijayawada",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-5685",
+   "state": "Bihar",
+   "constituency": "Samastipur",
+   "party": "LJSP(RV)",
+   "partyName": "Lok Jan Shakti Party (Ram Vilas)"
+  },
+  {
+   "id": "ls-5061",
+   "state": "Madhya Pradesh",
+   "constituency": "Dewas",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5625",
+   "state": "Karnataka",
+   "constituency": "Tumkur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4163",
+   "state": "Assam",
+   "constituency": "Dibrugarh",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5645",
+   "state": "Maharashtra",
+   "constituency": "Beed",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5826",
+   "state": "Jharkhand",
+   "constituency": "Dumka",
+   "party": "JMM",
+   "partyName": "Jharkhand Mukti Morcha"
+  },
+  {
+   "id": "ls-5659",
+   "state": "West Bengal",
+   "constituency": "Kanthi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5128",
+   "state": "Kerala",
+   "constituency": "Palakkad",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5787",
+   "state": "Tamil Nadu",
+   "constituency": "Tenkasi",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5676",
+   "state": "Andhra Pradesh",
+   "constituency": "Kakinada",
+   "party": "JSP",
+   "partyName": "Janasena Party"
+  },
+  {
+   "id": "ls-5111",
+   "state": "Sikkim",
+   "constituency": "Sikkim",
+   "party": "SKM",
+   "partyName": "Sikkim Krantikari Morcha"
+  },
+  {
+   "id": "ls-5597",
+   "state": "Odisha",
+   "constituency": "Aska",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5602",
+   "state": "Karnataka",
+   "constituency": "Chikkballapur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4558",
+   "state": "Kerala",
+   "constituency": "Kannur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5675",
+   "state": "Assam",
+   "constituency": "Silchar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4392",
+   "state": "Maharashtra",
+   "constituency": "Baramati",
+   "party": "NCPSP",
+   "partyName": "Nationalist Congress Party - Sharadchandra Pawar"
+  },
+  {
+   "id": "ls-5211",
+   "state": "Bihar",
+   "constituency": "Gopalganj",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-477",
+   "state": "Kerala",
+   "constituency": "Mavelikkara",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5748",
+   "state": "Maharashtra",
+   "constituency": "Chandrapur",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5182",
+   "state": "Karnataka",
+   "constituency": "Bangalore South",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5616",
+   "state": "Gujarat",
+   "constituency": "Amreli",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5588",
+   "state": "NCT of Delhi",
+   "constituency": "New Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5686",
+   "state": "Tamil Nadu",
+   "constituency": "Theni",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4651",
+   "state": "Uttarakhand",
+   "constituency": "Almora",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4607",
+   "state": "Uttar Pradesh",
+   "constituency": "Amroha",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4423",
+   "state": "Odisha",
+   "constituency": "Jagatsinghpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4739",
+   "state": "Assam",
+   "constituency": "Kaziranga",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5680",
+   "state": "Andhra Pradesh",
+   "constituency": "Bapatla",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-4430",
+   "state": "Chandigarh",
+   "constituency": "Chandigarh",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5744",
+   "state": "Gujarat",
+   "constituency": "Banaskantha",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4249",
+   "state": "Himachal Pradesh",
+   "constituency": "Hamirpur",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5662",
+   "state": "Bihar",
+   "constituency": "Sitamarhi",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-5176",
+   "state": "Bihar",
+   "constituency": "Darbhanga",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5036",
+   "state": "West Bengal",
+   "constituency": "Bangaon",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5712",
+   "state": "Bihar",
+   "constituency": "Nawada",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4596",
+   "state": "Madhya Pradesh",
+   "constituency": "Dhar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4961",
+   "state": "Tamil Nadu",
+   "constituency": "Chennai South",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-4569",
+   "state": "Kerala",
+   "constituency": "Thiruvananthapuram",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4549",
+   "state": "Tamil Nadu",
+   "constituency": "Chidambaram",
+   "party": "VCK",
+   "partyName": "Viduthalai Chiruthaigal Katchi"
+  },
+  {
+   "id": "ls-5596",
+   "state": "West Bengal",
+   "constituency": "Alipurduars",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5658",
+   "state": "Assam",
+   "constituency": "Diphu",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4606",
+   "state": "NCT of Delhi",
+   "constituency": "North East Delhi",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5604",
+   "state": "Madhya Pradesh",
+   "constituency": "Morena",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5823",
+   "state": "Karnataka",
+   "constituency": "Bellary",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5057",
+   "state": "Madhya Pradesh",
+   "constituency": "Betul",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4996",
+   "state": "Odisha",
+   "constituency": "Koraput",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5127",
+   "state": "Kerala",
+   "constituency": "Kasaragod",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5800",
+   "state": "Tamil Nadu",
+   "constituency": "Nagapattinam",
+   "party": "CPI",
+   "partyName": "Communist Party of India"
+  },
+  {
+   "id": "ls-5836",
+   "state": "Kerala",
+   "constituency": "Wayanad",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5828",
+   "state": "Tamil Nadu",
+   "constituency": "Tiruchirappalli",
+   "party": "MDMK",
+   "partyName": "Marumalarchi Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5120",
+   "state": "Puducherry",
+   "constituency": "Puducherry",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-4021",
+   "state": "Andhra Pradesh",
+   "constituency": "Machilipatnam",
+   "party": "JSP",
+   "partyName": "Janasena Party"
+  },
+  {
+   "id": "ls-5576",
+   "state": "Uttar Pradesh",
+   "constituency": "Hathras",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5600",
+   "state": "Mizoram",
+   "constituency": "Mizoram",
+   "party": "ZPM",
+   "partyName": "Zoram Peoples Movement"
+  },
+  {
+   "id": "ls-5533",
+   "state": "Tamil Nadu",
+   "constituency": "Kanniyakumari",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5835",
+   "state": "Maharashtra",
+   "constituency": "Nanded",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-501",
+   "state": "Gujarat",
+   "constituency": "Bharuch",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4757",
+   "state": "Gujarat",
+   "constituency": "Bardoli",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4959",
+   "state": "Tamil Nadu",
+   "constituency": "Chennai North",
+   "party": "DMK",
+   "partyName": "Dravida Munnetra Kazhagam"
+  },
+  {
+   "id": "ls-5765",
+   "state": "Andhra Pradesh",
+   "constituency": "Nellore",
+   "party": "TDP",
+   "partyName": "Telugu Desam Party"
+  },
+  {
+   "id": "ls-4965",
+   "state": "Tamil Nadu",
+   "constituency": "Madurai",
+   "party": "CPI(M)",
+   "partyName": "Communist Party of India (Marxist)"
+  },
+  {
+   "id": "ls-4567",
+   "state": "Kerala",
+   "constituency": "Alappuzha",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5794",
+   "state": "Uttar Pradesh",
+   "constituency": "Ambedkar Nagar",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5605",
+   "state": "Bihar",
+   "constituency": "Khagaria",
+   "party": "LJSP(RV)",
+   "partyName": "Lok Jan Shakti Party (Ram Vilas)"
+  },
+  {
+   "id": "ls-5164",
+   "state": "Uttar Pradesh",
+   "constituency": "Shrawasti",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5706",
+   "state": "Uttar Pradesh",
+   "constituency": "Moradabad",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5682",
+   "state": "Karnataka",
+   "constituency": "Mysore",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5723",
+   "state": "Maharashtra",
+   "constituency": "Jalgaon",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5701",
+   "state": "Maharashtra",
+   "constituency": "Mumbai North West",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5790",
+   "state": "Maharashtra",
+   "constituency": "Nashik",
+   "party": "SHSUBT",
+   "partyName": "Shiv Sena (Uddhav Balasaheb Thackrey)"
+  },
+  {
+   "id": "ls-4385",
+   "state": "Maharashtra",
+   "constituency": "Shirdi",
+   "party": "SS",
+   "partyName": "Shiv Sena"
+  },
+  {
+   "id": "ls-5713",
+   "state": "Maharashtra",
+   "constituency": "Amravati",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5692",
+   "state": "Madhya Pradesh",
+   "constituency": "Sagar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5747",
+   "state": "Punjab",
+   "constituency": "Ludhiana",
+   "party": "INC",
+   "partyName": "Indian National Congress"
+  },
+  {
+   "id": "ls-5802",
+   "state": "Uttar Pradesh",
+   "constituency": "Badaun",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-564",
+   "state": "Uttar Pradesh",
+   "constituency": "Kannauj",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-4779",
+   "state": "Uttar Pradesh",
+   "constituency": "Firozabad",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5217",
+   "state": "Bihar",
+   "constituency": "Madhubani",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-5541",
+   "state": "Rajasthan",
+   "constituency": "Alwar",
+   "party": "BJP",
+   "partyName": "Bharatiya Janata Party"
+  },
+  {
+   "id": "ls-4206",
+   "state": "Uttar Pradesh",
+   "constituency": "Azamgarh",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-527",
+   "state": "Bihar",
+   "constituency": "Madhepura",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-3830",
+   "state": "Bihar",
+   "constituency": "Banka",
+   "party": "JD(U)",
+   "partyName": "Janata Dal (United)"
+  },
+  {
+   "id": "ls-3955",
+   "state": "Bihar",
+   "constituency": "Jahanabad",
+   "party": "RJD",
+   "partyName": "Rashtriya Janata Dal"
+  },
+  {
+   "id": "ls-4580",
+   "state": "Uttar Pradesh",
+   "constituency": "Mainpuri",
+   "party": "SP",
+   "partyName": "Samajwadi Party"
+  },
+  {
+   "id": "ls-5818",
+   "state": "West Bengal",
+   "constituency": "Baharampur",
+   "party": "AITC",
+   "partyName": "All India Trinamool Congress"
+  }
+ ]
+}

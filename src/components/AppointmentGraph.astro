@@ -1,0 +1,280 @@
+---
+import { nodes, edges, graph, cite, nodeById, incomingVerb } from '../lib/data';
+
+const W = 196, H = 40, COLW = 246, ROWH = 50, TOP = 34;
+const colIndex = Object.fromEntries(graph.columns.map((c, i) => [c.id, i]));
+const pos = Object.fromEntries(
+  nodes.map((n) => [n.id, { x: colIndex[n.col] * COLW, y: TOP + n.row * ROWH, col: colIndex[n.col] }])
+);
+const width = COLW * (graph.columns.length - 1) + W + 2;
+const height = TOP + (Math.max(...nodes.map((n) => n.row)) + 1) * ROWH;
+
+// Wrap long titles onto two lines so nothing is cut off.
+function lines(t: string): string[] {
+  if (t.length <= 27) return [t];
+  const cut = t.lastIndexOf(t.includes(', ') && t.indexOf(', ') < 27 ? ', ' : ' ', 27);
+  const i = cut > 0 ? cut : 27;
+  const a = t.slice(0, i + (t[i] === ',' ? 1 : 0)), b = t.slice(i + (t[i] === ',' ? 2 : 1));
+  return [a, b.length > 28 ? b.slice(0, 27) + '…' : b];
+}
+
+function path(e: (typeof edges)[number]) {
+  const s = pos[e.from], t = pos[e.to];
+  const sy = s.y + H / 2, ty = t.y + H / 2;
+  if (t.col > s.col) {
+    const x1 = s.x + W, x2 = t.x, dx = (x2 - x1) * 0.5;
+    return `M${x1},${sy} C${x1 + dx},${sy} ${x2 - dx},${ty} ${x2 - 6},${ty}`;
+  }
+  if (t.col < s.col) {
+    const x1 = s.x, x2 = t.x + W, dx = (x1 - x2) * 0.5;
+    return `M${x1},${sy} C${x1 - dx},${sy} ${x2 + dx},${ty} ${x2 + 6},${ty}`;
+  }
+  const x = s.x + W, bulge = 26 + Math.abs(ty - sy) * 0.18;
+  return `M${x},${sy} C${x + bulge},${sy} ${x + bulge},${ty} ${x + 6},${ty}`;
+}
+
+// Data for the client: everything the side panel shows, with citations resolved at build time.
+const clientNodes = nodes.map((n) => ({
+  id: n.id, title: n.title, summary: n.summary, tenure: n.tenure, removal: n.removal, measure: n.measure,
+  status: n.status, political: n.political, href: n.href ?? `/offices/${n.id}/`,
+}));
+const clientEdges = edges.map((e, i) => ({
+  i, from: e.from, to: e.to, type: e.type, formal: !!e.formal, status: e.status ?? 'in-force',
+  verb: incomingVerb(e), condition: e.condition ?? '', fromTitle: nodeById(e.from)!.title,
+  cites: e.citation.map(cite),
+}));
+---
+<section class="graph-wrap" aria-labelledby="graph-h">
+  <h2 id="graph-h" class="sr-only">Appointment graph</h2>
+  <div class="graph-controls">
+    <label for="office-select">Pick an office to trace who chooses it</label>
+    <select id="office-select">
+      <option value="">Choose an office</option>
+      {graph.columns.map((c) => (
+        <optgroup label={c.label}>
+          {nodes.filter((n) => n.col === c.id).sort((a, b) => a.row - b.row).map((n) => <option value={n.id}>{n.title}</option>)}
+        </optgroup>
+      ))}
+    </select>
+  </div>
+  <div class="graph-grid">
+    <div class="graph-scroll">
+      <svg class="graph" viewBox={`-2 0 ${width + 40} ${height}`} role="img" aria-label="Graph of who elects, selects, appoints and can remove each office. Use the list above or the office pages for a text version.">
+        <defs>
+          <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#554a40" /></marker>
+          <marker id="arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#94523d" /></marker>
+        </defs>
+        {graph.columns.map((c, i) => (
+          <text class="col-label" x={i * COLW} y={16}>{c.label}</text>
+        ))}
+        <g class="edges">
+          {edges.map((e, i) => (
+            <path
+              d={path(e)}
+              class:list={['edge', `e-${e.type}`, { formal: e.formal, proposed: e.status === 'proposed', challenged: e.status === 'under-challenge' }]}
+              data-i={i} data-from={e.from} data-to={e.to}
+              marker-end={e.type === 'removes' ? 'url(#arr-red)' : 'url(#arr)'}
+            />
+          ))}
+        </g>
+        <g class="nodes">
+          {nodes.map((n) => {
+            const p = pos[n.id];
+            return (
+              <g class:list={['node', `k-${n.kind}`, { political: n.political, proposed: n.status === 'proposed' }]} data-id={n.id} transform={`translate(${p.x},${p.y})`} tabindex="0" role="button" aria-label={`${n.title}: trace who chooses this`}>
+                <rect width={W} height={H} rx="3" />
+                {lines(n.title).length === 1
+                  ? <text x="10" y={H / 2 + 5}>{n.title}</text>
+                  : <text x="10" y={H / 2 - 3}>{lines(n.title).map((l, i) => <tspan x="10" dy={i ? 14 : 0}>{l}</tspan>)}</text>}
+              </g>
+            );
+          })}
+        </g>
+      </svg>
+    </div>
+    <aside class="panel trace-panel" id="trace-panel" aria-live="polite">
+      <p class="kicker">How it works</p>
+      <p>Select any office in the graph or the list above. Its chain lights up in order, from the voters to the post, and each link shows the Article or Act behind it.</p>
+      <ul class="key">
+        <li><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" class="k-elects" /></svg> elects</li>
+        <li><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" class="k-selects" /></svg> selects or recommends</li>
+        <li><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" class="k-formal" /></svg> formal appointment, on advice</li>
+        <li><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" class="k-member" /></svg> sits on a panel</li>
+        <li><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" class="k-removes" /></svg> can remove</li>
+      </ul>
+      <p class="small muted">Offices with a solid outline are political; party colour appears only on the Parliament seat maps, and never on judges or independent posts.</p>
+    </aside>
+  </div>
+  <script type="application/json" id="graph-data" set:html={JSON.stringify({ nodes: clientNodes, edges: clientEdges })} />
+</section>
+
+<style>
+  .graph-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 8px 0 16px; }
+  .graph-controls select { min-width: min(100%, 320px); }
+  .graph-wrap { margin-inline: calc(50% - min(50vw, 820px) + var(--gutter)); }
+  .graph-grid { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 20px; align-items: start; }
+  .graph-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: 10px; }
+  .graph { display: block; width: 100%; min-width: 880px; height: auto; }
+  .trace-panel { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto; }
+  .col-label { font: 600 11px var(--font-sans); letter-spacing: 0.12em; text-transform: uppercase; fill: var(--red-sandstone); }
+  .edge { fill: none; stroke: #8f8170; stroke-width: 1; opacity: 0.22; transition: opacity 200ms; }
+  .edge.e-elects { stroke: #2b241f; }
+  .edge.e-selects, .edge.e-recommends, .edge.e-nominates, .edge.e-recognises { stroke: #213a57; }
+  .edge.formal { stroke-dasharray: 2 4; }
+  .edge.e-member { stroke-width: 0.8; }
+  .edge.e-removes { stroke: #94523d; stroke-dasharray: 6 4; }
+  .edge.proposed, .edge.challenged { stroke-dasharray: 1 3; }
+  .node rect { fill: var(--paper-2); stroke: var(--line-strong); stroke-width: 1; }
+  .node.political rect { stroke: var(--ink-2); stroke-width: 1.4; }
+  .node.k-collective rect { fill: var(--paper-3); }
+  .node.k-electorate rect, .node.k-house rect { fill: #e6dac4; }
+  .node.proposed rect { stroke-dasharray: 4 3; }
+  .node text { font: 12.5px var(--font-sans); fill: var(--ink); pointer-events: none; }
+  .node { cursor: pointer; outline: none; }
+  .node:hover rect, .node:focus-visible rect { stroke: var(--navy); stroke-width: 2; }
+  :global(.graph.active) .node { opacity: 0.28; }
+  :global(.graph.active) .node.on { opacity: 1; }
+  :global(.graph.active) .node.sel rect { stroke: var(--red-sandstone); stroke-width: 2.4; fill: #efe3cd; }
+  :global(.graph.active) .edge { opacity: 0.05; }
+  :global(.graph.active) .edge.on { opacity: 1; stroke-width: 1.8; stroke-dasharray: var(--len); stroke-dashoffset: var(--len); animation: draw 600ms ease forwards; animation-delay: var(--delay); }
+  :global(.graph.active) .edge.on.formal { animation: none; stroke-dasharray: 2 4; stroke-dashoffset: 0; opacity: 0; animation: fadein 300ms ease forwards; animation-delay: var(--delay); }
+  :global(.graph.active) .edge.on.e-removes { animation: none; stroke-dasharray: 6 4; stroke-dashoffset: 0; opacity: 0; animation: fadein 300ms ease forwards; animation-delay: var(--delay); }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes fadein { to { opacity: 1; } }
+  .key { list-style: none; padding: 0; margin: 8px 0 12px; font-size: 0.9rem; }
+  .key li { display: flex; align-items: center; gap: 10px; margin: 4px 0; }
+  .key line { stroke-width: 2; }
+  .key .k-elects { stroke: #2b241f; }
+  .key .k-selects { stroke: #213a57; }
+  .key .k-formal { stroke: #8f8170; stroke-dasharray: 2 4; }
+  .key .k-member { stroke: #8f8170; stroke-width: 1.2; }
+  .key .k-removes { stroke: #94523d; stroke-dasharray: 6 4; }
+  @media (max-width: 1260px) {
+    .graph-grid { grid-template-columns: 1fr; }
+    .trace-panel { position: static; max-height: none; }
+  }
+  @media (max-width: 760px) {
+    .graph-scroll { display: none; }
+  }
+</style>
+
+<script>
+  type Cite = { label: string; url: string; detail: string };
+  type E = { i: number; from: string; to: string; type: string; formal: boolean; status: string; verb: string; condition: string; fromTitle: string; cites: Cite[] };
+  type N = { id: string; title: string; summary: string; tenure?: string; removal?: string; measure?: string; status?: string; political: boolean; href: string };
+  const data = JSON.parse(document.getElementById('graph-data')!.textContent!) as { nodes: N[]; edges: E[] };
+  const svg = document.querySelector<SVGSVGElement>('svg.graph')!;
+  const panel = document.getElementById('trace-panel')!;
+  const select = document.getElementById('office-select') as HTMLSelectElement;
+  const byId = new Map(data.nodes.map((n) => [n.id, n]));
+  const CHAIN = new Set(['elects', 'appoints', 'selects', 'recommends', 'nominates', 'member', 'confidence', 'recognises']);
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  for (const p of svg.querySelectorAll<SVGPathElement>('.edge')) p.style.setProperty('--len', String(Math.ceil(p.getTotalLength())));
+
+  function trace(id: string) {
+    // Breadth-first walk up the chain, recording each edge's distance from the selected office.
+    const depth = new Map<number, number>();
+    const seen = new Map<string, number>([[id, 0]]);
+    const queue = [id];
+    while (queue.length) {
+      const cur = queue.shift()!;
+      const d = seen.get(cur)!;
+      for (const e of data.edges) {
+        if (e.to !== cur || !CHAIN.has(e.type)) continue;
+        if (!depth.has(e.i)) depth.set(e.i, d);
+        if (!seen.has(e.from)) { seen.set(e.from, d + 1); queue.push(e.from); }
+      }
+    }
+    // Removal edges into the selected office are shown too, last.
+    for (const e of data.edges) if (e.to === id && e.type === 'removes') { depth.set(e.i, -1); seen.set(e.from, seen.get(e.from) ?? 1); }
+    return { depth, seen };
+  }
+
+  function select_(id: string, push = true) {
+    if (!byId.has(id)) return;
+    const { depth, seen } = trace(id);
+    const max = Math.max(0, ...depth.values());
+    svg.classList.add('active');
+    for (const g of svg.querySelectorAll<SVGGElement>('.node')) {
+      g.classList.toggle('on', seen.has(g.dataset.id!));
+      g.classList.toggle('sel', g.dataset.id === id);
+    }
+    for (const p of svg.querySelectorAll<SVGPathElement>('.edge')) {
+      const d = depth.get(Number(p.dataset.i));
+      p.classList.remove('on');
+      if (d === undefined) continue;
+      void p.getBoundingClientRect(); // restart the animation
+      p.classList.add('on');
+      p.style.setProperty('--delay', `${(d < 0 ? max + 1 : max - d) * 320}ms`);
+    }
+    render(id, seen);
+    select.value = id;
+    if (push) history.replaceState(null, '', `#${id}`);
+  }
+
+  function render(id: string, seen: Map<string, number>) {
+    const n = byId.get(id)!;
+    const ins = data.edges.filter((e) => e.to === id);
+    const outs = data.edges.filter((e) => e.from === id && e.type !== 'advises');
+    const group = (list: E[], key: (e: E) => string) => {
+      const m = new Map<string, E[]>();
+      for (const e of list) m.set(key(e), [...(m.get(key(e)) ?? []), e]);
+      return m;
+    };
+    const citeList = (e: E) => `<ul class="cites">${e.cites.map((c) => `<li><a href="${esc(c.url)}" rel="noopener" target="_blank">${esc(c.detail)}</a> <span class="muted">(${esc(c.label.replace(/\s*\(.*$/, ''))})</span></li>`).join('')}</ul>`;
+    const status = (e: E) => (e.status !== 'in-force' ? `<span class="status ${e.status}">${e.status.replace('-', ' ')}</span>` : '');
+    let html = `<p class="kicker">${n.political ? 'Political office' : 'Office'}${n.status === 'proposed' ? ' · proposed' : ''}</p><h3 style="margin-top:0">${esc(n.title)}</h3><p>${esc(n.summary)}</p>`;
+    if (n.measure) html += `<p><strong>${esc(n.measure)}</strong></p>`;
+    if (n.tenure) html += `<p class="small"><strong>Tenure:</strong> ${esc(n.tenure)}</p>`;
+    if (n.removal) html += `<p class="small"><strong>Removal:</strong> ${esc(n.removal)}</p>`;
+    for (const [verb, list] of group(ins, (e) => e.verb)) {
+      html += `<h4>${esc(verb)}</h4><ul class="links">${list.map((e) => `<li><button type="button" class="linkish" data-go="${e.from}">${esc(e.fromTitle)}</button>${status(e)}${e.condition ? `<div class="small muted">${esc(e.condition)}</div>` : ''}${citeList(e)}</li>`).join('')}</ul>`;
+    }
+    if (outs.length) {
+      html += `<h4>This office</h4><ul class="links">${outs.map((e) => `<li>${esc(e.type === 'member' ? 'sits on' : e.type === 'removes' ? 'can remove' : e.type)} <button type="button" class="linkish" data-go="${e.to}">${esc(byId.get(e.to)!.title)}</button>${status(e)}</li>`).join('')}</ul>`;
+    }
+    // The whole chain, top to bottom, so the trace reads without the graph (phones, screen readers).
+    const levels = new Map<number, string[]>();
+    for (const [k, d] of seen) if (k !== id && d > 0) levels.set(d, [...(levels.get(d) ?? []), byId.get(k)!.title]);
+    if (levels.size > 1) {
+      const order = [...levels.keys()].sort((a, b) => b - a);
+      html += `<h4>The whole chain</h4><ol class="chain">${order.map((d) => `<li>${levels.get(d)!.map(esc).join(', ')}</li>`).join('')}<li><strong>${esc(n.title)}</strong></li></ol>`;
+    }
+    html += `<p><a href="${n.href}">Full page for this office</a></p>`;
+    panel.innerHTML = html;
+  }
+
+  svg.addEventListener('click', (ev) => {
+    const g = (ev.target as Element).closest<SVGGElement>('.node');
+    if (g) select_(g.dataset.id!);
+  });
+  svg.addEventListener('keydown', (ev) => {
+    const g = (ev.target as Element).closest<SVGGElement>('.node');
+    if (g && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); select_(g.dataset.id!); }
+  });
+  panel.addEventListener('click', (ev) => {
+    const b = (ev.target as Element).closest<HTMLButtonElement>('[data-go]');
+    if (b) select_(b.dataset.go!);
+  });
+  select.addEventListener('change', () => {
+    if (select.value) select_(select.value);
+    else { svg.classList.remove('active'); history.replaceState(null, '', location.pathname); }
+  });
+  const fromHash = () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (h && byId.has(h)) select_(h, false);
+  };
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+</script>
+
+<style is:global>
+  .trace-panel h4 { font: 600 0.82rem var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); margin: 16px 0 6px; }
+  .trace-panel .links { list-style: none; padding: 0; margin: 0; }
+  .trace-panel .links > li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .linkish { background: none; border: 0; padding: 4px 0; font: inherit; color: var(--navy); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; min-height: 32px; text-align: left; }
+  .linkish:hover { color: var(--red-sandstone); }
+  .trace-panel .chain { padding-left: 20px; margin: 0; font-size: 0.95rem; }
+  .trace-panel .chain li { padding: 3px 0; }
+</style>

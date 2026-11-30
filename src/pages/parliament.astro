@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Chambers from '../components/Chambers.astro';
+import { lokSabha, rajyaSabha, coalitionCounts } from '../lib/data';
+const n = (s: typeof lokSabha, c: string) => coalitionCounts(s).find((x) => x.coalition === c)?.count ?? 0;
+const desc = `Every seat in the Lok Sabha (543) and Rajya Sabha (245), coloured by party. NDA holds ${n(lokSabha, 'nda')} Lok Sabha and ${n(rajyaSabha, 'nda')} Rajya Sabha seats. Pick any committee to see its members rise from their seats.`;
+---
+<Base title="Parliament, seat by seat" description={desc}>
+  <p class="kicker">Parliament</p>
+  <h1>Parliament, seat by seat</h1>
+  <p class="lede">One dot per seat. The opposition sits on the left, the governing NDA on the right, parties in neither alliance and nominated members between them. Pick a committee and its members rise from where they sit; members who are not MPs appear beside the chamber.</p>
+  <Chambers />
+  <p><a href="/committees/">Browse all committees with their party split</a></p>
+</Base>

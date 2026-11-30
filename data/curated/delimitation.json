@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-11-30",
+  "status": "Introduced in the Lok Sabha on 30 November 2026. Not yet passed.",
+  "bills": [
+    { "title": "The Constitution (132nd Amendment) Bill, 2026", "role": "Raises the cap on Lok Sabha to 850 (815 from states, 35 from UTs) and on each Assembly to 650; requires the first delimitation to raise every state's and UT's Lok Sabha and Assembly seats by 50%; freezes each state's share of Lok Sabha seats until 2051; ties women's reservation to this delimitation." },
+    { "title": "The Delimitation (Second) Bill, 2026", "role": "Sets up the Delimitation Commission and its procedure; repeals the Delimitation Act, 2002." },
+    { "title": "The Union Territories Laws (Amendment) Second Bill, 2026", "role": "Applies the changes to UT legislatures." }
+  ],
+  "history": [
+    { "date": "2026-04-16", "text": "First versions introduced: the Constitution (131st Amendment) Bill, the Delimitation Bill and the Union Territories Laws (Amendment) Bill, 2026." },
+    { "date": "2026-04-17", "text": "The 131st Amendment Bill was defeated in the Lok Sabha, 298 for and 230 against, short of the two-thirds needed." },
+    { "date": "2026-11-30", "text": "The April Bills were withdrawn and the three November Bills introduced." }
+  ],
+  "commission": [
+    { "id": "d-chair", "title": "Chairperson", "who": "A serving or retired Supreme Court judge", "chosenBy": "The central government (Union Council of Ministers)", "traceTo": "union", "votes": true },
+    { "id": "d-cec", "title": "Election Commission member", "who": "The CEC, or an Election Commissioner the CEC nominates", "chosenBy": "The CEC was chosen by the PM-chaired Selection Committee (2 of 3 from the governing side)", "traceTo": "union", "votes": true },
+    { "id": "d-sec", "title": "State member", "who": "The State Election Commissioner of the state concerned", "chosenBy": "Appointed by the Governor on that state government's advice (Art. 243K)", "traceTo": "state", "votes": true },
+    { "id": "d-assoc-ls", "title": "Associate members from the Lok Sabha", "who": "Five Lok Sabha members from the state (all of them if the state has five or fewer)", "chosenBy": "Nominated by the Speaker of the Lok Sabha", "traceTo": "ls-speaker", "votes": false },
+    { "id": "d-assoc-mla", "title": "Associate members from the Assembly", "who": "Five members of the state's Legislative Assembly", "chosenBy": "Nominated by the Speaker of that Assembly", "traceTo": "state-speaker", "votes": false }
+  ],
+  "exceptions": {
+    "governor-nominee": "For Meghalaya and Nagaland the Bill makes a person nominated by the Governor the third member, in place of the State Election Commissioner. The Governor is appointed by the President on the Union government's advice."
+  },
+  "associateRule": "Associate members cannot vote or sign the Commission's decisions. Their dissenting proposals are published with the Commission's draft.",
+  "sources": [
+    { "label": "PRS bill summary: The Delimitation (Second) Bill, 2026", "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary_Delimitation_(Second)_Bill_2026.pdf" },
+    { "label": "PRS: Issues for Consideration, Delimitation Bills of November 2026", "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_Nov_2026.pdf" },
+    { "label": "PRS bill page", "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026" }
+  ]
+}

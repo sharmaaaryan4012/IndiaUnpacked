@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import { nodes, edges, cite, nodeById, incomingVerb, SITE } from '../../lib/data';
+
+export function getStaticPaths() {
+  return nodes.map((n) => ({ params: { id: n.id } }));
+}
+const { id } = Astro.params;
+const n = nodeById(id!)!;
+const ins = edges.filter((e) => e.to === n.id);
+const outs = edges.filter((e) => e.from === n.id);
+const groups = new Map<string, typeof ins>();
+for (const e of ins) groups.set(incomingVerb(e), [...(groups.get(incomingVerb(e)) ?? []), e]);
+const outVerb = (t: string) => ({ member: 'Sits on', removes: 'Can remove', elects: 'Elects', appoints: 'Appoints', selects: 'Selects', recommends: 'Recommends', nominates: 'Nominates', advises: 'Advises', confidence: 'Its confidence keeps in office', recognises: 'Recognises' } as Record<string, string>)[t] ?? t;
+const desc = `${n.title} (India): who chooses it, who formally appoints it and who can remove it, with each rule cited to the Constitution or the Act behind it.`;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'WebPage', name: `${n.title}: who appoints it`, description: desc,
+  isPartOf: { '@type': 'WebSite', name: SITE.name, url: Astro.site!.href },
+  about: { '@type': n.kind === 'office' ? 'Role' : 'GovernmentOrganization', name: n.title },
+};
+---
+<Base title={`${n.title}: who appoints it`} description={desc} jsonLd={ld}>
+  <p class="kicker"><a href="/">Appointments</a> / Office</p>
+  <h1>{n.title}{n.status === 'proposed' && <span class="status proposed">proposed</span>}</h1>
+  <p class="lede">{n.summary}</p>
+  {n.measure && <p><strong>{n.measure}</strong></p>}
+  <dl class="facts-dl">
+    {n.tenure && <><dt>Tenure</dt><dd>{n.tenure}</dd></>}
+    {n.removal && <><dt>Removal</dt><dd>{n.removal}</dd></>}
+    <dt>Party colour</dt><dd>{n.political ? 'Shown on the seat maps: this is a political office.' : 'Never shown: this is a non-political or independent post.'}</dd>
+  </dl>
+
+  {[...groups].map(([verb, list]) => (
+    <section>
+      <h2>{verb}</h2>
+      <ul class="edge-list">
+        {list.map((e) => (
+          <li>
+            <a href={`/offices/${e.from}/`}>{nodeById(e.from)!.title}</a>
+            {e.status && e.status !== 'in-force' && <span class={`status ${e.status}`}>{e.status.replace('-', ' ')}</span>}
+            {e.condition && <div class="muted">{e.condition}</div>}
+            <ul class="cites">{e.citation.map(cite).map((c) => <li><a href={c.url} rel="noopener">{c.detail}</a> <span class="muted">({c.label})</span></li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  {outs.length > 0 && (
+    <section>
+      <h2>What this office does on the map</h2>
+      <ul class="edge-list">
+        {outs.map((e) => (
+          <li>{outVerb(e.type)} <a href={`/offices/${e.to}/`}>{nodeById(e.to)!.title}</a>
+            <ul class="cites">{e.citation.map(cite).map((c) => <li><a href={c.url} rel="noopener">{c.detail}</a> <span class="muted">({c.label})</span></li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <p><a href={`/#${n.id}`}>See this chain animated on the graph</a>{n.committee && <> · <a href={`/parliament/?committee=${n.committee}`}>See the panel rise from its seats</a></>}{n.href && n.href !== `/offices/${n.id}/` && <> · <a href={n.href}>Related view</a></>}</p>
+</Base>
+
+<style>
+  .facts-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 16px 0; }
+  .facts-dl dt { font-weight: 600; color: var(--ink-2); }
+  .facts-dl dd { margin: 0; }
+  @media (max-width: 560px) { .facts-dl { grid-template-columns: 1fr; } .facts-dl dd { margin-bottom: 8px; } }
+  .edge-list { list-style: none; padding: 0; }
+  .edge-list > li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+</style>
