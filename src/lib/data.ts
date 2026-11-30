@@ -271,7 +271,7 @@ export function hemicycle(n: number, width = 600): { pts: Pt[]; height: number }
 
 export const SITE = {
   name: 'India Unpacked',
-  url: 'https://india-unpacked.saaryan.com',
+  url: 'https://indiaunpacked.saaryan.com',
   description: 'Who appoints whom in India: Parliament seat by seat, every committee, every state, and the proposed Delimitation Commission, with each link cited to the Constitution or the law.',
   author: 'Aaryan Sharma',
   portfolio: 'https://saaryan.com',

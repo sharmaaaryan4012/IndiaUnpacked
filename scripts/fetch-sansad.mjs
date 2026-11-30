@@ -7,7 +7,7 @@ import dns from 'node:dns';
 // sansad.in times out over IPv6 from some networks.
 dns.setDefaultResultOrder('ipv4first');
 
-const UA = { 'User-Agent': 'india-unpacked-data/0.1 (civic reference site)' };
+const UA = { 'User-Agent': 'indiaunpacked-data/0.1 (civic reference site)' };
 const RS_COMM = 'https://integration.rajyasabha.digital/committee-integration/api/v1/web';
 const today = new Date().toISOString().slice(0, 10);
 
