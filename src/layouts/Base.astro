@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE } from '../lib/data';
+import { SITE, reportHref } from '../lib/data';
 import { PERSON, clip } from '../lib/seo';
 
 interface Props {
@@ -121,7 +121,7 @@ const extraLd = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
           <a href="/sources/">Sources</a>
           <a href="/terms/">Terms</a>
           <a href="/privacy/">Privacy</a>
-          <a href={SITE.reportForm} rel="noopener" target="_blank">Report a bug</a>
+          <a href={reportHref(canonical)} rel="noopener" target="_blank">Report a bug</a>
           <a href={SITE.portfolio}>saaryan.com</a>
         </nav>
       </div>

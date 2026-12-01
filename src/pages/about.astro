@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE } from '../lib/data';
+import { SITE, reportHref } from '../lib/data';
 ---
 <Base title="Method" description="How India Unpacked works: where every number comes from, why offices are shown by title, how formal and real appointments differ, and where party colour is used.">
   <p class="kicker">Method</p>
@@ -18,5 +18,5 @@ import { SITE } from '../lib/data';
   <h2>Where the numbers come from</h2>
   <p>Seats and committee rosters come from the Lok Sabha and Rajya Sabha Secretariats through Digital Sansad, the only official count that tracks by-elections, resignations and defections. State Assembly and Council strength comes from each House's own roll, on its website or on the National e-Vidhan Application. Every count is dated. Coalition membership is a political arrangement, so it is compiled from party announcements, each listed on the <a href="/sources/">Sources</a> page.</p>
   <h2>Corrections</h2>
-  <p>Spotted something wrong? <a href={SITE.reportForm} rel="noopener" target="_blank">Report it</a> with the page and the official source, and it will be fixed and dated.</p>
+  <p>Spotted something wrong? <a href={reportHref(new URL(Astro.url.pathname, Astro.site).href)} rel="noopener" target="_blank">Report it</a> with the page and the official source, and it will be fixed and dated.</p>
 </Base>

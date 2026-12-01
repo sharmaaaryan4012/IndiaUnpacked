@@ -3,7 +3,7 @@
 import Arc from './Arc.astro';
 import Hemicycle from './Hemicycle.astro';
 import Trail from './Trail.astro';
-import { lokSabha, rajyaSabha, SITE } from '../lib/data';
+import { lokSabha, rajyaSabha, reportHref } from '../lib/data';
 import type { Entry } from '../lib/explore';
 interface Props { e: Entry }
 const { e } = Astro.props;
@@ -110,7 +110,7 @@ const pickTitle = { ministry: 'Who holds it to account', committee: 'Who puts th
     </details>
   )}
 
-  <p class="report">Spotted something wrong here? <a href={SITE.reportForm} rel="noopener" target="_blank">Report it</a> with the page and an official source.</p>
+  <p class="report">Spotted something wrong here? <a href={reportHref(new URL(Astro.url.pathname, Astro.site).href)} rel="noopener" target="_blank">Report it</a> with the page and an official source.</p>
 </article>
 
 <style>

@@ -278,6 +278,10 @@ export const SITE = {
   reportForm: 'https://forms.gle/DhX5a49dQepxGaiL6',
 };
 
+// The bug form, opened with the page's address already in its Page URL question.
+export const reportHref = (pageUrl: string) =>
+  `https://docs.google.com/forms/d/e/1FAIpQLSc9YOgFPUFY_vrbV-IluqFzpPSN3KXYIvFDbYb4b6c96jna-Q/viewform?usp=pp_url&entry.1175174658=${encodeURIComponent(pageUrl)}`;
+
 // ---------- State legislatures (party strength from each House's own roll) ----------
 export const NOT_LISTED: Party = { code: 'NOTLISTED', name: 'Not listed on the roll (vacant or missing)', coalition: 'vacant', color: 'transparent' };
 type Roll = { source: string; via: string; parties: Record<string, number>; vacant?: number };
