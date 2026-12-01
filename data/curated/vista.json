@@ -74,39 +74,6 @@
       ]
     },
     {
-      "id": "kartavya-bhavan-3",
-      "title": "Kartavya Bhavan-3",
-      "kicker": "Ministries",
-      "body": "The first of the new common secretariat buildings, opened in August 2025. Each ministry here is examined by a parliamentary committee. Tap one to watch it rise.",
-      "ministries": [
-        [
-          "Home Affairs",
-          "rs-15"
-        ],
-        [
-          "External Affairs",
-          "ls-11"
-        ],
-        [
-          "Rural Development",
-          "ls-32"
-        ],
-        [
-          "Micro, Small and Medium Enterprises",
-          "rs-17"
-        ],
-        [
-          "Personnel and Training",
-          "rs-18"
-        ],
-        [
-          "Petroleum and Natural Gas",
-          "ls-23"
-        ]
-      ],
-      "links": []
-    },
-    {
       "id": "kartavya-bhavan-1",
       "title": "Kartavya Bhavan-1",
       "kicker": "Ministries",
@@ -208,6 +175,39 @@
         [
           "Tribal Affairs",
           "ls-47"
+        ]
+      ],
+      "links": []
+    },
+    {
+      "id": "kartavya-bhavan-3",
+      "title": "Kartavya Bhavan-3",
+      "kicker": "Ministries",
+      "body": "The first of the new common secretariat buildings, opened in August 2025. Each ministry here is examined by a parliamentary committee. Tap one to watch it rise.",
+      "ministries": [
+        [
+          "Home Affairs",
+          "rs-15"
+        ],
+        [
+          "External Affairs",
+          "ls-11"
+        ],
+        [
+          "Rural Development",
+          "ls-32"
+        ],
+        [
+          "Micro, Small and Medium Enterprises",
+          "rs-17"
+        ],
+        [
+          "Personnel and Training",
+          "rs-18"
+        ],
+        [
+          "Petroleum and Natural Gas",
+          "ls-23"
         ]
       ],
       "links": []
