@@ -1,0 +1,49 @@
+---
+// Breadcrumb of the path taken down the rabbit hole, kept for this browser tab only.
+---
+<nav class="trail" aria-label="Your path" data-trail hidden>
+  <ol></ol>
+  <button type="button" class="reset" data-trail-reset>Start over</button>
+</nav>
+
+<style>
+  .trail { display: flex; align-items: center; gap: 12px; margin: 8px 0 0; overflow-x: auto; scrollbar-width: none; }
+  .trail ol { list-style: none; display: flex; align-items: center; gap: 0; padding: 0; margin: 0; white-space: nowrap; }
+  .trail :global(li) { display: flex; align-items: center; font-size: 0.86rem; color: var(--muted); }
+  .trail :global(li + li)::before { content: '›'; margin: 0 8px; color: var(--line-strong); }
+  .trail :global(a) { color: var(--ink-2); text-decoration: none; padding: 6px 0; }
+  .trail :global(a:hover) { color: var(--ink); }
+  .trail :global(li[aria-current]) { color: var(--ink); font-weight: 600; }
+  .trail[hidden] { display: none; }
+  .reset { flex: none; margin-left: auto; background: none; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--muted); font: inherit; font-size: 0.78rem; padding: 6px 12px; cursor: pointer; min-height: 32px; }
+  .reset:hover { color: var(--ink); border-color: var(--ink-2); }
+</style>
+
+<script>
+  const KEY = 'iu-trail';
+  const card = document.querySelector<HTMLElement>('[data-entry]');
+  const nav = document.querySelector<HTMLElement>('[data-trail]');
+  if (card && nav) {
+    const here = { href: card.dataset.entry!, title: card.dataset.title! };
+    let trail: { href: string; title: string }[] = [];
+    try { trail = JSON.parse(sessionStorage.getItem(KEY) ?? '[]'); } catch {}
+    // Arriving fresh (from outside the hole) starts a new trail; going back up trims it.
+    const from = document.referrer ? new URL(document.referrer).pathname : '';
+    if (!trail.some((t) => t.href === from)) trail = [];
+    const at = trail.findIndex((t) => t.href === here.href);
+    trail = at >= 0 ? trail.slice(0, at + 1) : [...trail, here].slice(-12);
+    try { sessionStorage.setItem(KEY, JSON.stringify(trail)); } catch {}
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    if (trail.length > 1) {
+      nav.querySelector('ol')!.innerHTML = trail.map((t, i) => i === trail.length - 1
+        ? `<li aria-current="page">${esc(t.title)}</li>`
+        : `<li><a href="${t.href}">${esc(t.title)}</a></li>`).join('');
+      nav.hidden = false;
+      nav.scrollLeft = nav.scrollWidth;
+    }
+    nav.querySelector('[data-trail-reset]')!.addEventListener('click', () => {
+      try { sessionStorage.setItem(KEY, JSON.stringify([here])); } catch {}
+      nav.hidden = true;
+    });
+  }
+</script>

@@ -1,0 +1,58 @@
+---
+// A small chamber: one dot per member, coloured by party, chair outlined. Tap a dot for who it is.
+import { hemicycle } from '../lib/data';
+import type { ArcMember } from '../lib/explore';
+interface Props { members: ArcMember[]; label: string }
+const { members, label } = Astro.props;
+const n = members.length;
+const width = n <= 6 ? 300 : n <= 14 ? 400 : 520;
+const { pts, height } = hemicycle(n, width);
+// Seat the chair in the middle of the arc.
+const ci = members.findIndex((m) => m.chair);
+const order = [...members];
+if (ci >= 0) { const [c] = order.splice(ci, 1); order.splice(Math.floor((n - 1) / 2), 0, c); }
+const big = Math.min(18, Math.max(pts[0]?.r ?? 8, 8));
+const small = n <= 6;
+const radius = (i: number) => (small ? big * 1.6 : Math.max(pts[i].r * 1.05, 6));
+---
+<figure class="arc" data-arc>
+  <svg viewBox={`0 -6 ${width} ${height + 12}`} role="img" aria-label={label}>
+    {order.map((m, i) => {
+      const p = pts[i];
+      const r = radius(i);
+      return (
+        <a href={m.href} aria-label={m.label} data-tip={m.label}>
+          <circle cx={p.x} cy={p.y} r={r} fill={m.hollow ? 'none' : m.color} class:list={[{ chair: m.chair, hollow: m.hollow }]} style={`--i:${i}`} />
+        </a>
+      );
+    })}
+  </svg>
+  <figcaption class="arc-tip" aria-live="polite">Tap a seat to see who sits there</figcaption>
+</figure>
+
+<style>
+  .arc { margin: 0; }
+  .arc svg { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; overflow: visible; }
+  .arc circle { stroke: rgba(0, 0, 0, 0.4); stroke-width: 1; transform-box: fill-box; transform-origin: center; animation: rise 700ms cubic-bezier(.2,.8,.2,1) backwards; animation-delay: calc(var(--i) * 35ms); transition: transform 160ms ease; cursor: pointer; }
+  .arc circle.chair { stroke: var(--ink); stroke-width: 2.5; }
+  .arc circle.hollow { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 3 2; }
+  .arc a:hover circle, .arc a:focus-visible circle { transform: scale(1.18); }
+  .arc-tip { text-align: center; font-size: 0.88rem; color: var(--muted); min-height: 1.4em; margin-top: 10px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(22px) scale(0.6); } }
+</style>
+
+<script>
+  for (const fig of document.querySelectorAll<HTMLElement>('[data-arc]')) {
+    const tip = fig.querySelector('.arc-tip')!;
+    const show = (e: Event) => { const a = (e.target as Element).closest('a[data-tip]'); if (a) tip.textContent = a.getAttribute('data-tip'); };
+    fig.addEventListener('pointerover', show);
+    fig.addEventListener('focusin', show);
+    // First tap on a touch screen names the seat; a second tap follows the link.
+    fig.addEventListener('click', (e) => {
+      const a = (e.target as Element).closest('a[data-tip]') as HTMLAnchorElement | null;
+      if (!a) return;
+      if (matchMedia('(hover: none)').matches && tip.textContent !== a.dataset.tip) { e.preventDefault(); tip.textContent = a.dataset.tip!; }
+      if (!a.getAttribute('href')) e.preventDefault();
+    });
+  }
+</script>

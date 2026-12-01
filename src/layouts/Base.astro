@@ -78,12 +78,24 @@ const siteLd = {
           </svg>
           <span class="brand-name">{SITE.name}</span>
         </a>
+        <button class="search-btn" type="button" data-search-open aria-label="Search posts, committees, ministries and states">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Search</span><kbd>/</kbd>
+        </button>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
         <nav class="nav" id="site-nav" aria-label="Main">
           {nav.map((n) => <a href={n.href} aria-current={isCurrent(n.href) ? 'page' : undefined}>{n.label}</a>)}
         </nav>
       </div>
     </header>
+    <dialog class="search" data-search aria-label="Search">
+      <form method="dialog" class="search-box" role="search">
+        <input type="search" data-search-input placeholder="Search a post, committee, ministry or state" aria-label="Search" autocomplete="off" />
+        <button type="submit" class="search-close" aria-label="Close search">Esc</button>
+      </form>
+      <ol class="search-results" data-search-results role="listbox"></ol>
+      <p class="search-empty" data-search-empty hidden>Nothing matches. Try "CEC", "Speaker" or a state.</p>
+    </dialog>
     <main id="main" class:list={{ 'main-full': full }}>
       {full ? <slot /> : <div class="wrap"><slot /></div>}
     </main>
@@ -109,6 +121,46 @@ const siteLd = {
       btn?.addEventListener('click', () => {
         const open = nav!.classList.toggle('open');
         btn.setAttribute('aria-expanded', String(open));
+      });
+      // Search: press / anywhere, or tap the search button.
+      const dlg = document.querySelector<HTMLDialogElement>('[data-search]')!;
+      const input = dlg.querySelector<HTMLInputElement>('[data-search-input]')!;
+      const list = dlg.querySelector<HTMLOListElement>('[data-search-results]')!;
+      const empty = dlg.querySelector<HTMLElement>('[data-search-empty]')!;
+      type Item = { t: string; k: string; h: string; s: string; a?: string };
+      let items: Item[] | null = null, sel = 0, shown: Item[] = [];
+      const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+      const score = (it: Item, q: string) => {
+        const t = it.t.toLowerCase();
+        if (it.a && it.a.split(' ').includes(q)) return 4;
+        if (t.startsWith(q)) return 3;
+        if (t.split(/[\s,]+/).some((w) => w.startsWith(q))) return 2;
+        return q.split(/\s+/).every((w) => it.s.includes(w) || t.includes(w)) ? 1 : 0;
+      };
+      const render = () => {
+        const q = input.value.trim().toLowerCase();
+        shown = !items ? [] : q ? items.map((it) => [score(it, q), it] as const).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0]).slice(0, 8).map(([, it]) => it) : items.filter((it) => /pm|cec|cji|lok-sabha|ls-speaker|defence/.test(it.h)).slice(0, 6);
+        sel = Math.min(sel, Math.max(0, shown.length - 1));
+        list.innerHTML = shown.map((it, i) => `<li role="option" aria-selected="${i === sel}"><a href="${it.h}"><span class="k">${esc(it.k)}</span>${esc(it.t)}</a></li>`).join('');
+        empty.hidden = shown.length > 0 || !q;
+      };
+      const open = async () => {
+        if (!dlg.open) dlg.showModal();
+        input.value = ''; sel = 0; input.focus();
+        if (!items) { try { items = await (await fetch('/search.json')).json(); } catch { items = []; } }
+        render();
+      };
+      document.querySelectorAll('[data-search-open]').forEach((b) => b.addEventListener('click', open));
+      input.addEventListener('input', () => { sel = 0; render(); });
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown') { e.preventDefault(); sel = Math.min(sel + 1, shown.length - 1); render(); }
+        if (e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(sel - 1, 0); render(); }
+        if (e.key === 'Enter' && shown[sel]) { e.preventDefault(); location.href = shown[sel].h; }
+      });
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      document.addEventListener('keydown', (e) => {
+        const t = e.target as HTMLElement;
+        if (e.key === '/' && !dlg.open && !/INPUT|TEXTAREA|SELECT/.test(t.tagName)) { e.preventDefault(); open(); }
       });
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && nav?.classList.contains('open')) { nav.classList.remove('open'); btn?.setAttribute('aria-expanded', 'false'); btn?.focus(); }

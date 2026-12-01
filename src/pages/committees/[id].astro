@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { committees } from '../../lib/data';
+import { entryByHref } from '../../lib/explore';
+
+export function getStaticPaths() {
+  return committees.filter((c) => !c.statutory).map((c) => ({ params: { id: c.id } }));
+}
+const e = entryByHref(`/committees/${Astro.params.id}/`)!;
+---
+<Base title={`${e.title} committee`} description={`${e.title}: ${e.lede} Members by party, and who puts them there.`.slice(0, 300)}>
+  <Card e={e} />
+  <p class="center"><a href={`/parliament/?committee=${Astro.params.id}`}>Watch this committee rise out of Parliament</a></p>
+</Base>
+<style>.center { text-align: center; margin: 0 auto 40px; }</style>

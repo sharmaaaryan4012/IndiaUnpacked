@@ -1,182 +1,1090 @@
 {
   "asOf": "2026-11-30",
   "sources": {
-    "constitution": { "label": "Constitution of India (Legislative Department)", "url": "https://legislative.gov.in/constitution-of-india/" },
-    "cecAct": { "label": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Gazette)", "url": "https://egazette.gov.in/WriteReadData/2023/250952.pdf" },
-    "cecActPrs": { "label": "PRS summary of the 2023 Bill", "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-4256" },
-    "cecChallenge": { "label": "Supreme Court Observer: challenges to the 2023 Act", "url": "https://www.scobserver.in/cases/challenges-to-the-appointment-of-election-commissioners-act-2023-eci/" },
-    "indiaCode": { "label": "India Code (official repository of central Acts)", "url": "https://www.indiacode.nic.in/" },
-    "delimBill": { "label": "PRS: The Delimitation (Second) Bill, 2026", "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026" },
-    "delimIssues": { "label": "PRS: Issues for Consideration, Delimitation Bills of November 2026", "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_Nov_2026.pdf" },
-    "sci": { "label": "Supreme Court of India", "url": "https://www.sci.gov.in/" }
+    "constitution": {
+      "label": "Constitution of India (Legislative Department)",
+      "url": "https://legislative.gov.in/constitution-of-india/"
+    },
+    "cecAct": {
+      "label": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Gazette)",
+      "url": "https://egazette.gov.in/WriteReadData/2023/250952.pdf"
+    },
+    "cecActPrs": {
+      "label": "PRS summary of the 2023 Bill",
+      "url": "https://prsindia.org/billtrack/prs-products/prs-bill-summary-4256"
+    },
+    "cecChallenge": {
+      "label": "Supreme Court Observer: challenges to the 2023 Act",
+      "url": "https://www.scobserver.in/cases/challenges-to-the-appointment-of-election-commissioners-act-2023-eci/"
+    },
+    "indiaCode": {
+      "label": "India Code (official repository of central Acts)",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "delimBill": {
+      "label": "PRS: The Delimitation (Second) Bill, 2026",
+      "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026"
+    },
+    "delimIssues": {
+      "label": "PRS: Issues for Consideration, Delimitation Bills of November 2026",
+      "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_Nov_2026.pdf"
+    },
+    "sci": {
+      "label": "Supreme Court of India",
+      "url": "https://www.sci.gov.in/"
+    },
+    "lsRules": {
+      "label": "Lok Sabha Secretariat: introduction to parliamentary committees",
+      "url": "https://sansad.in/ls/committee/introduction"
+    }
   },
   "columns": [
-    { "id": "people", "label": "Voters" },
-    { "id": "legislature", "label": "Parliament" },
-    { "id": "executive", "label": "Executive" },
-    { "id": "selectors", "label": "Selection panels" },
-    { "id": "posts", "label": "Appointed posts" }
+    {
+      "id": "people",
+      "label": "Voters"
+    },
+    {
+      "id": "legislature",
+      "label": "Parliament"
+    },
+    {
+      "id": "executive",
+      "label": "Executive"
+    },
+    {
+      "id": "selectors",
+      "label": "Selection panels"
+    },
+    {
+      "id": "posts",
+      "label": "Appointed posts"
+    }
   ],
   "nodes": [
-    { "id": "voters", "title": "Voters", "kind": "electorate", "col": "people", "row": 0, "political": false,
-      "summary": "Every citizen aged 18 or over on the electoral roll. Voters elect the 543 members of the Lok Sabha and the members of each state Assembly." },
-    { "id": "state-assemblies", "title": "State Legislative Assemblies", "kind": "house", "col": "people", "row": 2, "political": true,
-      "summary": "Elected members of every state Assembly (and of Delhi and Puducherry) vote in the presidential election and elect the Rajya Sabha members of their state." },
-
-    { "id": "lok-sabha", "title": "Lok Sabha", "kind": "house", "col": "legislature", "row": 0, "political": true, "href": "/parliament/#lok-sabha",
-      "summary": "House of the People. 543 members elected from single-member constituencies for five years unless dissolved earlier.", "tenure": "Five years from its first sitting (Art. 83(2))" },
-    { "id": "rajya-sabha", "title": "Rajya Sabha", "kind": "house", "col": "legislature", "row": 1, "political": true, "href": "/parliament/#rajya-sabha",
-      "summary": "Council of States. 233 members elected by state and UT legislators plus 12 nominated by the President. A permanent House: one third retire every two years.", "tenure": "Six-year terms for members; the House is not dissolved (Art. 83(1))" },
-    { "id": "ls-speaker", "title": "Speaker, Lok Sabha", "kind": "office", "col": "legislature", "row": 2, "political": true, "seat": "ls-4716",
-      "summary": "Presides over the Lok Sabha, certifies Money Bills, decides on recognising the Leader of the Opposition, and nominates Lok Sabha associate members to a Delimitation Commission." },
-    { "id": "lop-ls", "title": "Leader of the Opposition, Lok Sabha", "kind": "office", "col": "legislature", "row": 3, "political": true, "seat": "ls-4074",
-      "summary": "Leader of the largest party not in government, recognised by the Speaker. Sits on the panels that select the CEC, the CBI Director, the CVC, the Lokpal, the CIC and the NHRC chair." },
-    { "id": "rs-deputy-chairman", "title": "Deputy Chairman, Rajya Sabha", "kind": "office", "col": "legislature", "row": 4, "political": true, "seat": "rs-2269",
-      "summary": "Elected by the Rajya Sabha from among its members. Presides when the Chairman is absent and sits on the NHRC selection panel." },
-    { "id": "lop-rs", "title": "Leader of the Opposition, Rajya Sabha", "kind": "office", "col": "legislature", "row": 5, "political": true, "seat": "rs-2482",
-      "summary": "Leader of the largest party not in government in the Rajya Sabha, recognised by the Chairman. Sits on the NHRC selection panel." },
-
-    { "id": "president", "title": "President", "kind": "office", "col": "executive", "row": 0, "political": false,
-      "summary": "Head of State. Formally appoints most of the posts on this map, but acts on the advice of the Council of Ministers (Art. 74(1)). The arrows marked 'formal' show this.", "tenure": "Five years (Art. 56)", "removal": "Impeachment by both Houses, two-thirds of total membership of each (Art. 61)" },
-    { "id": "vice-president", "title": "Vice-President", "kind": "office", "col": "executive", "row": 1, "political": false,
-      "summary": "Elected by all members of both Houses. Is ex officio Chairman of the Rajya Sabha (Art. 64).", "tenure": "Five years (Art. 67)", "removal": "Rajya Sabha resolution by a majority of all its members, agreed to by the Lok Sabha (Art. 67(b))" },
-    { "id": "pm", "title": "Prime Minister", "kind": "office", "col": "executive", "row": 2, "political": true, "seat": "ls-4589",
-      "summary": "Appointed by the President as the person who commands a majority in the Lok Sabha. Chairs the panels that select the CEC, the CBI Director, the CVC, the Lokpal, the CIC and the NHRC chair.", "removal": "Holds office while the Council of Ministers keeps the confidence of the Lok Sabha (Art. 75(3))" },
-    { "id": "council-of-ministers", "title": "Union Council of Ministers", "kind": "collective", "col": "executive", "row": 3, "political": true,
-      "summary": "Ministers appointed on the Prime Minister's advice, at most 15% of Lok Sabha strength (Art. 75(1A)). Its advice binds the President (Art. 74)." },
-    { "id": "home-minister", "title": "Union Home Minister", "kind": "office", "col": "executive", "row": 4, "political": true, "seat": "ls-5021",
-      "summary": "A Cabinet Minister chosen by the Prime Minister. Sits on the CVC and NHRC selection panels by virtue of the office." },
-    { "id": "law-minister", "title": "Union Law Minister", "kind": "office", "col": "executive", "row": 5, "political": true, "seat": "ls-4399",
-      "summary": "Heads the Search Committee that shortlists names for CEC and Election Commissioner under the 2023 Act." },
-
-    { "id": "cec-selection", "title": "CEC Selection Committee", "kind": "collective", "col": "selectors", "row": 0, "political": false, "committee": "stat-cec",
-      "summary": "Prime Minister (chair), Leader of the Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister. Two of its three members are from the governing side.", "measure": "2 of 3 selectors from the governing side" },
-    { "id": "cec-search", "title": "CEC Search Committee", "kind": "collective", "col": "selectors", "row": 1, "political": false,
-      "summary": "Headed by the Union Law Minister with two officers of Secretary rank. Prepares a panel of five names; the Selection Committee may also pick someone outside it." },
-    { "id": "sc-collegium", "title": "Supreme Court Collegium", "kind": "collective", "col": "selectors", "row": 2, "political": false,
-      "summary": "The Chief Justice of India and the four senior-most Supreme Court judges. Recommends Supreme Court appointments; for High Courts, the CJI and two senior-most judges decide with the High Court collegium. The government may return a name once.", "measure": "0 of 5 selectors are elected officials" },
-    { "id": "cbi-committee", "title": "CBI Director Selection Committee", "kind": "collective", "col": "selectors", "row": 3, "political": false, "committee": "stat-cbi",
-      "summary": "Prime Minister (chair), Leader of the Opposition in the Lok Sabha, and the Chief Justice of India or a Supreme Court judge the CJI nominates.", "measure": "1 of 3 selectors from the governing side" },
-    { "id": "cvc-committee", "title": "CVC Selection Committee", "kind": "collective", "col": "selectors", "row": 4, "political": false, "committee": "stat-cvc",
-      "summary": "Prime Minister (chair), Union Home Minister, and Leader of the Opposition in the Lok Sabha.", "measure": "2 of 3 selectors from the governing side" },
-    { "id": "lokpal-committee", "title": "Lokpal Selection Committee", "kind": "collective", "col": "selectors", "row": 5, "political": false, "committee": "stat-lokpal",
-      "summary": "Prime Minister (chair), Speaker of the Lok Sabha, Leader of the Opposition in the Lok Sabha, the Chief Justice of India or a judge the CJI nominates, and an eminent jurist nominated by the President on the recommendation of the other four.", "measure": "2 of 5 selectors from the governing side, plus a jurist chosen by the panel" },
-    { "id": "cic-committee", "title": "CIC Selection Committee", "kind": "collective", "col": "selectors", "row": 6, "political": false, "committee": "stat-cic",
-      "summary": "Prime Minister (chair), Leader of the Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister.", "measure": "2 of 3 selectors from the governing side" },
-    { "id": "nhrc-committee", "title": "NHRC Selection Committee", "kind": "collective", "col": "selectors", "row": 7, "political": false, "committee": "stat-nhrc",
-      "summary": "Prime Minister (chair), Speaker of the Lok Sabha, Union Home Minister, Leader of the Opposition in each House, and the Deputy Chairman of the Rajya Sabha.", "measure": "Composition depends on who holds each office; see the Parliament view" },
-
-    { "id": "cec", "title": "Chief Election Commissioner", "kind": "office", "col": "posts", "row": 0, "political": false,
-      "summary": "Heads the Election Commission of India, which conducts elections to Parliament, state legislatures and the offices of President and Vice-President.", "tenure": "Six years or until age 65 (2023 Act, s. 9)", "removal": "Only like a Supreme Court judge: an address by both Houses with a special majority (Art. 324(5))" },
-    { "id": "election-commissioners", "title": "Election Commissioners", "kind": "office", "col": "posts", "row": 1, "political": false,
-      "summary": "Two commissioners who sit with the CEC.", "tenure": "Six years or until age 65 (2023 Act, s. 9)", "removal": "By the President, only on the CEC's recommendation (Art. 324(5))" },
-    { "id": "cji", "title": "Chief Justice of India", "kind": "office", "col": "posts", "row": 2, "political": false,
-      "summary": "By convention the senior-most Supreme Court judge, recommended by the outgoing CJI.", "tenure": "Until age 65 (Art. 124(2))", "removal": "Address by both Houses, majority of total membership and two-thirds present and voting, on proved misbehaviour or incapacity (Art. 124(4))" },
-    { "id": "sc-judges", "title": "Supreme Court judges", "kind": "office", "col": "posts", "row": 3, "political": false,
-      "summary": "Up to 33 judges besides the CJI.", "tenure": "Until age 65 (Art. 124(2))", "removal": "As for the CJI (Art. 124(4))" },
-    { "id": "hc-judges", "title": "High Court judges", "kind": "office", "col": "posts", "row": 4, "political": false,
-      "summary": "Judges of the 25 High Courts.", "tenure": "Until age 62 (Art. 217(1))", "removal": "As for a Supreme Court judge (Art. 217(1)(b))" },
-    { "id": "cbi-director", "title": "Director, CBI", "kind": "office", "col": "posts", "row": 5, "political": false,
-      "summary": "Heads the Central Bureau of Investigation.", "tenure": "Not less than two years, extendable up to five (DSPE Act, s. 4B)" },
-    { "id": "cvc", "title": "Central Vigilance Commissioner", "kind": "office", "col": "posts", "row": 6, "political": false,
-      "summary": "Heads the Central Vigilance Commission.", "tenure": "Four years or until age 65 (CVC Act, s. 5)", "removal": "By the President after a Supreme Court inquiry (CVC Act, s. 6)" },
-    { "id": "lokpal", "title": "Lokpal Chairperson and Members", "kind": "office", "col": "posts", "row": 7, "political": false,
-      "summary": "Anti-corruption ombudsman for public servants, including the Prime Minister with safeguards.", "tenure": "Five years or until age 70 (Lokpal Act, s. 6)", "removal": "By the President after a Supreme Court inquiry (Lokpal Act, s. 37)" },
-    { "id": "cic", "title": "Chief Information Commissioner", "kind": "office", "col": "posts", "row": 8, "political": false,
-      "summary": "Heads the Central Information Commission under the Right to Information Act." },
-    { "id": "nhrc-chair", "title": "Chairperson, NHRC", "kind": "office", "col": "posts", "row": 9, "political": false,
-      "summary": "Heads the National Human Rights Commission. Must have been Chief Justice of India or a Supreme Court judge (PHRA, s. 3(2))." },
-    { "id": "cag", "title": "Comptroller and Auditor General", "kind": "office", "col": "posts", "row": 10, "political": false,
-      "summary": "Audits Union and state accounts and reports to Parliament and the state legislatures.", "tenure": "Six years or until age 65 (CAG (DPC) Act 1971, s. 4)", "removal": "Only like a Supreme Court judge (Art. 148(1))" },
-    { "id": "upsc", "title": "UPSC Chairman and Members", "kind": "office", "col": "posts", "row": 11, "political": false,
-      "summary": "Union Public Service Commission, which recruits for the all-India and central services.", "tenure": "Six years or until age 65 (Art. 316(2))", "removal": "By the President after a Supreme Court inquiry, or for listed disqualifications (Art. 317)" },
-    { "id": "attorney-general", "title": "Attorney General", "kind": "office", "col": "posts", "row": 12, "political": false,
-      "summary": "The government's chief law officer.", "tenure": "During the pleasure of the President (Art. 76(4))" },
-    { "id": "governors", "title": "State Governors", "kind": "office", "col": "posts", "row": 13, "political": false, "href": "/states/",
-      "summary": "Appointed by the President on the Union government's advice. Each state's own page shows what the Governor appoints there.", "tenure": "Five years, but during the pleasure of the President (Art. 156)" },
-    { "id": "rs-nominated", "title": "Nominated Rajya Sabha members", "kind": "office", "col": "legislature", "row": 6, "political": true,
-      "summary": "Twelve members with special knowledge of literature, science, art or social service (Art. 80(3)). Some later join a party, which the seat map shows." },
-    { "id": "delimitation-commission", "title": "Delimitation Commission (proposed)", "kind": "collective", "col": "selectors", "row": 8.5, "political": false, "href": "/delimitation/", "status": "proposed",
-      "summary": "Under the Delimitation (Second) Bill, 2026, introduced on 30 November 2026: a chair who is or was a Supreme Court judge, the CEC or an Election Commissioner the CEC nominates, and the State Election Commissioner of the state concerned." }
+    {
+      "id": "voters",
+      "title": "Voters",
+      "kind": "electorate",
+      "col": "people",
+      "row": 0,
+      "political": false,
+      "summary": "Every citizen aged 18 or over on the electoral roll. Voters elect the 543 members of the Lok Sabha and the members of each state Assembly."
+    },
+    {
+      "id": "state-assemblies",
+      "title": "State Legislative Assemblies",
+      "kind": "house",
+      "col": "people",
+      "row": 2,
+      "political": true,
+      "summary": "Elected members of every state Assembly (and of Delhi and Puducherry) vote in the presidential election and elect the Rajya Sabha members of their state."
+    },
+    {
+      "id": "lok-sabha",
+      "title": "Lok Sabha",
+      "kind": "house",
+      "col": "legislature",
+      "row": 0,
+      "political": true,
+      "href": "/parliament/#lok-sabha",
+      "summary": "House of the People. 543 members elected from single-member constituencies for five years unless dissolved earlier.",
+      "tenure": "Five years from its first sitting (Art. 83(2))"
+    },
+    {
+      "id": "rajya-sabha",
+      "title": "Rajya Sabha",
+      "kind": "house",
+      "col": "legislature",
+      "row": 1,
+      "political": true,
+      "href": "/parliament/#rajya-sabha",
+      "summary": "Council of States. 233 members elected by state and UT legislators plus 12 nominated by the President. A permanent House: one third retire every two years.",
+      "tenure": "Six-year terms for members; the House is not dissolved (Art. 83(1))"
+    },
+    {
+      "id": "ls-speaker",
+      "title": "Speaker, Lok Sabha",
+      "kind": "office",
+      "col": "legislature",
+      "row": 2,
+      "political": true,
+      "seat": "ls-4716",
+      "summary": "Presides over the Lok Sabha, certifies Money Bills, decides on recognising the Leader of the Opposition, and nominates Lok Sabha associate members to a Delimitation Commission."
+    },
+    {
+      "id": "lop-ls",
+      "title": "Leader of the Opposition, Lok Sabha",
+      "kind": "office",
+      "col": "legislature",
+      "row": 3,
+      "political": true,
+      "seat": "ls-4074",
+      "summary": "Leader of the largest party not in government, recognised by the Speaker. Sits on the panels that select the CEC, the CBI Director, the CVC, the Lokpal, the CIC and the NHRC chair."
+    },
+    {
+      "id": "rs-deputy-chairman",
+      "title": "Deputy Chairman, Rajya Sabha",
+      "kind": "office",
+      "col": "legislature",
+      "row": 4,
+      "political": true,
+      "seat": "rs-2269",
+      "summary": "Elected by the Rajya Sabha from among its members. Presides when the Chairman is absent and sits on the NHRC selection panel."
+    },
+    {
+      "id": "lop-rs",
+      "title": "Leader of the Opposition, Rajya Sabha",
+      "kind": "office",
+      "col": "legislature",
+      "row": 5,
+      "political": true,
+      "seat": "rs-2482",
+      "summary": "Leader of the largest party not in government in the Rajya Sabha, recognised by the Chairman. Sits on the NHRC selection panel."
+    },
+    {
+      "id": "president",
+      "title": "President",
+      "kind": "office",
+      "col": "executive",
+      "row": 0,
+      "political": false,
+      "summary": "Head of State. Formally appoints most of the posts on this map, but acts on the advice of the Council of Ministers (Art. 74(1)). The arrows marked 'formal' show this.",
+      "tenure": "Five years (Art. 56)",
+      "removal": "Impeachment by both Houses, two-thirds of total membership of each (Art. 61)"
+    },
+    {
+      "id": "vice-president",
+      "title": "Vice-President",
+      "kind": "office",
+      "col": "executive",
+      "row": 1,
+      "political": false,
+      "summary": "Elected by all members of both Houses. Is ex officio Chairman of the Rajya Sabha (Art. 64).",
+      "tenure": "Five years (Art. 67)",
+      "removal": "Rajya Sabha resolution by a majority of all its members, agreed to by the Lok Sabha (Art. 67(b))"
+    },
+    {
+      "id": "pm",
+      "title": "Prime Minister",
+      "kind": "office",
+      "col": "executive",
+      "row": 2,
+      "political": true,
+      "seat": "ls-4589",
+      "summary": "Appointed by the President as the person who commands a majority in the Lok Sabha. Chairs the panels that select the CEC, the CBI Director, the CVC, the Lokpal, the CIC and the NHRC chair.",
+      "removal": "Holds office while the Council of Ministers keeps the confidence of the Lok Sabha (Art. 75(3))"
+    },
+    {
+      "id": "council-of-ministers",
+      "title": "Union Council of Ministers",
+      "kind": "collective",
+      "col": "executive",
+      "row": 3,
+      "political": true,
+      "summary": "Ministers appointed on the Prime Minister's advice, at most 15% of Lok Sabha strength (Art. 75(1A)). Its advice binds the President (Art. 74)."
+    },
+    {
+      "id": "home-minister",
+      "title": "Union Home Minister",
+      "kind": "office",
+      "col": "executive",
+      "row": 4,
+      "political": true,
+      "seat": "ls-5021",
+      "summary": "A Cabinet Minister chosen by the Prime Minister. Sits on the CVC and NHRC selection panels by virtue of the office."
+    },
+    {
+      "id": "law-minister",
+      "title": "Union Law Minister",
+      "kind": "office",
+      "col": "executive",
+      "row": 5,
+      "political": true,
+      "seat": "ls-4399",
+      "summary": "Heads the Search Committee that shortlists names for CEC and Election Commissioner under the 2023 Act."
+    },
+    {
+      "id": "cec-selection",
+      "title": "CEC Selection Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 0,
+      "political": false,
+      "committee": "stat-cec",
+      "summary": "Prime Minister (chair), Leader of the Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister. Two of its three members are from the governing side.",
+      "measure": "2 of 3 selectors from the governing side"
+    },
+    {
+      "id": "cec-search",
+      "title": "CEC Search Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 1,
+      "political": false,
+      "summary": "Headed by the Union Law Minister with two officers of Secretary rank. Prepares a panel of five names; the Selection Committee may also pick someone outside it."
+    },
+    {
+      "id": "sc-collegium",
+      "title": "Supreme Court Collegium",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 2,
+      "political": false,
+      "summary": "The Chief Justice of India and the four senior-most Supreme Court judges. Recommends Supreme Court appointments; for High Courts, the CJI and two senior-most judges decide with the High Court collegium. The government may return a name once.",
+      "measure": "0 of 5 selectors are elected officials"
+    },
+    {
+      "id": "cbi-committee",
+      "title": "CBI Director Selection Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 3,
+      "political": false,
+      "committee": "stat-cbi",
+      "summary": "Prime Minister (chair), Leader of the Opposition in the Lok Sabha, and the Chief Justice of India or a Supreme Court judge the CJI nominates.",
+      "measure": "1 of 3 selectors from the governing side"
+    },
+    {
+      "id": "cvc-committee",
+      "title": "CVC Selection Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 4,
+      "political": false,
+      "committee": "stat-cvc",
+      "summary": "Prime Minister (chair), Union Home Minister, and Leader of the Opposition in the Lok Sabha.",
+      "measure": "2 of 3 selectors from the governing side"
+    },
+    {
+      "id": "lokpal-committee",
+      "title": "Lokpal Selection Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 5,
+      "political": false,
+      "committee": "stat-lokpal",
+      "summary": "Prime Minister (chair), Speaker of the Lok Sabha, Leader of the Opposition in the Lok Sabha, the Chief Justice of India or a judge the CJI nominates, and an eminent jurist nominated by the President on the recommendation of the other four.",
+      "measure": "2 of 5 selectors from the governing side, plus a jurist chosen by the panel"
+    },
+    {
+      "id": "cic-committee",
+      "title": "CIC Selection Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 6,
+      "political": false,
+      "committee": "stat-cic",
+      "summary": "Prime Minister (chair), Leader of the Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister.",
+      "measure": "2 of 3 selectors from the governing side"
+    },
+    {
+      "id": "nhrc-committee",
+      "title": "NHRC Selection Committee",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 7,
+      "political": false,
+      "committee": "stat-nhrc",
+      "summary": "Prime Minister (chair), Speaker of the Lok Sabha, Union Home Minister, Leader of the Opposition in each House, and the Deputy Chairman of the Rajya Sabha.",
+      "measure": "Composition depends on who holds each office; see the Parliament view"
+    },
+    {
+      "id": "cec",
+      "title": "Chief Election Commissioner",
+      "kind": "office",
+      "col": "posts",
+      "row": 0,
+      "political": false,
+      "summary": "Heads the Election Commission of India, which conducts elections to Parliament, state legislatures and the offices of President and Vice-President.",
+      "tenure": "Six years or until age 65 (2023 Act, s. 9)",
+      "removal": "Only like a Supreme Court judge: an address by both Houses with a special majority (Art. 324(5))"
+    },
+    {
+      "id": "election-commissioners",
+      "title": "Election Commissioners",
+      "kind": "office",
+      "col": "posts",
+      "row": 1,
+      "political": false,
+      "summary": "Two commissioners who sit with the CEC.",
+      "tenure": "Six years or until age 65 (2023 Act, s. 9)",
+      "removal": "By the President, only on the CEC's recommendation (Art. 324(5))"
+    },
+    {
+      "id": "cji",
+      "title": "Chief Justice of India",
+      "kind": "office",
+      "col": "posts",
+      "row": 2,
+      "political": false,
+      "summary": "By convention the senior-most Supreme Court judge, recommended by the outgoing CJI.",
+      "tenure": "Until age 65 (Art. 124(2))",
+      "removal": "Address by both Houses, majority of total membership and two-thirds present and voting, on proved misbehaviour or incapacity (Art. 124(4))"
+    },
+    {
+      "id": "sc-judges",
+      "title": "Supreme Court judges",
+      "kind": "office",
+      "col": "posts",
+      "row": 3,
+      "political": false,
+      "summary": "Up to 33 judges besides the CJI.",
+      "tenure": "Until age 65 (Art. 124(2))",
+      "removal": "As for the CJI (Art. 124(4))"
+    },
+    {
+      "id": "hc-judges",
+      "title": "High Court judges",
+      "kind": "office",
+      "col": "posts",
+      "row": 4,
+      "political": false,
+      "summary": "Judges of the 25 High Courts.",
+      "tenure": "Until age 62 (Art. 217(1))",
+      "removal": "As for a Supreme Court judge (Art. 217(1)(b))"
+    },
+    {
+      "id": "cbi-director",
+      "title": "Director, CBI",
+      "kind": "office",
+      "col": "posts",
+      "row": 5,
+      "political": false,
+      "summary": "Heads the Central Bureau of Investigation.",
+      "tenure": "Not less than two years, extendable up to five (DSPE Act, s. 4B)"
+    },
+    {
+      "id": "cvc",
+      "title": "Central Vigilance Commissioner",
+      "kind": "office",
+      "col": "posts",
+      "row": 6,
+      "political": false,
+      "summary": "Heads the Central Vigilance Commission.",
+      "tenure": "Four years or until age 65 (CVC Act, s. 5)",
+      "removal": "By the President after a Supreme Court inquiry (CVC Act, s. 6)"
+    },
+    {
+      "id": "lokpal",
+      "title": "Lokpal Chairperson and Members",
+      "kind": "office",
+      "col": "posts",
+      "row": 7,
+      "political": false,
+      "summary": "Anti-corruption ombudsman for public servants, including the Prime Minister with safeguards.",
+      "tenure": "Five years or until age 70 (Lokpal Act, s. 6)",
+      "removal": "By the President after a Supreme Court inquiry (Lokpal Act, s. 37)"
+    },
+    {
+      "id": "cic",
+      "title": "Chief Information Commissioner",
+      "kind": "office",
+      "col": "posts",
+      "row": 8,
+      "political": false,
+      "summary": "Heads the Central Information Commission under the Right to Information Act."
+    },
+    {
+      "id": "nhrc-chair",
+      "title": "Chairperson, NHRC",
+      "kind": "office",
+      "col": "posts",
+      "row": 9,
+      "political": false,
+      "summary": "Heads the National Human Rights Commission. Must have been Chief Justice of India or a Supreme Court judge (PHRA, s. 3(2))."
+    },
+    {
+      "id": "cag",
+      "title": "Comptroller and Auditor General",
+      "kind": "office",
+      "col": "posts",
+      "row": 10,
+      "political": false,
+      "summary": "Audits Union and state accounts and reports to Parliament and the state legislatures.",
+      "tenure": "Six years or until age 65 (CAG (DPC) Act 1971, s. 4)",
+      "removal": "Only like a Supreme Court judge (Art. 148(1))"
+    },
+    {
+      "id": "upsc",
+      "title": "UPSC Chairman and Members",
+      "kind": "office",
+      "col": "posts",
+      "row": 11,
+      "political": false,
+      "summary": "Union Public Service Commission, which recruits for the all-India and central services.",
+      "tenure": "Six years or until age 65 (Art. 316(2))",
+      "removal": "By the President after a Supreme Court inquiry, or for listed disqualifications (Art. 317)"
+    },
+    {
+      "id": "attorney-general",
+      "title": "Attorney General",
+      "kind": "office",
+      "col": "posts",
+      "row": 12,
+      "political": false,
+      "summary": "The government's chief law officer.",
+      "tenure": "During the pleasure of the President (Art. 76(4))"
+    },
+    {
+      "id": "governors",
+      "title": "State Governors",
+      "kind": "office",
+      "col": "posts",
+      "row": 13,
+      "political": false,
+      "href": "/states/",
+      "summary": "Appointed by the President on the Union government's advice. Each state's own page shows what the Governor appoints there.",
+      "tenure": "Five years, but during the pleasure of the President (Art. 156)"
+    },
+    {
+      "id": "rs-nominated",
+      "title": "Nominated Rajya Sabha members",
+      "kind": "office",
+      "col": "legislature",
+      "row": 6,
+      "political": true,
+      "summary": "Twelve members with special knowledge of literature, science, art or social service (Art. 80(3)). Some later join a party, which the seat map shows."
+    },
+    {
+      "id": "delimitation-commission",
+      "title": "Delimitation Commission (proposed)",
+      "kind": "collective",
+      "col": "selectors",
+      "row": 8.5,
+      "political": false,
+      "href": "/delimitation/",
+      "status": "proposed",
+      "summary": "Under the Delimitation (Second) Bill, 2026, introduced on 30 November 2026: a chair who is or was a Supreme Court judge, the CEC or an Election Commissioner the CEC nominates, and the State Election Commissioner of the state concerned."
+    }
   ],
   "edges": [
-    { "from": "voters", "to": "lok-sabha", "type": "elects", "citation": ["constitution:Art. 81, 326"] },
-    { "from": "voters", "to": "state-assemblies", "type": "elects", "citation": ["constitution:Art. 170, 326"] },
-    { "from": "state-assemblies", "to": "rajya-sabha", "type": "elects", "condition": "Elected members of each Assembly elect that state's Rajya Sabha members by single transferable vote", "citation": ["constitution:Art. 80(4)"] },
-    { "from": "president", "to": "rs-nominated", "type": "nominates", "formal": true, "condition": "On the advice of the Council of Ministers", "citation": ["constitution:Art. 80(1)(a), 80(3), 74(1)"] },
-    { "from": "lok-sabha", "to": "president", "type": "elects", "condition": "Elected MPs vote with elected MLAs in an electoral college", "citation": ["constitution:Art. 54, 55"] },
-    { "from": "rajya-sabha", "to": "president", "type": "elects", "condition": "Elected MPs vote with elected MLAs in an electoral college", "citation": ["constitution:Art. 54, 55"] },
-    { "from": "state-assemblies", "to": "president", "type": "elects", "condition": "Elected MLAs, including those of Delhi and Puducherry", "citation": ["constitution:Art. 54, 55"] },
-    { "from": "lok-sabha", "to": "vice-president", "type": "elects", "condition": "All members of both Houses", "citation": ["constitution:Art. 66(1)"] },
-    { "from": "rajya-sabha", "to": "vice-president", "type": "elects", "condition": "All members of both Houses", "citation": ["constitution:Art. 66(1)"] },
-    { "from": "lok-sabha", "to": "president", "type": "removes", "condition": "Impeachment: one House charges, the other investigates; two-thirds of total membership in each", "citation": ["constitution:Art. 61"] },
-    { "from": "lok-sabha", "to": "ls-speaker", "type": "elects", "condition": "From among its members; removable by a resolution passed by a majority of all members", "citation": ["constitution:Art. 93, 94(c)"] },
-    { "from": "rajya-sabha", "to": "rs-deputy-chairman", "type": "elects", "citation": ["constitution:Art. 89(2), 90(c)"] },
-    { "from": "ls-speaker", "to": "lop-ls", "type": "recognises", "condition": "Leader of the largest opposition party, as recognised by the Speaker", "citation": ["indiaCode:Salary and Allowances of Leaders of Opposition in Parliament Act, 1977, s. 2"] },
-    { "from": "vice-president", "to": "lop-rs", "type": "recognises", "condition": "Recognised by the Chairman of the Rajya Sabha", "citation": ["indiaCode:Salary and Allowances of Leaders of Opposition in Parliament Act, 1977, s. 2"] },
-    { "from": "lok-sabha", "to": "pm", "type": "confidence", "condition": "The Council of Ministers stays in office only while it has a Lok Sabha majority", "citation": ["constitution:Art. 75(3)"] },
-    { "from": "president", "to": "pm", "type": "appoints", "formal": true, "condition": "The person who commands a Lok Sabha majority", "citation": ["constitution:Art. 75(1)"] },
-    { "from": "pm", "to": "council-of-ministers", "type": "recommends", "condition": "The President appoints other ministers on the Prime Minister's advice", "citation": ["constitution:Art. 75(1)"] },
-    { "from": "pm", "to": "home-minister", "type": "recommends", "citation": ["constitution:Art. 75(1)"] },
-    { "from": "pm", "to": "law-minister", "type": "recommends", "citation": ["constitution:Art. 75(1)"] },
-    { "from": "council-of-ministers", "to": "president", "type": "advises", "condition": "The President acts on this advice; may ask it to reconsider once", "citation": ["constitution:Art. 74(1)"] },
-
-    { "from": "pm", "to": "cec-selection", "type": "member", "role": "Chair", "citation": ["cecAct:s. 7(1)(a)"] },
-    { "from": "lop-ls", "to": "cec-selection", "type": "member", "condition": "Or the leader of the single largest opposition party if no LoP is recognised", "citation": ["cecAct:s. 7(1)(b)"] },
-    { "from": "pm", "to": "cec-selection", "type": "nominates", "condition": "The PM picks one Union Cabinet Minister as the third member", "citation": ["cecAct:s. 7(1)(c)"] },
-    { "from": "law-minister", "to": "cec-search", "type": "member", "role": "Chair", "citation": ["cecAct:s. 6"] },
-    { "from": "cec-search", "to": "cec-selection", "type": "recommends", "condition": "A panel of five names; the Selection Committee may pick from outside it", "citation": ["cecAct:s. 6, 8(2)"] },
-    { "from": "cec-selection", "to": "cec", "type": "selects", "status": "under-challenge", "citation": ["cecAct:s. 7(1)", "constitution:Art. 324(2)", "cecChallenge:pending; split verdict on reference, 23 Sep 2026"] },
-    { "from": "cec-selection", "to": "election-commissioners", "type": "selects", "status": "under-challenge", "citation": ["cecAct:s. 7(1)", "cecChallenge:pending"] },
-    { "from": "president", "to": "cec", "type": "appoints", "formal": true, "condition": "On the Selection Committee's recommendation", "citation": ["cecAct:s. 7(1)", "constitution:Art. 324(2)"] },
-    { "from": "president", "to": "election-commissioners", "type": "appoints", "formal": true, "condition": "On the Selection Committee's recommendation", "citation": ["cecAct:s. 7(1)", "constitution:Art. 324(2)"] },
-    { "from": "lok-sabha", "to": "cec", "type": "removes", "condition": "Only in the manner of a Supreme Court judge, with Rajya Sabha", "citation": ["constitution:Art. 324(5), 124(4)"] },
-    { "from": "cec", "to": "election-commissioners", "type": "removes", "condition": "An EC can be removed only on the CEC's recommendation", "citation": ["constitution:Art. 324(5)"] },
-
-    { "from": "sc-collegium", "to": "cji", "type": "recommends", "condition": "Convention: the outgoing CJI recommends the senior-most judge", "citation": ["sci:Memorandum of Procedure; Second Judges Case (1993), Third Judges Case (1998)"] },
-    { "from": "sc-collegium", "to": "sc-judges", "type": "selects", "condition": "The government may return a recommendation once; a reiterated name binds", "citation": ["constitution:Art. 124(2)", "sci:Second Judges Case (1993), Third Judges Case (1998), NJAC judgment (2015)"] },
-    { "from": "sc-collegium", "to": "hc-judges", "type": "selects", "condition": "With the High Court collegium, after consulting the Governor", "citation": ["constitution:Art. 217(1)"] },
-    { "from": "cji", "to": "sc-collegium", "type": "member", "role": "Chair", "citation": ["sci:Third Judges Case (1998)"] },
-    { "from": "president", "to": "cji", "type": "appoints", "formal": true, "citation": ["constitution:Art. 124(2)"] },
-    { "from": "president", "to": "sc-judges", "type": "appoints", "formal": true, "citation": ["constitution:Art. 124(2)"] },
-    { "from": "president", "to": "hc-judges", "type": "appoints", "formal": true, "citation": ["constitution:Art. 217(1)"] },
-    { "from": "lok-sabha", "to": "sc-judges", "type": "removes", "condition": "Address by both Houses: majority of total membership and two-thirds present and voting", "citation": ["constitution:Art. 124(4)", "indiaCode:Judges (Inquiry) Act, 1968"] },
-    { "from": "rajya-sabha", "to": "sc-judges", "type": "removes", "condition": "Address by both Houses: majority of total membership and two-thirds present and voting", "citation": ["constitution:Art. 124(4)", "indiaCode:Judges (Inquiry) Act, 1968"] },
-
-    { "from": "pm", "to": "cbi-committee", "type": "member", "role": "Chair", "citation": ["indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A(1)(a)"] },
-    { "from": "lop-ls", "to": "cbi-committee", "type": "member", "condition": "Or the leader of the single largest opposition party", "citation": ["indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A(1)(b)"] },
-    { "from": "cji", "to": "cbi-committee", "type": "member", "condition": "Or a Supreme Court judge the CJI nominates", "citation": ["indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A(1)(c)"] },
-    { "from": "cbi-committee", "to": "cbi-director", "type": "selects", "citation": ["indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A"] },
-
-    { "from": "pm", "to": "cvc-committee", "type": "member", "role": "Chair", "citation": ["indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"] },
-    { "from": "home-minister", "to": "cvc-committee", "type": "member", "citation": ["indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"] },
-    { "from": "lop-ls", "to": "cvc-committee", "type": "member", "citation": ["indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"] },
-    { "from": "cvc-committee", "to": "cvc", "type": "selects", "citation": ["indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"] },
-
-    { "from": "pm", "to": "lokpal-committee", "type": "member", "role": "Chair", "citation": ["indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(a)"] },
-    { "from": "ls-speaker", "to": "lokpal-committee", "type": "member", "citation": ["indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(b)"] },
-    { "from": "lop-ls", "to": "lokpal-committee", "type": "member", "citation": ["indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(c)"] },
-    { "from": "cji", "to": "lokpal-committee", "type": "member", "condition": "Or a Supreme Court judge the CJI nominates", "citation": ["indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(d)"] },
-    { "from": "lokpal-committee", "to": "lokpal", "type": "selects", "citation": ["indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4"] },
-
-    { "from": "pm", "to": "cic-committee", "type": "member", "role": "Chair", "citation": ["indiaCode:Right to Information Act, 2005, s. 12(3)(i)"] },
-    { "from": "lop-ls", "to": "cic-committee", "type": "member", "citation": ["indiaCode:Right to Information Act, 2005, s. 12(3)(ii)"] },
-    { "from": "pm", "to": "cic-committee", "type": "nominates", "condition": "The PM picks one Union Cabinet Minister as the third member", "citation": ["indiaCode:Right to Information Act, 2005, s. 12(3)(iii)"] },
-    { "from": "cic-committee", "to": "cic", "type": "selects", "citation": ["indiaCode:Right to Information Act, 2005, s. 12(3)"] },
-
-    { "from": "pm", "to": "nhrc-committee", "type": "member", "role": "Chair", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-    { "from": "ls-speaker", "to": "nhrc-committee", "type": "member", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-    { "from": "home-minister", "to": "nhrc-committee", "type": "member", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-    { "from": "lop-ls", "to": "nhrc-committee", "type": "member", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-    { "from": "lop-rs", "to": "nhrc-committee", "type": "member", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-    { "from": "rs-deputy-chairman", "to": "nhrc-committee", "type": "member", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-    { "from": "nhrc-committee", "to": "nhrc-chair", "type": "selects", "citation": ["indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"] },
-
-    { "from": "president", "to": "cag", "type": "appoints", "formal": true, "condition": "On the advice of the Council of Ministers; no statutory panel", "citation": ["constitution:Art. 148(1), 74(1)"] },
-    { "from": "president", "to": "upsc", "type": "appoints", "formal": true, "condition": "On the advice of the Council of Ministers; no statutory panel", "citation": ["constitution:Art. 316(1), 74(1)"] },
-    { "from": "president", "to": "attorney-general", "type": "appoints", "formal": true, "condition": "On the advice of the Council of Ministers", "citation": ["constitution:Art. 76(1), 74(1)"] },
-    { "from": "president", "to": "governors", "type": "appoints", "formal": true, "condition": "On the advice of the Council of Ministers", "citation": ["constitution:Art. 155, 74(1)"] },
-    { "from": "council-of-ministers", "to": "delimitation-commission", "type": "appoints", "status": "proposed", "condition": "The central government appoints the chair and fixes the Commission's term", "citation": ["delimBill:Delimitation (Second) Bill, 2026"] },
-    { "from": "cec", "to": "delimitation-commission", "type": "member", "status": "proposed", "condition": "The CEC, or an Election Commissioner the CEC nominates", "citation": ["delimBill:Delimitation (Second) Bill, 2026"] }
+    {
+      "from": "voters",
+      "to": "lok-sabha",
+      "type": "elects",
+      "citation": [
+        "constitution:Art. 81, 326"
+      ]
+    },
+    {
+      "from": "voters",
+      "to": "state-assemblies",
+      "type": "elects",
+      "citation": [
+        "constitution:Art. 170, 326"
+      ]
+    },
+    {
+      "from": "state-assemblies",
+      "to": "rajya-sabha",
+      "type": "elects",
+      "condition": "Elected members of each Assembly elect that state's Rajya Sabha members by single transferable vote",
+      "citation": [
+        "constitution:Art. 80(4)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "rs-nominated",
+      "type": "nominates",
+      "formal": true,
+      "condition": "On the advice of the Council of Ministers",
+      "citation": [
+        "constitution:Art. 80(1)(a), 80(3), 74(1)"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "president",
+      "type": "elects",
+      "condition": "Elected MPs vote with elected MLAs in an electoral college",
+      "citation": [
+        "constitution:Art. 54, 55"
+      ]
+    },
+    {
+      "from": "rajya-sabha",
+      "to": "president",
+      "type": "elects",
+      "condition": "Elected MPs vote with elected MLAs in an electoral college",
+      "citation": [
+        "constitution:Art. 54, 55"
+      ]
+    },
+    {
+      "from": "state-assemblies",
+      "to": "president",
+      "type": "elects",
+      "condition": "Elected MLAs, including those of Delhi and Puducherry",
+      "citation": [
+        "constitution:Art. 54, 55"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "vice-president",
+      "type": "elects",
+      "condition": "All members of both Houses",
+      "citation": [
+        "constitution:Art. 66(1)"
+      ]
+    },
+    {
+      "from": "rajya-sabha",
+      "to": "vice-president",
+      "type": "elects",
+      "condition": "All members of both Houses",
+      "citation": [
+        "constitution:Art. 66(1)"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "president",
+      "type": "removes",
+      "condition": "Impeachment: one House charges, the other investigates; two-thirds of total membership in each",
+      "citation": [
+        "constitution:Art. 61"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "ls-speaker",
+      "type": "elects",
+      "condition": "From among its members; removable by a resolution passed by a majority of all members",
+      "citation": [
+        "constitution:Art. 93, 94(c)"
+      ]
+    },
+    {
+      "from": "rajya-sabha",
+      "to": "rs-deputy-chairman",
+      "type": "elects",
+      "citation": [
+        "constitution:Art. 89(2), 90(c)"
+      ]
+    },
+    {
+      "from": "ls-speaker",
+      "to": "lop-ls",
+      "type": "recognises",
+      "condition": "Leader of the largest opposition party, as recognised by the Speaker",
+      "citation": [
+        "indiaCode:Salary and Allowances of Leaders of Opposition in Parliament Act, 1977, s. 2"
+      ]
+    },
+    {
+      "from": "vice-president",
+      "to": "lop-rs",
+      "type": "recognises",
+      "condition": "Recognised by the Chairman of the Rajya Sabha",
+      "citation": [
+        "indiaCode:Salary and Allowances of Leaders of Opposition in Parliament Act, 1977, s. 2"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "pm",
+      "type": "confidence",
+      "condition": "The Council of Ministers stays in office only while it has a Lok Sabha majority",
+      "citation": [
+        "constitution:Art. 75(3)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "pm",
+      "type": "appoints",
+      "formal": true,
+      "condition": "The person who commands a Lok Sabha majority",
+      "citation": [
+        "constitution:Art. 75(1)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "council-of-ministers",
+      "type": "recommends",
+      "condition": "The President appoints other ministers on the Prime Minister's advice",
+      "citation": [
+        "constitution:Art. 75(1)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "home-minister",
+      "type": "recommends",
+      "citation": [
+        "constitution:Art. 75(1)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "law-minister",
+      "type": "recommends",
+      "citation": [
+        "constitution:Art. 75(1)"
+      ]
+    },
+    {
+      "from": "council-of-ministers",
+      "to": "president",
+      "type": "advises",
+      "condition": "The President acts on this advice; may ask it to reconsider once",
+      "citation": [
+        "constitution:Art. 74(1)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "cec-selection",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "cecAct:s. 7(1)(a)"
+      ]
+    },
+    {
+      "from": "lop-ls",
+      "to": "cec-selection",
+      "type": "member",
+      "condition": "Or the leader of the single largest opposition party if no LoP is recognised",
+      "citation": [
+        "cecAct:s. 7(1)(b)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "cec-selection",
+      "type": "nominates",
+      "condition": "The PM picks one Union Cabinet Minister as the third member",
+      "citation": [
+        "cecAct:s. 7(1)(c)"
+      ]
+    },
+    {
+      "from": "law-minister",
+      "to": "cec-search",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "cecAct:s. 6"
+      ]
+    },
+    {
+      "from": "cec-search",
+      "to": "cec-selection",
+      "type": "recommends",
+      "condition": "A panel of five names; the Selection Committee may pick from outside it",
+      "citation": [
+        "cecAct:s. 6, 8(2)"
+      ]
+    },
+    {
+      "from": "cec-selection",
+      "to": "cec",
+      "type": "selects",
+      "status": "under-challenge",
+      "citation": [
+        "cecAct:s. 7(1)",
+        "constitution:Art. 324(2)",
+        "cecChallenge:pending; split verdict on reference, 23 Sep 2026"
+      ]
+    },
+    {
+      "from": "cec-selection",
+      "to": "election-commissioners",
+      "type": "selects",
+      "status": "under-challenge",
+      "citation": [
+        "cecAct:s. 7(1)",
+        "cecChallenge:pending"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "cec",
+      "type": "appoints",
+      "formal": true,
+      "condition": "On the Selection Committee's recommendation",
+      "citation": [
+        "cecAct:s. 7(1)",
+        "constitution:Art. 324(2)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "election-commissioners",
+      "type": "appoints",
+      "formal": true,
+      "condition": "On the Selection Committee's recommendation",
+      "citation": [
+        "cecAct:s. 7(1)",
+        "constitution:Art. 324(2)"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "cec",
+      "type": "removes",
+      "condition": "Only in the manner of a Supreme Court judge, with Rajya Sabha",
+      "citation": [
+        "constitution:Art. 324(5), 124(4)"
+      ]
+    },
+    {
+      "from": "cec",
+      "to": "election-commissioners",
+      "type": "removes",
+      "condition": "An EC can be removed only on the CEC's recommendation",
+      "citation": [
+        "constitution:Art. 324(5)"
+      ]
+    },
+    {
+      "from": "sc-collegium",
+      "to": "cji",
+      "type": "recommends",
+      "condition": "Convention: the outgoing CJI recommends the senior-most judge",
+      "citation": [
+        "sci:Memorandum of Procedure; Second Judges Case (1993), Third Judges Case (1998)"
+      ]
+    },
+    {
+      "from": "sc-collegium",
+      "to": "sc-judges",
+      "type": "selects",
+      "condition": "The government may return a recommendation once; a reiterated name binds",
+      "citation": [
+        "constitution:Art. 124(2)",
+        "sci:Second Judges Case (1993), Third Judges Case (1998), NJAC judgment (2015)"
+      ]
+    },
+    {
+      "from": "sc-collegium",
+      "to": "hc-judges",
+      "type": "selects",
+      "condition": "With the High Court collegium, after consulting the Governor",
+      "citation": [
+        "constitution:Art. 217(1)"
+      ]
+    },
+    {
+      "from": "cji",
+      "to": "sc-collegium",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "sci:Third Judges Case (1998)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "cji",
+      "type": "appoints",
+      "formal": true,
+      "citation": [
+        "constitution:Art. 124(2)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "sc-judges",
+      "type": "appoints",
+      "formal": true,
+      "citation": [
+        "constitution:Art. 124(2)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "hc-judges",
+      "type": "appoints",
+      "formal": true,
+      "citation": [
+        "constitution:Art. 217(1)"
+      ]
+    },
+    {
+      "from": "lok-sabha",
+      "to": "sc-judges",
+      "type": "removes",
+      "condition": "Address by both Houses: majority of total membership and two-thirds present and voting",
+      "citation": [
+        "constitution:Art. 124(4)",
+        "indiaCode:Judges (Inquiry) Act, 1968"
+      ]
+    },
+    {
+      "from": "rajya-sabha",
+      "to": "sc-judges",
+      "type": "removes",
+      "condition": "Address by both Houses: majority of total membership and two-thirds present and voting",
+      "citation": [
+        "constitution:Art. 124(4)",
+        "indiaCode:Judges (Inquiry) Act, 1968"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "cbi-committee",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A(1)(a)"
+      ]
+    },
+    {
+      "from": "lop-ls",
+      "to": "cbi-committee",
+      "type": "member",
+      "condition": "Or the leader of the single largest opposition party",
+      "citation": [
+        "indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A(1)(b)"
+      ]
+    },
+    {
+      "from": "cji",
+      "to": "cbi-committee",
+      "type": "member",
+      "condition": "Or a Supreme Court judge the CJI nominates",
+      "citation": [
+        "indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A(1)(c)"
+      ]
+    },
+    {
+      "from": "cbi-committee",
+      "to": "cbi-director",
+      "type": "selects",
+      "citation": [
+        "indiaCode:Delhi Special Police Establishment Act, 1946, s. 4A"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "cvc-committee",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"
+      ]
+    },
+    {
+      "from": "home-minister",
+      "to": "cvc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"
+      ]
+    },
+    {
+      "from": "lop-ls",
+      "to": "cvc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"
+      ]
+    },
+    {
+      "from": "cvc-committee",
+      "to": "cvc",
+      "type": "selects",
+      "citation": [
+        "indiaCode:Central Vigilance Commission Act, 2003, s. 4(1)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "lokpal-committee",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(a)"
+      ]
+    },
+    {
+      "from": "ls-speaker",
+      "to": "lokpal-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(b)"
+      ]
+    },
+    {
+      "from": "lop-ls",
+      "to": "lokpal-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(c)"
+      ]
+    },
+    {
+      "from": "cji",
+      "to": "lokpal-committee",
+      "type": "member",
+      "condition": "Or a Supreme Court judge the CJI nominates",
+      "citation": [
+        "indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4(1)(d)"
+      ]
+    },
+    {
+      "from": "lokpal-committee",
+      "to": "lokpal",
+      "type": "selects",
+      "citation": [
+        "indiaCode:Lokpal and Lokayuktas Act, 2013, s. 4"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "cic-committee",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "indiaCode:Right to Information Act, 2005, s. 12(3)(i)"
+      ]
+    },
+    {
+      "from": "lop-ls",
+      "to": "cic-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Right to Information Act, 2005, s. 12(3)(ii)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "cic-committee",
+      "type": "nominates",
+      "condition": "The PM picks one Union Cabinet Minister as the third member",
+      "citation": [
+        "indiaCode:Right to Information Act, 2005, s. 12(3)(iii)"
+      ]
+    },
+    {
+      "from": "cic-committee",
+      "to": "cic",
+      "type": "selects",
+      "citation": [
+        "indiaCode:Right to Information Act, 2005, s. 12(3)"
+      ]
+    },
+    {
+      "from": "pm",
+      "to": "nhrc-committee",
+      "type": "member",
+      "role": "Chair",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "ls-speaker",
+      "to": "nhrc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "home-minister",
+      "to": "nhrc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "lop-ls",
+      "to": "nhrc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "lop-rs",
+      "to": "nhrc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "rs-deputy-chairman",
+      "to": "nhrc-committee",
+      "type": "member",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "nhrc-committee",
+      "to": "nhrc-chair",
+      "type": "selects",
+      "citation": [
+        "indiaCode:Protection of Human Rights Act, 1993, s. 4(1)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "cag",
+      "type": "appoints",
+      "formal": true,
+      "condition": "On the advice of the Council of Ministers; no statutory panel",
+      "citation": [
+        "constitution:Art. 148(1), 74(1)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "upsc",
+      "type": "appoints",
+      "formal": true,
+      "condition": "On the advice of the Council of Ministers; no statutory panel",
+      "citation": [
+        "constitution:Art. 316(1), 74(1)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "attorney-general",
+      "type": "appoints",
+      "formal": true,
+      "condition": "On the advice of the Council of Ministers",
+      "citation": [
+        "constitution:Art. 76(1), 74(1)"
+      ]
+    },
+    {
+      "from": "president",
+      "to": "governors",
+      "type": "appoints",
+      "formal": true,
+      "condition": "On the advice of the Council of Ministers",
+      "citation": [
+        "constitution:Art. 155, 74(1)"
+      ]
+    },
+    {
+      "from": "council-of-ministers",
+      "to": "delimitation-commission",
+      "type": "appoints",
+      "status": "proposed",
+      "condition": "The central government appoints the chair and fixes the Commission's term",
+      "citation": [
+        "delimBill:Delimitation (Second) Bill, 2026"
+      ]
+    },
+    {
+      "from": "cec",
+      "to": "delimitation-commission",
+      "type": "member",
+      "status": "proposed",
+      "condition": "The CEC, or an Election Commissioner the CEC nominates",
+      "citation": [
+        "delimBill:Delimitation (Second) Bill, 2026"
+      ]
+    }
   ]
 }

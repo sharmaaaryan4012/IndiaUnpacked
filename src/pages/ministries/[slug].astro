@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { entries } from '../../lib/explore';
+
+export function getStaticPaths() {
+  return entries.filter((e) => e.kind === 'ministry').map((e) => ({ params: { slug: e.href.split('/')[2] } }));
+}
+const e = entries.find((x) => x.href === `/ministries/${Astro.params.slug}/`)!;
+---
+<Base title={e.title} description={`${e.title}: ${e.lede}`.slice(0, 300)}>
+  <Card e={e} />
+</Base>

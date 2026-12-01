@@ -228,7 +228,7 @@ const ld = {
         const l = landmarks.find((x) => x.id === id);
         document.querySelector('.hero')!.classList.toggle('focused', !!l);
         if (!l) { card.hidden = true; return; }
-        const min = l.ministries?.length ? `<ul class="ministries">${l.ministries.map(([m, c]) => `<li><a href="/parliament/?committee=${c}">${esc(m)}</a></li>`).join('')}</ul><p class="small muted">Each link opens the committee that examines that ministry.</p>` : '';
+        const min = l.ministries?.length ? `<ul class="ministries">${l.ministries.map(([m, c]) => `<li><a href="/ministries/${m.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '')}/">${esc(m)}</a></li>`).join('')}</ul><p class="small muted">Pick a ministry to see the committee that examines it, then keep going.</p>` : '';
         body.innerHTML = `<p class="kicker">${esc(l.kicker)}</p><h2>${esc(l.title)}</h2><p>${esc(l.body)}</p>${min}<div class="links">${l.links.map((k) => `<a href="${k.href}">${esc(k.label)}</a>`).join('')}</div>`;
         card.hidden = false;
       },

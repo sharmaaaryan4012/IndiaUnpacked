@@ -1,6 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';
-import { committees, committeeGroups, committeeSplit, governingShare, committeesFetchedOn } from '../lib/data';
+import Base from '../../layouts/Base.astro';
+import { committees, committeeGroups, committeeSplit, governingShare, committeesFetchedOn } from '../../lib/data';
+import { committeeHref } from '../../lib/explore';
 const fmt = (d?: string | null) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
 ---
 <Base title="Parliamentary committees and selection panels" description={`All ${committees.length} parliamentary committees and statutory selection panels, with members by party and how many come from the governing side. Rosters from the Lok Sabha and Rajya Sabha Secretariats.`}>
@@ -21,7 +22,7 @@ const fmt = (d?: string | null) => d ? new Date(d + 'T00:00:00Z').toLocaleDateSt
               const { gov, total: t } = governingShare(c);
               return (
                 <tr>
-                  <td><a href={`/parliament/?committee=${c.id}`}>{c.name}</a>{c.selects && <div class="small muted">Selects the {c.selects}</div>}</td>
+                  <td><a href={committeeHref(c.id)}>{c.name}</a>{c.selects && <div class="small muted">Selects the {c.selects}</div>}</td>
                   <td style="min-width:160px">
                     <div class="split-bar" role="img" aria-label={split.map((s) => `${s.label} ${s.count}`).join(', ')}>
                       {split.map((s) => <span class:list={[{ hollow: s.color.endsWith('00') }]} style={`width:${(100 * s.count) / total}%;${s.color.endsWith('00') ? '' : `background:${s.color}`}`} title={`${s.label}: ${s.count}`}></span>)}
