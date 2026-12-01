@@ -211,7 +211,10 @@ export function mountVista(o: VistaOptions) {
   flat(80, 9, mat(C.lawn, 1), 6, -7.5); flat(80, 9, mat(C.lawn, 1), 6, 7.5);
   flat(70, 1.4, mat(C.water, 0.2), 8, -12.5, 0.04); flat(70, 1.4, mat(C.water, 0.2), 8, 12.5, 0.04);
   flat(3, 70, mat(C.road, 1), -36, 0, 0.03);
-  flat(3, 40, mat(C.road, 1), 54, 18, 0.03); // Tilak Marg towards the Supreme Court                 // Vijay Chowk cross-axis
+  flat(3, 40, mat(C.road, 1), 54, 18, 0.03); // Tilak Marg towards the Supreme Court
+  flat(2.4, 90, mat(C.road, 1), -8, 0, 0.03); // Rafi Marg
+  flat(2.4, 90, mat(C.road, 1), 16, 0, 0.03); // Janpath
+  flat(170, 2.4, mat(C.road, 1), -4, -26, 0.03); flat(170, 2.4, mat(C.road, 1), -4, 38, 0.03);
   // Avenue trees along the lawns.
   const treeGeo = new THREE.ConeGeometry(0.9, 2.6, 6);
   const trees = new THREE.InstancedMesh(treeGeo, mat(C.tree), 120);
@@ -241,6 +244,71 @@ export function mountVista(o: VistaOptions) {
     'supreme-court': place(supremeCourt(), 'supreme-court', 62, 30),
     'pm-residence': place(marker(), 'pm-residence', -86, 46),
   };
+
+  // ---------- Detail: lamps, fountains, lit windows, avenues, the Jaipur Column and the canopy ----------
+  {
+    const m4 = new THREE.Matrix4();
+    // Street lamps along Kartavya Path, glowing at dusk.
+    const lampXs: number[] = []; for (let x = -30; x <= 42; x += 6) lampXs.push(x);
+    const lampZ = [-3, 3, -10.5, 10.5];
+    const poles = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.08, 0.1, 2.4, 6), mat(0x3a3f44, 0.6), lampXs.length * lampZ.length);
+    const bulbs = new THREE.InstancedMesh(new THREE.SphereGeometry(0.28, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffd59a }), lampXs.length * lampZ.length);
+    let li = 0;
+    for (const x of lampXs) for (const z of lampZ) { m4.makeTranslation(x, 1.2, z); poles.setMatrixAt(li, m4); m4.makeTranslation(x, 2.5, z); bulbs.setMatrixAt(li, m4); li++; }
+    scene.add(poles, bulbs);
+    // Fountains in the canals.
+    for (let x = -22; x <= 38; x += 12) for (const z of [-12.5, 12.5]) {
+      const basin = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.2, 0.3, 16), mat(0xd9c2a0));
+      basin.position.set(x, 0.15, z); scene.add(basin);
+      const jet = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.8, 10), new THREE.MeshStandardMaterial({ color: 0xcfe8ea, emissive: 0x3f7f86, transparent: true, opacity: 0.85 }));
+      jet.position.set(x, 1.1, z); scene.add(jet);
+    }
+    // Jaipur Column in the forecourt of Rashtrapati Bhavan.
+    const jc = new THREE.Group();
+    jc.add(box(2.2, 0.8, 2.2, mat(C.red)), cyl(0.32, 0.42, 9, mat(C.sand), 12, 0, 0.8, 0), cyl(0.7, 0.3, 0.6, mat(C.gold, 0.4), 12, 0, 9.8, 0));
+    const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.5), new THREE.MeshStandardMaterial({ color: C.gold, emissive: 0x6b3d00 }));
+    star.position.y = 11; jc.add(star); jc.position.set(-55, 0, 0); scene.add(jc);
+    // The canopy east of India Gate.
+    const cp = new THREE.Group(); const cs = mat(0xe9cfa6);
+    cp.add(box(4, 0.4, 4, mat(C.red)));
+    for (const [x, z] of [[-1.5, -1.5], [1.5, -1.5], [-1.5, 1.5], [1.5, 1.5]]) cp.add(cyl(0.22, 0.22, 3, cs, 8, x, 0.4, z));
+    cp.add(box(3.8, 0.5, 3.8, cs, 0, 3.4, 0)); cp.add(dome(1.6, cs, 0, 3.9, 0));
+    cp.position.set(53, 0, 0); scene.add(cp);
+    // Lit windows: warm bands on the long faces of the office buildings.
+    const lit = new THREE.MeshStandardMaterial({ color: 0x2a1f12, emissive: 0xffb04d, emissiveIntensity: 0.55, roughness: 0.6 });
+    lit.userData.noGlow = true;
+    for (const id of ['rashtrapati-bhavan', 'north-south-block', 'seva-teerth', 'kartavya-bhavan-3', 'kartavya-bhavan-1-2', 'supreme-court', 'new-parliament']) {
+      const g = builds[id]; g.updateMatrixWorld(true);
+      g.traverse((c) => {
+        const mesh = c as THREE.Mesh;
+        if (!mesh.isMesh || !(mesh.geometry instanceof THREE.BoxGeometry)) return;
+        const { width: w, height: h, depth: d } = mesh.geometry.parameters;
+        if (h < 2.4 || Math.max(w, d) < 5) return;
+        const along = w >= d;
+        for (const side of [-1, 1]) for (const fy of [0.35, 0.7]) {
+          const band = new THREE.Mesh(new THREE.BoxGeometry(along ? w * 0.82 : 0.06, 0.32, along ? 0.06 : d * 0.82), lit);
+          band.position.set(along ? 0 : side * (w / 2 + 0.03), -h / 2 + h * fy, along ? side * (d / 2 + 0.03) : 0);
+          band.userData.id = id;
+          mesh.add(band);
+        }
+      });
+    }
+    // Avenues of rounder trees along the cross roads and around the estates.
+    const crowns = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1.2, 0), mat(0x2b5b3c), 400);
+    const trunks = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.15, 0.2, 1.2, 5), mat(0x4a3826), 400);
+    let ti = 0;
+    const plant = (x: number, z: number, s = 1) => {
+      if (ti >= 400) return;
+      m4.makeScale(s, s, s).setPosition(x, 1.9 * s, z); crowns.setMatrixAt(ti, m4);
+      m4.makeTranslation(x, 0.6, z); trunks.setMatrixAt(ti, m4); ti++;
+    };
+    for (let z = -44; z <= 44; z += 4) for (const x of [-10.5, -5.5, 13.5, 18.5]) if (Math.abs(z) > 4) plant(x, z, 0.9 + ((x * 7 + z) % 3) * 0.08);
+    for (let x = -88; x <= -76; x += 3) for (let z = -14; z <= 14; z += 3) plant(x, z, 0.8);   // Amrit Udyan
+    for (let x = 30; x <= 80; x += 5) for (const z of [-28, 40]) plant(x, z, 1);
+    for (let z = -20; z <= 20; z += 5) plant(66, z, 1.1);
+    crowns.count = trunks.count = ti; crowns.castShadow = true;
+    scene.add(crowns, trunks);
+  }
 
   // HTML labels that follow their buildings.
   const labelEls = new Map<string, HTMLButtonElement>();
@@ -272,7 +340,7 @@ export function mountVista(o: VistaOptions) {
     if (!id) return;
     builds[id].traverse((c) => {
       const m = (c as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
-      if (m && 'emissive' in m) { m.userData.base ??= m.emissive.getHex(); m.emissive.setHex(on ? 0x5a3416 : m.userData.base); }
+      if (m && 'emissive' in m && !m.userData.noGlow) { m.userData.base ??= m.emissive.getHex(); m.emissive.setHex(on ? 0x5a3416 : m.userData.base); }
     });
   };
   let downAt = 0;
