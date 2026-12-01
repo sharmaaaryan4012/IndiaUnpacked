@@ -196,6 +196,22 @@ function kartavyaBhavan() {
   g.add(colonnade(8, 1.3, 1.6, 0, 0.5, d / 2 + 0.35));
   return g;
 }
+function ghostBhavan() {
+  // A planned Common Central Secretariat building: the same courtyard massing, drawn as a translucent outline.
+  const g = new THREE.Group();
+  const w = 13, d = 10, t = 2.4, h = 4.3;
+  const fill = new THREE.MeshStandardMaterial({ color: C.sand, transparent: true, opacity: 0.14, depthWrite: false, roughness: 1 });
+  const edge = new THREE.LineBasicMaterial({ color: 0xe9cfa6, transparent: true, opacity: 0.6 });
+  const parts: [number, number, number, number][] = [[w, t, 0, -(d - t) / 2], [w, t, 0, (d - t) / 2], [t, d - 2 * t, -(w - t) / 2, 0], [t, d - 2 * t, (w - t) / 2, 0]];
+  for (const [sx, sz, x, z] of parts) {
+    const geo = new THREE.BoxGeometry(sx, h, sz);
+    const m = new THREE.Mesh(geo, fill); m.position.set(x, h / 2, z); g.add(m);
+    const l = new THREE.LineSegments(new THREE.EdgesGeometry(geo), edge); l.position.copy(m.position); g.add(l);
+  }
+  const plate = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(w + 1, 0.05, d + 1)), edge);
+  plate.position.y = 0.05; g.add(plate);
+  return g;
+}
 function sevaTeerth() {
   const g = new THREE.Group();
   const m = mat(C.modern, 0.5), glass = mat(0x2c5f63, 0.3, 0x0b2a2c);
@@ -229,7 +245,7 @@ function marker() {
 }
 
 // ---------- Scene ----------
-const PRIORITY = ['new-parliament', 'rashtrapati-bhavan', 'supreme-court', 'india-gate', 'seva-teerth', 'kartavya-bhavan-1', 'kartavya-bhavan-2', 'kartavya-bhavan-3', 'north-south-block', 'samvidhan-sadan', 'pm-residence'];
+const PRIORITY = ['new-parliament', 'rashtrapati-bhavan', 'supreme-court', 'india-gate', 'seva-teerth', 'kartavya-bhavan-1', 'kartavya-bhavan-2', 'kartavya-bhavan-3', 'north-south-block', 'samvidhan-sadan', 'kartavya-bhavan-planned', 'pm-residence'];
 
 export function mountVista(o: VistaOptions) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -245,7 +261,7 @@ export function mountVista(o: VistaOptions) {
   scene.fog = new THREE.Fog(0x0d1116, 260, 470);
 
   const camera = new THREE.PerspectiveCamera(38, 1, 0.5, 800);
-  const home = { pos: new THREE.Vector3(54, 212, 284), target: new THREE.Vector3(54, 0, 2) };
+  const home = { pos: new THREE.Vector3(72, 236, 316), target: new THREE.Vector3(72, 0, 2) };
   camera.position.copy(home.pos);
 
   const controls = new OrbitControls(camera, o.canvas);
@@ -262,14 +278,14 @@ export function mountVista(o: VistaOptions) {
   scene.add(new THREE.HemisphereLight(0xb8cde0, 0x2a1d12, 1.5));
   scene.add(new THREE.AmbientLight(0x404a55, 0.6));
   const sun = new THREE.DirectionalLight(0xffc38a, 2.4);
-  sun.position.set(-50, 60, 40); sun.target.position.set(20, 0, 0); scene.add(sun.target);
+  sun.position.set(-26, 60, 40); sun.target.position.set(44, 0, 0); scene.add(sun.target);
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
-  Object.assign(sun.shadow.camera, { left: -150, right: 150, top: 90, bottom: -90, far: 300 });
+  Object.assign(sun.shadow.camera, { left: -165, right: 165, top: 90, bottom: -90, far: 300 });
   scene.add(sun);
 
   // Ground, Kartavya Path, lawns and canals.
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(420, 300), mat(C.ground, 1));
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(520, 300), mat(C.ground, 1));
   ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true;
   scene.add(ground);
   const roads: { name: string; x0: number; x1: number; z0: number; z1: number }[] = [];
@@ -281,21 +297,23 @@ export function mountVista(o: VistaOptions) {
   };
   // Site plan (schematic, not survey): Kartavya Path runs west to east from Raisina Hill to India Gate.
   // Every building sits inside a block bounded by roads, with a setback on all sides.
-  // West to east: Vijay Chowk, Rafi Marg, Janpath, Man Singh Road, then India Gate. Parliament stands north of the
-  // axis between Vijay Chowk and Rafi Marg; Kartavya Bhavan 3, 2 and 1 stand north of the axis between Janpath and
-  // Man Singh Road, with Dr Rajendra Prasad Road along their northern edge.
-  const VIJAY = -20, RAFI = 32, JANPATH = 44, MANSINGH = 96, TILAK = 116;
+  // West to east: Vijay Chowk, Rafi Marg, Janpath, Man Singh Road, then India Gate. North of the axis between
+  // Vijay Chowk and Rafi Marg stand the old Parliament and, directly east of it, the new one. Between Rafi Marg and
+  // Janpath lie the Shastri and Krishi Bhawan sites (south of the axis, Nirman and Udyog Bhawan), where Kartavya
+  // Bhavan 4, 5 and 9 are planned. Kartavya Bhavan 3, 2 and 1 stand north of the axis between Janpath and Man Singh
+  // Road, with Dr Rajendra Prasad Road along their northern edge.
+  const VIJAY = -20, RAFI = 42, JANPATH = 77, MANSINGH = 129, TILAK = 149;
   const lawnMat = mat(C.lawn, 1), waterMat = mat(C.water, 0.2);
-  flat(171, 3, roadMat, 26.5, 0, 0.03);                                 // Kartavya Path and the Raisina approach
-  flat(116, 9, lawnMat, 40, -7.5); flat(116, 9, lawnMat, 40, 7.5);      // lawns
-  flat(112, 1.4, waterMat, 40, -12.5, 0.04); flat(112, 1.4, waterMat, 40, 12.5, 0.04); // canals
+  flat(204, 3, roadMat, 43, 0, 0.03);                                   // Kartavya Path and the Raisina approach
+  flat(147, 9, lawnMat, 56.5, -7.5); flat(147, 9, lawnMat, 56.5, 7.5);  // lawns
+  flat(144, 1.4, waterMat, 56, -12.5, 0.04); flat(144, 1.4, waterMat, 56, 12.5, 0.04); // canals
   flat(3, 100, roadMat, VIJAY, 0, 0.03);                                // Vijay Chowk axis
   flat(2.4, 100, roadMat, RAFI, 0, 0.03);                               // Rafi Marg
   flat(2.4, 100, roadMat, JANPATH, 0, 0.03);                            // Janpath
   flat(2.4, 100, roadMat, MANSINGH, 0, 0.03);                           // Man Singh Road
   flat(2.4, 36, roadMat, TILAK, 22, 0.03);                              // Tilak Marg
-  flat(78, 2.4, roadMat, 70, -32, 0.03);                                // Dr Rajendra Prasad Road
-  flat(216, 2.4, roadMat, 42, 42, 0.03);                                // southern avenue
+  flat(98, 2.4, roadMat, 91, -32, 0.03);                                // Dr Rajendra Prasad Road
+  flat(256, 2.4, roadMat, 62, 42, 0.03);                                // southern avenue
   const place = (g: THREE.Object3D, id: string, x: number, z: number, ry = 0) => {
     g.position.set(x, 0, z); g.rotation.y += ry; g.userData.id = id;
     g.traverse((c) => { c.userData.id = id; });
@@ -307,15 +325,21 @@ export function mountVista(o: VistaOptions) {
       const g = new THREE.Group(); g.add(secretariat(-11)); g.add(secretariat(11));
       return place(g, 'north-south-block', -40, 0);
     })(),
-    'new-parliament': place(newParliament(), 'new-parliament', -4, -40),
-    'samvidhan-sadan': place(samvidhanSadan(), 'samvidhan-sadan', 20, -63),
+    'samvidhan-sadan': place(samvidhanSadan(), 'samvidhan-sadan', -2, -38),
+    'new-parliament': place(newParliament(), 'new-parliament', 24, -40),
     'seva-teerth': place(sevaTeerth(), 'seva-teerth', -40, 30),
     // Three separate buildings in a row, numbered 3, 2, 1 from Janpath eastward, each facing the Path.
-    'kartavya-bhavan-3': place(kartavyaBhavan(), 'kartavya-bhavan-3', 54, -22),
-    'kartavya-bhavan-2': place(kartavyaBhavan(), 'kartavya-bhavan-2', 70, -22),
-    'kartavya-bhavan-1': place(kartavyaBhavan(), 'kartavya-bhavan-1', 86, -22),
-    'india-gate': place(indiaGate(), 'india-gate', 106, 0, Math.PI / 2),
-    'supreme-court': place(supremeCourt(), 'supreme-court', 136, 22),
+    'kartavya-bhavan-3': place(kartavyaBhavan(), 'kartavya-bhavan-3', 87, -22),
+    'kartavya-bhavan-2': place(kartavyaBhavan(), 'kartavya-bhavan-2', 103, -22),
+    'kartavya-bhavan-1': place(kartavyaBhavan(), 'kartavya-bhavan-1', 119, -22),
+    // Planned: three outlines on the old Bhawan sites either side of the Path (the exact plots are not published).
+    'kartavya-bhavan-planned': (() => {
+      const g = new THREE.Group();
+      for (const [x, z] of [[52, -22], [67, -22], [59.5, 22]]) { const b = ghostBhavan(); b.position.set(x, 0, z); g.add(b); }
+      return place(g, 'kartavya-bhavan-planned', 0, 0);
+    })(),
+    'india-gate': place(indiaGate(), 'india-gate', 139, 0, Math.PI / 2),
+    'supreme-court': place(supremeCourt(), 'supreme-court', 170, 22),
     'pm-residence': place(marker(), 'pm-residence', -92, 50),
   };
 
@@ -323,7 +347,7 @@ export function mountVista(o: VistaOptions) {
   {
     const m4 = new THREE.Matrix4();
     // Street lamps along Kartavya Path, glowing at dusk.
-    const lampXs: number[] = []; for (let x = -16; x <= 94; x += 6) lampXs.push(x);
+    const lampXs: number[] = []; for (let x = -16; x <= 126; x += 6) lampXs.push(x);
     const lampZ = [-3, 3, -10.5, 10.5];
     const poles = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.08, 0.1, 2.4, 6), mat(0x3a3f44, 0.6), lampXs.length * lampZ.length);
     const bulbs = new THREE.InstancedMesh(new THREE.SphereGeometry(0.28, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffd59a }), lampXs.length * lampZ.length);
@@ -331,7 +355,7 @@ export function mountVista(o: VistaOptions) {
     for (const x of lampXs) for (const z of lampZ) { m4.makeTranslation(x, 1.2, z); poles.setMatrixAt(li, m4); m4.makeTranslation(x, 2.5, z); bulbs.setMatrixAt(li, m4); li++; }
     scene.add(poles, bulbs);
     // Fountains in the canals.
-    for (const x of [-12, 2, 16, 26, 38, 52, 66, 80, 92]) for (const z of [-12.5, 12.5]) {
+    for (const x of [-12, 2, 16, 30, 48, 62, 72, 84, 96, 110, 124]) for (const z of [-12.5, 12.5]) {
       const basin = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.2, 0.3, 16), mat(0xd9c2a0));
       basin.position.set(x, 0.15, z); scene.add(basin);
       const jet = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.8, 10), new THREE.MeshStandardMaterial({ color: 0xcfe8ea, emissive: 0x3f7f86, transparent: true, opacity: 0.85 }));
@@ -347,15 +371,15 @@ export function mountVista(o: VistaOptions) {
     cp.add(box(4, 0.4, 4, mat(C.red)));
     for (const [x, z] of [[-1.5, -1.5], [1.5, -1.5], [-1.5, 1.5], [1.5, 1.5]]) cp.add(cyl(0.22, 0.22, 3, cs, 8, x, 0.4, z));
     cp.add(box(3.8, 0.5, 3.8, cs, 0, 3.4, 0)); cp.add(dome(1.6, cs, 0, 3.9, 0));
-    cp.position.set(113, 0, 0); scene.add(cp);
+    cp.position.set(146, 0, 0); scene.add(cp);
     // Trees are only planted where they clear every building, road and canal.
-    const fps = Object.values(builds).flatMap((g) => (g === builds['north-south-block'] ? g.children : [g]))
+    const fps = Object.values(builds).flatMap((g) => (g === builds['north-south-block'] || g === builds['kartavya-bhavan-planned'] ? g.children : [g]))
       .map((o) => new THREE.Box3().setFromObject(o));
     const blocked = (x: number, z: number, r: number) =>
       fps.some((b) => x + r > b.min.x - 0.6 && x - r < b.max.x + 0.6 && z + r > b.min.z - 0.6 && z - r < b.max.z + 0.6) ||
       roads.some((q) => x + r > q.x0 - 0.4 && x - r < q.x1 + 0.4 && z + r > q.z0 - 0.4 && z - r < q.z1 + 0.4) ||
-      (x > -17 && x < 97 && Math.abs(Math.abs(z) - 12.5) < r + 0.8) ||
-      [[-57, 0], [113, 0]].some(([a, b]) => Math.hypot(x - a, z - b) < r + 2.5);
+      (x > -17 && x < 129 && Math.abs(Math.abs(z) - 12.5) < r + 0.8) ||
+      [[-57, 0], [146, 0]].some(([a, b]) => Math.hypot(x - a, z - b) < r + 2.5);
     const crowns = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1.2, 0), mat(0x2b5b3c), 900);
     const trunks = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.15, 0.2, 1.2, 5), mat(0x4a3826), 900);
     const cones = new THREE.InstancedMesh(new THREE.ConeGeometry(0.9, 2.6, 6), mat(C.tree), 200);
@@ -369,14 +393,14 @@ export function mountVista(o: VistaOptions) {
       if (ci >= 200 || blocked(x, z, 0.9)) return;
       m4.makeTranslation(x, 1.3, z); cones.setMatrixAt(ci++, m4);
     };
-    for (let x = -16; x <= 96; x += 3) for (const z of [-16.8, 16.8]) cone(x, z);               // lawn edges
+    for (let x = -16; x <= 128; x += 3) for (const z of [-16.8, 16.8]) cone(x, z);               // lawn edges
     for (const rx of [VIJAY, RAFI, JANPATH, MANSINGH]) for (let z = -48; z <= 48; z += 4) for (const d of [-3, 3]) plant(rx + d, z, 0.95);
-    for (let x = 34; x <= 108; x += 5) for (const d of [-3, 3]) plant(x, -32 + d, 1);
-    for (let x = -64; x <= 148; x += 5) for (const d of [-3, 3]) plant(x, 42 + d, 1);
+    for (let x = 44; x <= 140; x += 5) for (const d of [-3, 3]) plant(x, -32 + d, 1);
+    for (let x = -64; x <= 188; x += 5) for (const d of [-3, 3]) plant(x, 42 + d, 1);
     for (let z = 6; z <= 38; z += 4) for (const d of [-3, 3]) plant(TILAK + d, z, 1);
     // Lutyens' Delhi is a city of trees: fill the open blocks with a loose, seeded grove.
     let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-    for (const [x0, x1, z0, z1] of [[-16, 30, 18, 38], [34, 94, 18, 38], [34, 42, -48, -18], [98, 112, 8, 38], [98, 150, -38, -8], [120, 150, 32, 40]])
+    for (const [x0, x1, z0, z1] of [[-16, 40, 18, 38], [44, 128, 18, 38], [131, 147, 8, 38], [131, 188, -38, -8], [151, 188, 30, 40], [44, 76, -48, -34]])
       for (let x = x0 + 2; x <= x1 - 2; x += 5) for (let z = z0 + 2; z <= z1 - 2; z += 5) plant(x + (rnd() - 0.5) * 2.4, z + (rnd() - 0.5) * 2.4, 0.85 + rnd() * 0.3);
     for (let x = -97; x <= -84; x += 3) for (let z = -15; z <= 15; z += 3) plant(x, z, 0.8);      // Amrit Udyan
     crowns.count = trunks.count = ti; cones.count = ci;
@@ -388,7 +412,7 @@ export function mountVista(o: VistaOptions) {
       const fp: { name: string; x0: number; x1: number; z0: number; z1: number }[] = [];
       for (const [id, g] of Object.entries(builds)) {
         // Measure each separate child group so twin buildings are checked one by one.
-        const parts = id === 'north-south-block' ? g.children : [g];
+        const parts = id === 'north-south-block' || id === 'kartavya-bhavan-planned' ? g.children : [g];
         parts.forEach((part, k) => {
           const b = new THREE.Box3().setFromObject(part);
           fp.push({ name: parts.length > 1 ? `${id}#${k}` : id, x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z });
@@ -399,7 +423,7 @@ export function mountVista(o: VistaOptions) {
       const out: string[] = [];
       for (let i = 0; i < fp.length; i++) for (let j = i + 1; j < fp.length; j++) if (hit(fp[i], fp[j], 1)) out.push(`${fp[i].name} x ${fp[j].name}`);
       // India Gate, its canopy and the Jaipur Column stand on the ceremonial axis itself.
-      const onAxis = (n: string, r: { name: string }) => ['india-gate', 'canopy', 'jaipur-column'].includes(n) && r.name === 'road@26.5,0';
+      const onAxis = (n: string, r: { name: string }) => ['india-gate', 'canopy', 'jaipur-column'].includes(n) && r.name === 'road@43,0';
       for (const f of fp) for (const r of roads) if (hit(f, r, 0.5) && !onAxis(f.name, r)) out.push(`${f.name} on ${r.name}`);
       const tm = new THREE.Matrix4(), tp = new THREE.Vector3();
       for (const inst of [trees, crowns]) for (let k = 0; k < inst.count; k++) {
@@ -417,7 +441,8 @@ export function mountVista(o: VistaOptions) {
   for (const l of o.landmarks) {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'vista-label'; b.dataset.id = l.id;
-    const n = /^kartavya-bhavan-(\d)$/.exec(l.id)?.[1];
+    const n = l.id === 'kartavya-bhavan-planned' ? '4 · 5 · 9' : /^kartavya-bhavan-(\d)$/.exec(l.id)?.[1];
+    if (l.id === 'kartavya-bhavan-planned') b.classList.add('planned');
     b.innerHTML = `<span class="k">${l.kicker}</span><span class="t">${l.title}</span>${n ? `<span class="n" aria-hidden="true">${n}</span>` : ''}`;
     b.setAttribute('aria-label', l.title);
     if (n) b.dataset.num = n;
@@ -429,7 +454,10 @@ export function mountVista(o: VistaOptions) {
   kbCaption.className = 'vista-group'; kbCaption.textContent = 'Kartavya Bhavan'; kbCaption.setAttribute('aria-hidden', 'true');
   o.labels.appendChild(kbCaption);
   const anchor = (id: string) => {
-    const g = builds[id]; const bb = new THREE.Box3().setFromObject(g);
+    const g = builds[id]; const bb = new THREE.Box3();
+    // The planned outlines take their label over the pair north of the Path.
+    if (id === 'kartavya-bhavan-planned') for (const c of g.children) { if (c.position.z < 0) bb.expandByObject(c); }
+    else bb.setFromObject(g);
     return new THREE.Vector3((bb.min.x + bb.max.x) / 2, bb.max.y + 2, (bb.min.z + bb.max.z) / 2);
   };
   const anchors = new Map(Object.keys(builds).map((id) => [id, anchor(id)]));
@@ -491,9 +519,9 @@ export function mountVista(o: VistaOptions) {
     const portrait = w < h * 0.9;
     camera.fov = portrait ? 50 : 38;
     // Phones: look along the diagonal so the whole axis fits a tall screen.
-    if (portrait) { home.pos.set(214, 200, 96); home.target.set(34, 0, 0); }
-    else if (w < 1150) { home.pos.set(24, 122, 168); home.target.set(24, 0, 0); }
-    else { home.pos.set(54, 212, 284); home.target.set(54, 0, 2); }
+    if (portrait) { home.pos.set(256, 226, 108); home.target.set(48, 0, 0); }
+    else if (w < 1150) { home.pos.set(44, 140, 194); home.target.set(44, 0, 0); }
+    else { home.pos.set(72, 236, 316); home.target.set(72, 0, 2); }
     if (!selected && !fly) { camera.position.copy(home.pos); controls.target.copy(home.target); }
     wide = w >= 1150;
     if (!wide) camera.clearViewOffset();
@@ -501,10 +529,10 @@ export function mountVista(o: VistaOptions) {
     camera.updateProjectionMatrix();
   };
   // On wide screens the scene sits right of the headline; with a building open it slides left of the card.
-  let wide = false, offX = -0.2;
+  let wide = false, offX = -0.18;
   function offset(snap = false) {
     if (!wide) return;
-    const goal = selected ? 0.12 : -0.2;
+    const goal = selected ? 0.12 : -0.18;
     offX = snap ? goal : offX + (goal - offX) * 0.08;
     const w = o.canvas.clientWidth, h = o.canvas.clientHeight;
     camera.setViewOffset(w, h, w * offX, -h * 0.1, w, h);

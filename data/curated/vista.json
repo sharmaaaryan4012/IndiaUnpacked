@@ -213,6 +213,18 @@
       "links": []
     },
     {
+      "id": "kartavya-bhavan-planned",
+      "title": "Kartavya Bhavan 4, 5 and 9",
+      "kicker": "Planned",
+      "body": "The plan has ten Kartavya Bhavans, and three are open. Bhavans 4, 5 and 9 are to rise where Shastri, Krishi, Udyog and Nirman Bhawans stand, on both sides of the Path, for the offices now in North and South Block. The exact plots are not published, so these outlines mark the sites, not a survey. Bhavans 6, 7 and 8 (a Defence Enclave) and 10 (on the Raksha Bhawan site) are also planned and are not drawn here.",
+      "links": [
+        {
+          "label": "The Central Vista plan (Government of India)",
+          "href": "https://centralvista.gov.in/know-central-vista-plan.php"
+        }
+      ]
+    },
+    {
       "id": "india-gate",
       "title": "India Gate",
       "kicker": "Kartavya Path",
@@ -260,6 +272,14 @@
     {
       "label": "Kartavya Bhavan (Wikipedia, for Kartavya Bhavan-3 allocation, cross-check)",
       "url": "https://en.wikipedia.org/wiki/Kartavya_Bhavan"
+    },
+    {
+      "label": "Central Vista plan: the ten Common Central Secretariat buildings (Government of India)",
+      "url": "https://centralvista.gov.in/know-central-vista-plan.php"
+    },
+    {
+      "label": "Parliament House, New Delhi (Wikipedia: the new building stands east of the old one)",
+      "url": "https://en.wikipedia.org/wiki/Parliament_House,_New_Delhi"
     }
   ],
   "ministryNote": "Ministry allocations are as announced when each building opened; some ministries may since have moved. Committee links follow the Lok Sabha and Rajya Sabha rules that assign ministries to departmentally related standing committees."

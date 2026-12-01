@@ -145,6 +145,7 @@ const ld = {
   .hero-copy { position: absolute; left: var(--gutter); top: clamp(20px, 6vh, 64px); max-width: 430px; pointer-events: none; z-index: 2; }
   .hero-copy h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); text-shadow: 0 2px 24px rgba(13, 17, 22, 0.9); }
   .hero-copy .lede { color: var(--ink); text-shadow: 0 1px 12px rgba(13, 17, 22, 0.95); }
+  @media (min-width: 1200px) { .hero-copy .lede { max-width: 340px; } }
   .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; pointer-events: auto; }
   .hero-cta .btn { text-decoration: none; display: inline-flex; align-items: center; }
   .hero-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
@@ -236,6 +237,8 @@ const ld = {
   .vista-label.num .k, .vista-label.num .t { display: none; }
   .vista-label.num .n { display: inline; font: 600 0.8rem var(--font-mono); }
   .vista-label.hot, .vista-label.on { z-index: 2; }
+  .vista-label.planned.num { border-style: dashed; border-color: rgba(233, 207, 166, 0.45); background: rgba(13, 17, 22, 0.6); }
+  .vista-label.planned.num .n { font-weight: 500; color: var(--ink-2); }
   .vista-group { position: absolute; left: 0; top: 0; pointer-events: none; font: 500 0.62rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; padding: 2px 6px; }
 </style>
 
