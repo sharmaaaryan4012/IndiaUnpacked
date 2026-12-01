@@ -37,6 +37,23 @@ const pickTitle = { ministry: 'Who holds it to account', committee: 'Who puts th
     </section>
   )}
 
+  {e.basis && e.basis.length > 0 && (
+    <section class="block">
+      <h2>How it is set up</h2>
+      <ul class="rows">
+        {e.basis.map((c) => (
+          <li>
+            <a class="row" href={c.url} rel="noopener" target="_blank">
+              <span class="txt"><span class="t">{c.detail}</span><span class="s">{c.label}</span></span>
+              <span class="tag">source</span>
+              <span class="go" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
   {e.pickedBy.length > 0 && (
     <section class="block">
       <h2>{pickTitle} <span class="count">{deeper}</span></h2>
@@ -86,7 +103,7 @@ const pickTitle = { ministry: 'Who holds it to account', committee: 'Who puts th
     </section>
   )}
 
-  {e.law.length > 0 && (
+  {e.law.length > 0 && !e.basis && (
     <details class="law">
       <summary>Why? The law behind this card</summary>
       <ul>{e.law.map((c) => <li><a href={c.url} rel="noopener">{c.detail}</a><span>{c.label}</span></li>)}</ul>

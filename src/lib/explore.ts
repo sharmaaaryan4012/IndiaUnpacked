@@ -5,6 +5,7 @@ import {
   lokSabha, rajyaSabha, coalitionCounts, type Citation, type Committee,
 } from './data';
 import vista from '../../data/curated/vista.json';
+import basisFile from '../../data/curated/committee-basis.json';
 
 export type Kind = 'post' | 'house' | 'panel' | 'committee' | 'ministry' | 'people';
 export interface Link { href: string; title: string; sub?: string; formal?: boolean; status?: string; party?: string }
@@ -15,7 +16,7 @@ export interface Entry {
   href: string; kind: Kind; eyebrow: string; title: string; lede: string;
   facts: Fact[]; arc?: ArcMember[]; hemi?: 'ls' | 'rs';
   pickedBy: Group[]; decides: Group[]; removedBy: Link[];
-  law: Citation[]; search: string;
+  law: Citation[]; search: string; basis?: Citation[];
 }
 
 const officeHref = (id: string) => `/offices/${id}/`;
@@ -116,7 +117,8 @@ function committeeOrigin(c: Committee): { pickedBy: Group[]; law: Citation[] } {
   }
   if (c.group === 'Financial committees') {
     return { law, pickedBy: [
-      { verb: 'Members elected by', hint: 'Each year, by proportional representation', links: [ls, ...(hasRs ? [rs] : [])] },
+      { verb: 'Lok Sabha members elected by', hint: 'Each year, by proportional representation', links: [ls] },
+      ...(hasRs ? [{ verb: 'Rajya Sabha members nominated by', links: [rs] }] : []),
       { verb: 'Chair appointed by', links: [speaker] },
     ] };
   }
@@ -145,11 +147,13 @@ function committeeEntries(): Entry[] {
     const { gov, total } = governingShare(c);
     const top = split[0];
     const origin = committeeOrigin(c);
-    const mins = ministries.filter((m) => m.committee === c.id);
+    const mins = ministries.filter((m, i, a) => m.committee === c.id && a.findIndex((x) => x.name === m.name) === i);
+    const b = (basisFile.committees as Record<string, { does: string; basis: Citation[] }>)[c.id];
     return {
       href: committeeHref(c.id), kind: 'committee', eyebrow: c.group.replace(/s$/, '').replace(/committees on Bills$/, 'committee on a Bill'),
       title: c.name,
-      lede: mins.length ? `Examines the budgets, Bills and work of ${mins.map((m) => m.name).join(', ')}.` : `${c.members.length} members${c.servicedBy ? `, run by the ${c.servicedBy}` : ''}.`,
+      lede: b ? `${b.does}${mins.length ? ` The ministries it examines include the Ministry of ${mins.map((m) => m.name).join(' and the Ministry of ')}.` : ''}` : `${c.members.length} members${c.servicedBy ? `, run by the ${c.servicedBy}` : ''}.`,
+      basis: b?.basis,
       facts: [
         { value: `${gov} of ${total}`, label: 'members from the governing NDA' },
         { value: String(c.members.length), label: 'members' },
@@ -159,7 +163,7 @@ function committeeEntries(): Entry[] {
       pickedBy: origin.pickedBy,
       decides: mins.length ? [{ verb: 'Examines', links: mins.map((m) => ({ href: `/ministries/${ministrySlug(m.name)}/`, title: `Ministry of ${m.name}` })) }] : [],
       removedBy: [],
-      law: origin.law,
+      law: b?.basis ?? origin.law,
       search: `${c.name} committee ${mins.map((m) => m.name).join(' ')}`,
     };
   });

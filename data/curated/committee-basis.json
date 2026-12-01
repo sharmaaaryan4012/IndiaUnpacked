@@ -1,0 +1,605 @@
+{
+  "note": "Functions summarised from the rules that create each committee. Links go to the official rulebooks published by the Lok Sabha and Rajya Sabha Secretariats.",
+  "committees": {
+    "ls-5": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-45": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-46": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-7": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-9": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-11": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-12": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-13": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-18": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-19": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-23": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-28": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-32": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-47": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-41": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "ls-44": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331C to 331E: departmentally related standing committees; members nominated by the Speaker (21) and the Rajya Sabha Chairman (10)"
+        }
+      ]
+    },
+    "rs-13": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-16": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-14": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-15": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-17": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-18": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-19": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "rs-20": {
+      "does": "Examines the budget requests (Demands for Grants), Bills referred to it and annual reports of the ministries it covers, and reports to both Houses. It does not deal with day-to-day administration.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 268 to 270: department-related standing committees; members nominated by the Chairman (10) and the Speaker (21)"
+        }
+      ]
+    },
+    "ls-26": {
+      "does": "Checks that money Parliament granted was spent legally and as intended, working from the Comptroller and Auditor General's audit reports.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 308 and 309: up to 15 Lok Sabha members elected each year by proportional representation, and up to 7 Rajya Sabha members nominated by that House"
+        }
+      ]
+    },
+    "ls-10": {
+      "does": "Examines the government's spending estimates and suggests economies, better organisation and alternative policies for efficiency.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 310 and 311: up to 30 Lok Sabha members elected each year by proportional representation"
+        }
+      ]
+    },
+    "ls-27": {
+      "does": "Examines the reports and accounts of public sector undertakings, and whether they are run on sound business principles.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 312A and 312B: up to 15 Lok Sabha members elected each year, and up to 7 Rajya Sabha members nominated by that House"
+        }
+      ]
+    },
+    "ls-39": {
+      "does": "Decides how much time the Lok Sabha gives to each Bill and item of business.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 287 and 288: nominated by the Speaker, who chairs it"
+        }
+      ]
+    },
+    "ls-4": {
+      "does": "Considers members' requests for leave of absence and cases of members absent for 60 days or more.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 325 and 326"
+        },
+        {
+          "label": "Constitution of India",
+          "url": "https://legislative.gov.in/constitution-of-india/",
+          "detail": "Art. 101(4): a seat falls vacant after 60 days' absence without permission"
+        }
+      ]
+    },
+    "ls-8": {
+      "does": "Reports on how government measures secure equality, status and dignity for women.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331O and 331P"
+        }
+      ]
+    },
+    "ls-14": {
+      "does": "Tracks promises and undertakings ministers give on the floor of the House and whether they are kept.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 323 and 324: nominated by the Speaker"
+        }
+      ]
+    },
+    "ls-35": {
+      "does": "Handles members' housing, food and other amenities.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Appendix II: House Committee, nominated by the Speaker"
+        }
+      ]
+    },
+    "ls-36": {
+      "does": "Examines which government posts should or should not disqualify someone from being an MP.",
+      "basis": [
+        {
+          "label": "Constitution of India",
+          "url": "https://legislative.gov.in/constitution-of-india/",
+          "detail": "Art. 102(1)(a): holding an office of profit disqualifies an MP unless Parliament exempts it"
+        },
+        {
+          "label": "India Code",
+          "url": "https://www.indiacode.nic.in/",
+          "detail": "Parliament (Prevention of Disqualification) Act, 1959"
+        }
+      ]
+    },
+    "ls-37": {
+      "does": "Makes rules on MPs' salaries, allowances and pensions.",
+      "basis": [
+        {
+          "label": "India Code",
+          "url": "https://www.indiacode.nic.in/",
+          "detail": "Salary, Allowances and Pension of Members of Parliament Act, 1954, s. 9"
+        }
+      ]
+    },
+    "ls-22": {
+      "does": "Examines petitions from the public on Bills and matters of general public interest.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 306 and 307: nominated by the Speaker"
+        }
+      ]
+    },
+    "ls-3": {
+      "does": "Examines questions of breach of privilege referred to it by the House or the Speaker.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 313 and 314: nominated by the Speaker"
+        }
+      ]
+    },
+    "ls-30": {
+      "does": "Checks whether rules, regulations and orders made by the government under Acts of Parliament stay within the powers Parliament gave.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 317 and 318: nominated by the Speaker"
+        }
+      ]
+    },
+    "ls-2": {
+      "does": "Reports on how the government safeguards the interests of Scheduled Castes and Scheduled Tribes, including reservation in services.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rules 331A and 331B"
+        }
+      ]
+    },
+    "ls-79": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-80": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-81": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-82": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-83": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-84": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-86": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-87": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "ls-85": {
+      "does": "Examines one Bill clause by clause, takes evidence, and reports back to the House before the Bill is debated. It stops meeting once it has reported.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in Lok Sabha (17th edition, 2024)",
+          "url": "https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf",
+          "detail": "Rule 254: committees appointed by a motion of the House; Rule 298 for select committees of the Lok Sabha"
+        }
+      ]
+    },
+    "rs-1": {
+      "does": "Decides how much time the Rajya Sabha gives to each Bill and item of business.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rule 30: nominated by the Chairman, who chairs it"
+        }
+      ]
+    },
+    "rs-2": {
+      "does": "Oversees the moral and ethical conduct of members and examines complaints of misconduct.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 286 and 287: nominated by the Chairman"
+        }
+      ]
+    },
+    "rs-3": {
+      "does": "Advises on matters concerning the affairs of the House that the Chairman refers to it.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 278 and 279"
+        }
+      ]
+    },
+    "rs-4": {
+      "does": "Tracks promises and undertakings ministers give in the Rajya Sabha and whether they are kept.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 212A and 212B: nominated by the Chairman"
+        }
+      ]
+    },
+    "rs-5": {
+      "does": "Handles members' housing, food and other amenities.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 212P and 212Q: nominated by the Chairman"
+        }
+      ]
+    },
+    "rs-10": {
+      "does": "Oversees the use of information technology in the Rajya Sabha.",
+      "basis": [
+        {
+          "label": "Rajya Sabha committees (Digital Sansad)",
+          "url": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+          "detail": "Constituted by the Chairman, Rajya Sabha"
+        }
+      ]
+    },
+    "rs-6": {
+      "does": "Oversees how Rajya Sabha members use the MP Local Area Development Scheme.",
+      "basis": [
+        {
+          "label": "Rajya Sabha committees (Digital Sansad)",
+          "url": "https://sansad.in/rs/committees/departmentally-related-standing-committees",
+          "detail": "Constituted by the Chairman, Rajya Sabha"
+        }
+      ]
+    },
+    "rs-7": {
+      "does": "Checks that papers ministers lay before the House comply with the law and were laid on time.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 212H and 212I: nominated by the Chairman"
+        }
+      ]
+    },
+    "rs-8": {
+      "does": "Examines petitions from the public on Bills and matters of general public interest.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rule 147: nominated by the Chairman"
+        }
+      ]
+    },
+    "rs-9": {
+      "does": "Examines questions of breach of privilege referred to it by the House or the Chairman.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rule 192: nominated by the Chairman"
+        }
+      ]
+    },
+    "rs-11": {
+      "does": "Considers changes to the Rajya Sabha's rules of procedure.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rule 217: nominated by the Chairman, who chairs it"
+        }
+      ]
+    },
+    "rs-12": {
+      "does": "Checks whether rules and regulations made under Acts of Parliament stay within the powers Parliament gave.",
+      "basis": [
+        {
+          "label": "Rules of Procedure and Conduct of Business in the Council of States (9th edition)",
+          "url": "https://sansad.in/uploads/English_2052022english_3092021rules_pro_8efbe8ead1.pdf",
+          "detail": "Rules 204 and 205: nominated by the Chairman"
+        }
+      ]
+    }
+  }
+}

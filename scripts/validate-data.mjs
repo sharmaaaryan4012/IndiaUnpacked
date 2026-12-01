@@ -65,6 +65,14 @@ for (const [kind, key] of [['assembly', 'assemblies'], ['council', 'councils']])
   }
 }
 
+// Committees: every committee states what it does and cites the rule or law that creates it.
+const basis = read('curated/committee-basis.json').committees;
+for (const c of comm.committees) {
+  const b = basis[c.id];
+  if (!b) { err(`Committee ${c.id} (${c.name}) has no description or legal basis`); continue; }
+  if (!b.does || !b.basis?.length || b.basis.some((x) => !/^https:\/\//.test(x.url) || !x.detail)) err(`Committee ${c.id}: incomplete basis`);
+}
+
 // Committees: chair present.
 for (const c of comm.committees) {
   if (!c.members.some((m) => m.role === 'chair')) err(`Committee ${c.name} has no chair`);
