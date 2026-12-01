@@ -2,23 +2,21 @@
 import Base from '../layouts/Base.astro';
 import { SITE } from '../lib/data';
 ---
-<Base title="Method" description="How India Unpacked is built: what counts as a source, why it shows titles and not names, where party colour is and is not used, and how often the data is refreshed.">
+<Base title="Method" description="How India Unpacked works: where every number comes from, why offices are shown by title, how formal and real appointments differ, and where party colour is used.">
   <p class="kicker">Method</p>
-  <h1>How this site is built</h1>
+  <h1>How India Unpacked works</h1>
   <h2>Structure, not verdicts</h2>
-  <p>The site shows who elects, selects, appoints and can remove each office, and counts how many selectors come from the governing side. It does not describe any office as captured, biased or independent. Readers draw their own conclusions.</p>
+  <p>Every office is shown with who elects it, who selects it, who formally appoints it and who can remove it, along with how many of the people choosing sit on the governing side. The structure is laid out in full; the judgement is yours.</p>
   <h2>Every link is cited</h2>
-  <p>Each arrow on the appointment graph carries the Article of the Constitution or the section of the Act that creates it. The build fails if an arrow has no citation. Where a rule is before the courts or only proposed, the arrow is marked as such.</p>
+  <p>Each arrow carries the Article of the Constitution or the section of the Act that creates it. Rules before the courts and rules only proposed are marked as such.</p>
   <h2>Formal and effective appointment</h2>
-  <p>The President formally appoints most of the posts here, but acts on the advice of the Council of Ministers (Article 74). Where a panel or the government actually makes the choice, the site shows both: the panel's choice as a solid line and the President's formal appointment as a dotted one.</p>
+  <p>The President formally appoints most of these posts, on the advice of the Council of Ministers (Article 74). Where a panel or the government actually makes the choice, both are drawn: the real choice as a solid line, the President's signature as a dotted one.</p>
   <h2>Titles, not names</h2>
-  <p>Offices are shown by title. Seats are shown by party and constituency. The site uses officeholders' seats only to place a dot in the right chamber; it does not publish their names.</p>
+  <p>Offices are shown by title. Seats are shown by party and constituency, never by the name of the person holding them.</p>
   <h2>Where party colour appears</h2>
-  <p>Party colour is used only for elected and political offices: Members of Parliament, ministers, presiding officers and the party leading each state government. Judges, the Election Commission, the CAG, commissions and other independent posts are always drawn without party colour.</p>
+  <p>Only on elected and political offices: Members of Parliament, ministers, presiding officers and the party leading each state government. Judges, the Election Commission, the CAG and other independent posts are always drawn without party colour.</p>
   <h2>Where the numbers come from</h2>
-  <p>The Election Commission publishes election results but not the current strength of each House after by-elections, resignations and defections. Current seats come from the Lok Sabha and Rajya Sabha Secretariats through Digital Sansad, and committee rosters from the same Secretariats. Each count shows the date it was fetched. Coalition membership is not an official status, so it is compiled from party announcements and listed on the <a href="/sources/">Sources</a> page.</p>
-  <h2>What is not finished</h2>
-  <p>State Assembly and Council strength comes from each House's own roll, on its website or its page of the National e-Vidhan Application, which the House's secretariat maintains. A few Houses publish no usable roll; those chambers are drawn without party colour and say why. Links to central Acts point to India Code until section-level links are added.</p>
+  <p>Seats and committee rosters come from the Lok Sabha and Rajya Sabha Secretariats through Digital Sansad, the only official count that tracks by-elections, resignations and defections. State Assembly and Council strength comes from each House's own roll, on its website or on the National e-Vidhan Application. Every count is dated. Coalition membership is a political arrangement, so it is compiled from party announcements, each listed on the <a href="/sources/">Sources</a> page.</p>
   <h2>Corrections</h2>
-  <p>If something is wrong, get in touch through <a href={SITE.portfolio}>saaryan.com</a> with the page and the official source, and it will be fixed and dated.</p>
+  <p>Spotted something wrong? Get in touch through <a href={SITE.portfolio}>saaryan.com</a> with the page and the official source, and it will be fixed and dated.</p>
 </Base>

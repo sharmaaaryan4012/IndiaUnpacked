@@ -1,33 +1,36 @@
 import type { APIRoute } from 'astro';
-import { SITE, nodes, states, lokSabha, rajyaSabha, coalitionCounts, houseMeta } from '../lib/data';
+import { SITE } from '../lib/data';
+import { header } from '../lib/llms';
+
 export const GET: APIRoute = ({ site }) => {
   const u = (p: string) => new URL(p, site).href;
-  const c = (s: typeof lokSabha) => coalitionCounts(s).map((x) => `${x.coalition}: ${x.count}`).join(', ');
-  const body = `# ${SITE.name}
+  const body = `${header(u)}
 
-> ${SITE.description}
+## Explore
+- [Central Vista in 3D](${u('/')}): spin Raisina Hill and tap Rashtrapati Bhavan, Parliament, the Supreme Court, Seva Teerth or a Kartavya Bhavan to start
+- [The chain](${u('/chain/')}): animated graph of who elects, selects, appoints and can remove each top office
+- [Parliament, seat by seat](${u('/parliament/')}): both Houses by party; pick a committee and its members rise out of the chamber
+- [Committees](${u('/committees/')}): every committee and selection panel with its party split and the rule that created it
+- [States and union territories](${u('/states/')}): seats in Parliament, the Assembly and Council by party, and the state's appointment chain
+- [Delimitation](${u('/delimitation/')}): the Commission proposed by the Delimitation (Second) Bill, 2026, and seats state by state
+- [Glossary](${u('/glossary/')}): collegium, LoP, special majority and more, each with its Article
+- [Full description](${u('/llms-full.txt')}): every office, committee, ministry and state in one plain-text file
 
-Built by Aaryan Sharma (${SITE.portfolio}). Offices are shown by title, not by officeholder name. Party colour is used only for political offices. Every appointment link cites an Article of the Constitution or a section of an Act.
+## Key features
+- Every office has its own page: who picks it, what it picks, who can remove it, and the law behind each link
+- Committee members rise from their real seats in the Lok Sabha and Rajya Sabha seat maps
+- Each ministry links to the committee that scrutinises it, and on to the MPs on that committee
+- Search across offices, committees, ministries and states (press /)
+- Works on phones
 
-Current strength (from the Lok Sabha and Rajya Sabha Secretariats, fetched ${houseMeta.ls.fetchedOn}):
-- Lok Sabha (543): ${c(lokSabha)}
-- Rajya Sabha (245): ${c(rajyaSabha)}
+## Sources
+- [Sources and method](${u('/sources/')}): the Constitution, central Acts, the Lok Sabha and Rajya Sabha Secretariats, state legislature rolls and PRS Legislative Research
+- [How it works](${u('/about/')})
 
-## Main pages
-- [Central Vista in 3D](${u('/')}): start here
-- [The chain](${u('/chain/')}): animated graph of election, selection, appointment and removal
-- [Parliament, seat by seat](${u('/parliament/')}): both Houses by party; committees rise from their seats
-- [Committees](${u('/committees/')}): every parliamentary committee and statutory selection panel with its party split
-- [States and union territories](${u('/states/')}): seats, legislatures and appointment chains
-- [Delimitation](${u('/delimitation/')}): the Commission proposed by the Delimitation (Second) Bill, 2026, state by state
-- [Glossary](${u('/glossary/')}): plain-English meanings with the Article behind each
-- [Sources](${u('/sources/')}) and [Method](${u('/about/')})
-
-## Offices
-${nodes.map((n) => `- [${n.title}](${u(`/offices/${n.id}/`)})`).join('\n')}
-
-## States and union territories
-${states.map((s) => `- [${s.name}](${u(`/states/${s.slug}/`)})`).join('\n')}
+## About the maker
+- [Aaryan Sharma, portfolio](${SITE.portfolio})
+- [GitHub](https://github.com/sharmaaaryan4012)
+- [LinkedIn](https://www.linkedin.com/in/sharmaaaryan)
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

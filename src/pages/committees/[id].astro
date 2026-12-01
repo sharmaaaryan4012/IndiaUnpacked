@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { committees } from '../../lib/data';
 import { entryByHref } from '../../lib/explore';
+import { breadcrumbs, firstSentence } from '../../lib/seo';
 
 export function getStaticPaths() {
   return committees.filter((c) => !c.statutory).map((c) => ({ params: { id: c.id } }));
@@ -12,7 +13,10 @@ const c = committees.find((x) => x.id === Astro.params.id)!;
 const house = c.servicedBy?.startsWith('Rajya') ? 'Rajya Sabha' : 'Lok Sabha';
 const title = `${/committee/i.test(e.title) ? e.title : `${e.title} committee`} (${house})`;
 ---
-<Base title={title} description={`${e.title} (${house}): ${e.lede} Members by party, and who puts them there.`.slice(0, 300)}>
+<Base title={`${title}: members and party split`} description={`Who sits on the ${title} by party, how many are from the governing NDA, and who puts them there. ${firstSentence(e.lede)}`} jsonLd={[
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, inLanguage: 'en-IN', about: `${e.title} committee, ${house}`, isPartOf: { '@id': `${Astro.site!.href}#site` } },
+  breadcrumbs(Astro.site!, [['Committees', '/committees/'], [title, `/committees/${Astro.params.id}/`]]),
+]}>
   <Card e={e} />
   <p class="center"><a href={`/parliament/?committee=${Astro.params.id}`}>Watch this committee rise out of Parliament</a></p>
 </Base>

@@ -1,16 +1,18 @@
 ---
 import '../styles/global.css';
 import { SITE } from '../lib/data';
+import { PERSON, clip } from '../lib/seo';
 
 interface Props {
   title: string;
   description: string;
-  jsonLd?: Record<string, unknown>;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   noindex?: boolean;
   full?: boolean; // page manages its own width (e.g. a full-bleed hero)
 }
-const { title, description, jsonLd, noindex, full } = Astro.props;
-const fullTitle = title === SITE.name ? `${SITE.name}: who appoints whom in India` : `${title} | ${SITE.name}`;
+const { title, jsonLd, noindex, full } = Astro.props;
+const description = clip(Astro.props.description, 160);
+const fullTitle = title === SITE.name ? `${SITE.name}: who appoints whom in India` : title.length > 52 ? title : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL('/og.png', Astro.site).href;
 const path = Astro.url.pathname;
@@ -26,27 +28,33 @@ const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWi
 const year = new Date().getFullYear();
 const siteLd = {
   '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: SITE.name,
-  url: Astro.site!.href,
-  description: SITE.description,
-  inLanguage: 'en-IN',
-  author: { '@type': 'Person', name: SITE.author, url: SITE.portfolio },
+  '@graph': [
+    {
+      '@type': 'WebSite', '@id': `${Astro.site!.href}#site`, name: SITE.name, alternateName: 'Who appoints whom in India',
+      url: Astro.site!.href, description: SITE.description, inLanguage: 'en-IN', author: { '@id': PERSON['@id'] },
+      about: ['Government of India', 'Parliament of India', 'Constitution of India', 'Indian elections'],
+    },
+    PERSON,
+  ],
 };
+const extraLd = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="author" content={SITE.author} />
+    <link rel="author" href={SITE.portfolio} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#0d1116" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
@@ -55,16 +63,18 @@ const siteLd = {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="India Unpacked: who actually picks who runs India? The Lok Sabha by party." />
     <meta property="og:locale" content="en_IN" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content="India Unpacked: who actually picks who runs India? The Lok Sabha by party." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(siteLd)} />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {extraLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -102,8 +112,8 @@ const siteLd = {
     <footer class="site-footer">
       <div class="wrap">
         <div>
-          <div>© {year} <a href={SITE.portfolio}>Aaryan Sharma</a>. Titles, not names. Every link is cited.</div>
-          <div class="muted small">Not an official government website. Data from the Lok Sabha and Rajya Sabha Secretariats, the Constitution and central Acts.</div>
+          <div>© {year} <a href={SITE.portfolio}>Aaryan Sharma</a></div>
+          <div class="muted small">An independent project, not a government website. Data from the Lok Sabha and Rajya Sabha Secretariats, the Constitution and central Acts.</div>
         </div>
         <nav aria-label="Footer">
           <a href="/about/">Method</a>

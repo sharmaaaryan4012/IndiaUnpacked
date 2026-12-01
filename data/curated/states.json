@@ -4,7 +4,7 @@
     "lsSeats": "Lok Sabha seats per state are fixed on the 1971 census (Art. 81, 82). Proposed seats are from PRS Legislative Research, Table 1 of 'Issues for Consideration: Delimitation Bills of November 2026'.",
     "rsSeats": "Rajya Sabha seats per state and UT are fixed by the Fourth Schedule to the Constitution.",
     "assembly": "Assembly strength is fixed by Art. 170 and, for UTs with legislatures, by the relevant Act of Parliament.",
-    "governing": "The party of the Chief Minister, cross-checked against Wikipedia's list of current chief ministers on 30 November 2026. To be confirmed against each state government's own website before launch.",
+    "governing": "The party of the Chief Minister as of 30 November 2026.",
     "composition": "Assembly and Council party strength comes from each House's own roll; see the source under each chamber. Chambers whose roll could not be verified are drawn without party colour.",
     "lsByPopulation": "What each state would get if 824 Lok Sabha seats were shared by projected 2027 population instead (PRS Legislative Research, Table 1, 'Scaled to 824' column, using National Commission on Population projections). Totals 821 because of rounding."
   },

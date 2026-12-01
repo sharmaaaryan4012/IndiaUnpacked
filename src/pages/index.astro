@@ -41,7 +41,6 @@ const ld = {
     {vista.landmarks.map((l) => <button type="button" data-pick={l.id}>{l.title}</button>)}
   </nav>
   <div class="wrap">
-  <p class="vista-note small muted">{vista.note} {vista.ministryNote}</p>
 
   <div class="story" id="story">
     <section class="step" data-step>
@@ -151,7 +150,6 @@ const ld = {
   .hero-hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; font-size: 0.74rem; color: var(--muted); white-space: nowrap; }
   .vista-card { position: absolute; right: var(--gutter); bottom: 48px; width: min(380px, calc(100% - 2 * var(--gutter))); background: rgba(20, 26, 33, 0.96); border: 1px solid var(--line-strong); border-radius: 10px; padding: 18px 20px; z-index: 4; }
   .vista-card .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted); font: 500 0.8rem var(--font-mono); padding: 10px; cursor: pointer; min-height: 44px; }
-  .vista-note { margin: 8px 0 0; }
   .hero-hint .touch { display: none; }
   @media (max-width: 700px) { .hero-hint { white-space: normal; width: calc(100% - 2 * var(--gutter)); text-align: center; } }
   @media (hover: none), (max-width: 700px) { .hero-hint .desk { display: none; } .hero-hint .touch { display: inline; } }

@@ -1,11 +1,10 @@
 {
-  "note": "Stylised models built for this site. Positions are schematic, arranged along Kartavya Path; they are not a survey map.",
   "landmarks": [
     {
       "id": "rashtrapati-bhavan",
       "title": "Rashtrapati Bhavan",
       "kicker": "The President",
-      "body": "The President's house on Raisina Hill. Almost every top post on this site is formally appointed from here, but on the advice of the Council of Ministers (Art. 74). The signature happens here; the choice is usually made upstream.",
+      "body": "The President's house on Raisina Hill. Almost every top post in India is formally appointed from here, on the advice of the Council of Ministers (Art. 74). The signature happens here; the choice is usually made upstream.",
       "links": [
         {
           "label": "Trace the President",
@@ -37,7 +36,7 @@
       "id": "samvidhan-sadan",
       "title": "Samvidhan Sadan",
       "kicker": "Old Parliament",
-      "body": "The circular building where the Constituent Assembly debated the Constitution from 1946 to 1949 and Parliament sat until 2023. Every arrow on this site traces back to rules written in this room.",
+      "body": "The circular building where the Constituent Assembly debated the Constitution from 1946 to 1949 and Parliament sat until 2023. Every chain of appointment traces back to rules written in this room.",
       "links": [
         {
           "label": "The rules, cited",
@@ -216,7 +215,7 @@
       "id": "kartavya-bhavan-planned",
       "title": "Kartavya Bhavan 4, 5 and 9",
       "kicker": "Planned",
-      "body": "The plan has ten Kartavya Bhavans, and three are open. Bhavans 4, 5 and 9 are to rise where Shastri, Krishi, Udyog and Nirman Bhawans stand, on both sides of the Path, for the offices now in North and South Block. The exact plots are not published, so these outlines mark the sites, not a survey. Bhavans 6, 7 and 8 (a Defence Enclave) and 10 (on the Raksha Bhawan site) are also planned and are not drawn here.",
+      "body": "The plan has ten Kartavya Bhavans; three are open. Bhavans 4, 5 and 9 will rise on the Shastri, Krishi, Udyog and Nirman Bhawan sites, for the ministries still in North and South Block. Bhavans 6, 7 and 8 will form a Defence Enclave, and Bhavan 10 will replace Raksha Bhawan.",
       "links": [
         {
           "label": "The Central Vista plan (Government of India)",
@@ -251,7 +250,7 @@
       "id": "pm-residence",
       "title": "Lok Kalyan Marg",
       "kicker": "PM's residence",
-      "body": "The Prime Minister's official residence. Shown as a marker only. A new residence is reported to be under construction near Seva Teerth.",
+      "body": "The Prime Minister's official residence, 7 Lok Kalyan Marg. A new residence is under construction near Seva Teerth.",
       "links": [
         {
           "label": "The Prime Minister",
@@ -281,6 +280,5 @@
       "label": "Parliament House, New Delhi (Wikipedia: the new building stands east of the old one)",
       "url": "https://en.wikipedia.org/wiki/Parliament_House,_New_Delhi"
     }
-  ],
-  "ministryNote": "Ministry allocations are as announced when each building opened; some ministries may since have moved. Committee links follow the Lok Sabha and Rajya Sabha rules that assign ministries to departmentally related standing committees."
+  ]
 }

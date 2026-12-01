@@ -2,12 +2,16 @@
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { entries } from '../../lib/explore';
+import { breadcrumbs, firstSentence } from '../../lib/seo';
 
 export function getStaticPaths() {
   return entries.filter((e) => e.kind === 'ministry').map((e) => ({ params: { slug: e.href.split('/')[2] } }));
 }
 const e = entries.find((x) => x.href === `/ministries/${Astro.params.slug}/`)!;
 ---
-<Base title={e.title} description={`${e.title}: ${e.lede}`.slice(0, 300)}>
+<Base title={`${e.title}: who holds it to account`} description={`Which parliamentary committee examines the ${e.title}, Government of India, and which MPs sit on it, by party. ${firstSentence(e.lede)}`} jsonLd={[
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: e.title, inLanguage: 'en-IN', about: { '@type': 'GovernmentOrganization', name: e.title, parentOrganization: { '@type': 'GovernmentOrganization', name: 'Government of India' } }, isPartOf: { '@id': `${Astro.site!.href}#site` } },
+  breadcrumbs(Astro.site!, [['Committees', '/committees/'], [e.title, e.href]]),
+]}>
   <Card e={e} />
 </Base>

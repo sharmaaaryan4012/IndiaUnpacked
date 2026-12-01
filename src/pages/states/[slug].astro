@@ -6,6 +6,7 @@ import {
   states, party, lokSabha, rajyaSabha, orderSeats, partyCounts, stateTemplate, statesFile, cite, coalitions,
   VACANT, type Seat, type Party, assemblySeats, councilSeats, assemblyRoll, councilRoll, assemblyUnverified, assembliesFile,
 } from '../../lib/data';
+import { breadcrumbs } from '../../lib/seo';
 
 export function getStaticPaths() {
   return states.map((s) => ({ params: { slug: s.slug } }));
@@ -35,9 +36,12 @@ const align = (c: string) => (c === 'nda' ? 'part of the NDA' : c === 'india' ? 
 const gap = s.lsByPopulation != null ? s.lsProposed - s.lsByPopulation : 0;
 const oneLine = `${s.name} sends ${s.ls} MPs to the Lok Sabha${s.rs ? ` and ${s.rs} to the Rajya Sabha` : ''}. Under the delimitation Bills it would get ${s.lsProposed}, ${gap > 0 ? `${gap} more than` : gap < 0 ? `${-gap} fewer than` : 'about what'} its 2027 population alone would give${gap === 0 ? '' : ''}.`;
 const kind = s.type === 'state' ? 'State' : 'Union territory';
-const desc = `${s.name}: ${s.ls} Lok Sabha seats${s.rs ? `, ${s.rs} Rajya Sabha` : ''}${s.assembly ? `, an Assembly of ${s.assembly}` : ''}${s.council ? ` and a Legislative Council of ${s.council}` : ''}. Who governs, and how the Governor, Chief Minister and State Election Commissioner are chosen.`;
+const desc = `Who governs ${s.name}, how its Governor and Chief Minister are chosen, and its seats by party: ${s.ls} Lok Sabha seats${s.rs ? `, ${s.rs} Rajya Sabha` : ''}${s.assembly ? `, an Assembly of ${s.assembly}` : ''}${s.council ? ` and a Legislative Council of ${s.council}` : ''}. Who governs, and how the Governor, Chief Minister and State Election Commissioner are chosen.`;
 ---
-<Base title={`${s.name}: who governs and who appoints`} description={desc}>
+<Base title={`${s.name}: MPs, MLAs and who appoints whom`} description={desc} jsonLd={[
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: `${s.name}: who governs and who appoints`, inLanguage: 'en-IN', about: { '@type': isState ? 'State' : 'AdministrativeArea', name: s.name, containedInPlace: { '@type': 'Country', name: 'India' } }, isPartOf: { '@id': `${Astro.site!.href}#site` } },
+  breadcrumbs(Astro.site!, [['States', '/states/'], [s.name, `/states/${s.slug}/`]]),
+]}>
   <p class="kicker"><a href="/states/">States</a> / {kind}</p>
   <h1>{s.name}</h1>
   {s.nameNote && <p class="small muted">{s.nameNote} {s.nameSource && <a href={s.nameSource.url}>Source</a>}</p>}
@@ -56,7 +60,7 @@ const desc = `${s.name}: ${s.ls} Lok Sabha seats${s.rs ? `, ${s.rs} Rajya Sabha`
     {s.assemblyNominated && <><dt>Nominated MLAs</dt><dd>{s.assemblyNominated}</dd></>}
     {s.council && <><dt><Term id="legislative-council">Legislative Council</Term></dt><dd>{s.council} members; one of only six states with an upper house</dd></>}
   </dl>
-  {gov && <p class="asof">Chief Minister's party: <a href={statesFile.governingSource.url}>cross-checked source</a>, 30 November 2026. To be confirmed against the state government's own site.</p>}
+  {gov && <p class="asof">Chief Minister's party as of 30 November 2026 (<a href={statesFile.governingSource.url}>source</a>).</p>}
 
   <h2>Members of Parliament from {s.name}</h2>
   <div class="cols-2">

@@ -3,14 +3,21 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { nodes, SITE } from '../../lib/data';
 import { entryByHref } from '../../lib/explore';
+import { breadcrumbs, firstSentence } from '../../lib/seo';
 
 export function getStaticPaths() {
   return nodes.map((n) => ({ params: { id: n.id } }));
 }
 const e = entryByHref(`/offices/${Astro.params.id}/`)!;
-const desc = `${e.title}: ${e.lede} Who picks it, what it picks and who can remove it, with the law behind each link.`.slice(0, 300);
-const ld = { '@context': 'https://schema.org', '@type': 'WebPage', name: e.title, description: desc, isPartOf: { '@type': 'WebSite', name: SITE.name, url: Astro.site!.href } };
+const title = e.kind === 'post' ? `Who appoints the ${e.title}?` : e.kind === 'panel' ? `${e.title}: who sits on it` : e.kind === 'house' ? `${e.title}: who fills it` : e.title;
+const desc = e.kind === 'panel'
+  ? `Who sits on the ${e.title}, how many come from the governing side, and what it picks, with the law behind each link. ${firstSentence(e.lede)}`
+  : `Who picks the ${e.title} in India, what it decides and who can remove it, with the Article or Act behind each link. ${firstSentence(e.lede)}`;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description: desc, inLanguage: 'en-IN', about: e.title, isPartOf: { '@id': `${Astro.site!.href}#site` } },
+  breadcrumbs(Astro.site!, [['The chain', '/chain/'], [e.title, `/offices/${Astro.params.id}/`]]),
+];
 ---
-<Base title={e.title} description={desc} jsonLd={ld}>
+<Base title={title} description={desc} jsonLd={ld}>
   <Card e={e} />
 </Base>
