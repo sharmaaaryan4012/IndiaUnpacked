@@ -167,6 +167,10 @@ function committeeEntries(): Entry[] {
 
 function ministryEntries(): Entry[] {
   const seen = new Set<string>();
+  const where = (name: string) => {
+    const b = [...new Set(ministries.filter((x) => x.name === name).map((x) => x.building))];
+    return b.length > 1 ? `${b.join(' or ')}` : b[0];
+  };
   return ministries.filter((m) => !seen.has(m.name) && seen.add(m.name)).map((m) => {
     const c = committees.find((x) => x.id === m.committee)!;
     const { gov, total } = governingShare(c);
@@ -175,7 +179,7 @@ function ministryEntries(): Entry[] {
       lede: `Run by a Union minister. Its budget and Bills go to the ${c.name} committee, whose members are drawn below by party.`,
       facts: [
         { value: `${gov} of ${total}`, label: 'committee members from the governing NDA' },
-        { value: m.building, label: 'where it sits' },
+        { value: where(m.name), label: where(m.name).includes(' or ') ? 'where it sits (announced for the pair)' : 'where it sits' },
       ],
       arc: membersArc(c),
       pickedBy: [

@@ -225,7 +225,7 @@ function marker() {
 }
 
 // ---------- Scene ----------
-const PRIORITY = ['new-parliament', 'rashtrapati-bhavan', 'supreme-court', 'india-gate', 'seva-teerth', 'kartavya-bhavan-1-2', 'kartavya-bhavan-3', 'north-south-block', 'samvidhan-sadan', 'pm-residence'];
+const PRIORITY = ['new-parliament', 'rashtrapati-bhavan', 'supreme-court', 'india-gate', 'seva-teerth', 'kartavya-bhavan-1', 'kartavya-bhavan-2', 'kartavya-bhavan-3', 'north-south-block', 'samvidhan-sadan', 'pm-residence'];
 
 export function mountVista(o: VistaOptions) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -303,13 +303,10 @@ export function mountVista(o: VistaOptions) {
     'new-parliament': place(newParliament(), 'new-parliament', -24, -32),
     'samvidhan-sadan': place(samvidhanSadan(), 'samvidhan-sadan', -42, -38),
     'seva-teerth': place(sevaTeerth(), 'seva-teerth', -46, 30),
-    // Three separate, evenly spaced buildings south of Kartavya Path; 1 and 2 share one card.
-    'kartavya-bhavan-3': place(kartavyaBhavan(), 'kartavya-bhavan-3', -16, 26),
-    'kartavya-bhavan-1-2': (() => {
-      const g = new THREE.Group();
-      const a = kartavyaBhavan(); a.position.x = -9; const b = kartavyaBhavan(); b.position.x = 9;
-      g.add(a, b); return place(g, 'kartavya-bhavan-1-2', 11, 26);
-    })(),
+    // Three separate buildings, each in its own block between the cross roads, with clear setbacks.
+    'kartavya-bhavan-3': place(kartavyaBhavan(), 'kartavya-bhavan-3', -20, 26),
+    'kartavya-bhavan-1': place(kartavyaBhavan(), 'kartavya-bhavan-1', 4, 26),
+    'kartavya-bhavan-2': place(kartavyaBhavan(), 'kartavya-bhavan-2', 28, 26),
     'india-gate': place(indiaGate(), 'india-gate', 46, 0, Math.PI / 2),
     'supreme-court': place(supremeCourt(), 'supreme-court', 62, 30),
     'pm-residence': place(marker(), 'pm-residence', -86, 46),

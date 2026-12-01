@@ -107,10 +107,63 @@
       "links": []
     },
     {
-      "id": "kartavya-bhavan-1-2",
-      "title": "Kartavya Bhavan-1 and 2",
+      "id": "kartavya-bhavan-1",
+      "title": "Kartavya Bhavan-1",
       "kicker": "Ministries",
-      "body": "Opened on 13 February 2026, alongside Seva Teerth. Each ministry here is examined by a parliamentary committee. Tap one to watch it rise.",
+      "body": "Opened on 13 February 2026 with Kartavya Bhavan-2 and Seva Teerth. The ministries below were announced for the two buildings together. Each is examined by a parliamentary committee: pick one to follow it.",
+      "ministries": [
+        [
+          "Finance",
+          "ls-12"
+        ],
+        [
+          "Defence",
+          "ls-7"
+        ],
+        [
+          "Health and Family Welfare",
+          "rs-14"
+        ],
+        [
+          "Corporate Affairs",
+          "ls-12"
+        ],
+        [
+          "Education",
+          "rs-16"
+        ],
+        [
+          "Culture",
+          "rs-20"
+        ],
+        [
+          "Law and Justice",
+          "rs-18"
+        ],
+        [
+          "Information and Broadcasting",
+          "ls-18"
+        ],
+        [
+          "Agriculture and Farmers Welfare",
+          "ls-5"
+        ],
+        [
+          "Chemicals and Fertilizers",
+          "ls-45"
+        ],
+        [
+          "Tribal Affairs",
+          "ls-47"
+        ]
+      ],
+      "links": []
+    },
+    {
+      "id": "kartavya-bhavan-2",
+      "title": "Kartavya Bhavan-2",
+      "kicker": "Ministries",
+      "body": "Opened on 13 February 2026 with Kartavya Bhavan-1 and Seva Teerth. The ministries below were announced for the two buildings together. Each is examined by a parliamentary committee: pick one to follow it.",
       "ministries": [
         [
           "Finance",
