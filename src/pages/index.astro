@@ -205,10 +205,12 @@ const ld = {
   .hero-copy { transition: opacity 400ms ease; }
   .hero.focused .hero-copy { opacity: 0; }
   .hero.focused .hero-copy .hero-cta { pointer-events: none; }
-  .vista-label { position: absolute; left: 0; top: 0; pointer-events: auto; background: rgba(13, 17, 22, 0.82); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; padding: 5px 11px; font: 600 0.78rem var(--font-sans); white-space: nowrap; cursor: pointer; transition: border-color 150ms, background 150ms; }
-  .vista-label .k { display: block; font: 500 0.62rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--red-sandstone); }
-  .vista-label:hover, .vista-label.on { border-color: var(--red-sandstone); background: rgba(40, 26, 16, 0.92); }
-  @media (max-width: 700px) { .vista-label { padding: 4px 8px; font-size: 0.7rem; } .vista-label .k { display: none; } }
+  .vista-label { position: absolute; left: 0; top: 0; pointer-events: auto; display: flex; flex-direction: column; align-items: center; gap: 1px; background: rgba(13, 17, 22, 0.88); color: var(--ink); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 8px; padding: 5px 10px 6px; font: 600 0.76rem var(--font-sans); white-space: nowrap; cursor: pointer; transition: border-color 150ms, background 150ms; }
+  .vista-label::after { content: ''; position: absolute; left: 50%; bottom: -5px; width: 1px; height: 5px; background: rgba(255, 255, 255, 0.25); }
+  .vista-label .k { font: 500 0.58rem var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--red-sandstone); max-height: 0; overflow: hidden; opacity: 0; transition: max-height 160ms ease, opacity 160ms ease; }
+  .vista-label:hover .k, .vista-label.on .k, .vista-label.hot .k { max-height: 1.2em; opacity: 1; }
+  .vista-label:hover, .vista-label.on, .vista-label.hot { border-color: var(--red-sandstone); background: rgba(28, 22, 16, 0.95); }
+  @media (max-width: 700px) { .vista-label { padding: 4px 8px; font-size: 0.68rem; } }
 </style>
 
 <script>

@@ -39,104 +39,167 @@ function dome(r: number, m: THREE.Material, x = 0, y = 0, z = 0) {
 }
 
 // ---------- Buildings ----------
+// Rows of lit windows on both long faces of a block, as one instanced mesh per facade.
+const WIN = new THREE.MeshStandardMaterial({ color: 0x2a1f12, emissive: 0xffb45e, emissiveIntensity: 0.7, roughness: 0.5 });
+WIN.userData.noGlow = true;
+function windows(w: number, d: number, y0: number, floors: number, cx = 0, cz = 0, step = 0.95) {
+  const cols = Math.max(1, Math.floor((w - 1) / step));
+  const geo = new THREE.BoxGeometry(0.34, 0.46, 0.05);
+  const mesh = new THREE.InstancedMesh(geo, WIN, cols * floors * 2);
+  const m4 = new THREE.Matrix4(); let k = 0;
+  for (const side of [-1, 1]) for (let f = 0; f < floors; f++) for (let c = 0; c < cols; c++) {
+    // Leave a few windows dark so the facade reads as lived-in, not a pattern.
+    const lit = ((c * 7 + f * 3 + (side > 0 ? 5 : 0)) % 5) !== 0;
+    m4.makeTranslation(cx - w / 2 + 0.5 + (c + 0.5) * ((w - 1) / cols), y0 + 0.55 + f * 0.95, cz + side * (d / 2 + 0.03));
+    if (!lit) m4.scale(new THREE.Vector3(0.001, 0.001, 0.001));
+    mesh.setMatrixAt(k++, m4);
+  }
+  return mesh;
+}
+// A two-tone Lutyens block: red sandstone base course, buff upper storeys, thin cornice.
+function lutyens(w: number, h: number, d: number, x = 0, y = 0, z = 0) {
+  const g = new THREE.Group();
+  g.add(box(w, h * 0.32, d, mat(C.red), x, y, z));
+  g.add(box(w, h * 0.68, d, mat(C.sand), x, y + h * 0.32, z));
+  g.add(box(w + 0.3, 0.18, d + 0.3, mat(0xf2dcc0), x, y + h - 0.05, z));
+  return g;
+}
+function colonnade(n: number, spacing: number, h: number, x0: number, y: number, z: number, alongX = true) {
+  const g = new THREE.Group(); const col = mat(0xf2dcc0);
+  for (let i = 0; i < n; i++) {
+    const o = (i - (n - 1) / 2) * spacing;
+    g.add(cyl(0.2, 0.22, h, col, 10, alongX ? x0 + o : x0, y, alongX ? z : z + o));
+  }
+  g.add(box(alongX ? n * spacing : 0.9, 0.35, alongX ? 0.9 : n * spacing, col, x0, y + h, z));
+  return g;
+}
+function chhatri(x: number, y: number, z: number, r = 0.7) {
+  const g = new THREE.Group(); const s = mat(C.sand), dm = mat(C.dome, 0.6);
+  for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(cyl(0.07, 0.07, 0.9, s, 6, x + a * r * 0.6, y, z + b * r * 0.6));
+  g.add(box(r * 1.7, 0.12, r * 1.7, s, x, y + 0.9, z));
+  g.add(dome(r * 0.75, dm, x, y + 1.02, z));
+  return g;
+}
+
+// ---------- Buildings ----------
 function rashtrapatiBhavan() {
   const g = new THREE.Group();
-  const sand = mat(C.sand), red = mat(C.red), dm = mat(C.dome, 0.6);
-  g.add(box(34, 1.2, 16, red));                 // red sandstone plinth
-  g.add(box(30, 3, 9, sand, 0, 1.2, 0));        // main block
-  g.add(box(6, 3, 15, sand, -12, 1.2, 0));      // wings
-  g.add(box(6, 3, 15, sand, 12, 1.2, 0));
-  g.add(box(12, 3.4, 3, sand, 0, 1.2, 5.2));    // forecourt colonnade
-  for (let i = -5; i <= 5; i++) g.add(cyl(0.22, 0.22, 3.2, mat(0xf2dcc0), 8, i * 1.1, 1.2, 6.9));
-  g.add(cyl(3.2, 3.4, 2.4, sand, 32, 0, 4.2, 0)); // drum
-  g.add(dome(3.3, dm, 0, 6.6, 0));
-  g.add(cyl(0.15, 0.15, 1.6, mat(C.gold, 0.4), 8, 0, 9.8, 0));
-  for (const x of [-12, 12]) for (const z of [-5.5, 5.5]) { g.add(cyl(0.7, 0.7, 1, sand, 12, x, 4.2, z)); g.add(dome(0.75, dm, x, 5.2, z)); }
+  g.add(box(38, 1.2, 19, mat(C.red)));                                   // plinth
+  g.add(lutyens(32, 3.6, 7, 0, 1.2, 1.5));                              // east range
+  g.add(lutyens(7, 3.6, 18, -13.5, 1.2, 0), lutyens(7, 3.6, 18, 13.5, 1.2, 0)); // north and south wings
+  g.add(lutyens(13, 4.4, 11, 0, 1.2, -1));                              // central block
+  g.add(colonnade(12, 1.05, 3.4, 0, 1.2, 5.8));                          // the great east colonnade
+  g.add(box(14, 0.5, 2.4, mat(0xf2dcc0), 0, 4.9, 5.4));
+  g.add(cyl(3.3, 3.5, 1.4, mat(C.sand), 40, 0, 5.6, -1));               // drum
+  for (let i = 0; i < 20; i++) { const a = (i / 20) * Math.PI * 2; g.add(cyl(0.12, 0.12, 1.3, mat(0xf2dcc0), 6, Math.cos(a) * 3.55, 5.6, -1 + Math.sin(a) * 3.55)); }
+  g.add(box(7.6, 0.2, 7.6, mat(0xf2dcc0), 0, 6.9, -1));
+  g.add(dome(3.3, mat(C.dome, 0.55), 0, 7.1, -1));
+  g.add(cyl(0.12, 0.12, 1.4, mat(C.gold, 0.4), 8, 0, 10.3, -1));
+  for (const x of [-13.5, 13.5]) for (const z of [-7.5, 7.5]) g.add(chhatri(x, 4.8, z));
+  for (const x of [-9, 9]) g.add(chhatri(x, 4.8, 3.5, 0.6));
+  g.add(windows(32, 7, 2.3, 2, 0, 1.5), windows(13, 11, 2.3, 3, 0, -1));
   return g;
 }
 function secretariat(z: number) {
   const g = new THREE.Group();
-  const sand = mat(C.sand), red = mat(C.red), dm = mat(C.dome, 0.6);
-  g.add(box(24, 0.8, 7, red, 0, 0, z));
-  g.add(box(22, 3, 5, sand, 0, 0.8, z));
-  g.add(box(4, 4.6, 6, sand, 0, 0.8, z));
-  g.add(cyl(1.4, 1.5, 1.2, sand, 20, 0, 5.4, z));
-  g.add(dome(1.5, dm, 0, 6.6, z));
+  g.add(box(28, 0.8, 8, mat(C.red), 0, 0, z));
+  g.add(lutyens(26, 3.4, 6, 0, 0.8, z));
+  g.add(lutyens(4.5, 3.8, 7.5, -11, 0.8, z), lutyens(4.5, 3.8, 7.5, 11, 0.8, z)); // end pavilions
+  g.add(lutyens(6, 5.2, 7.5, 0, 0.8, z));                                        // central tower
+  g.add(colonnade(6, 0.9, 2.4, 0, 0.8, z + (z < 0 ? 3.9 : -3.9)));
+  g.add(cyl(1.5, 1.6, 1.1, mat(C.sand), 24, 0, 6, z));
+  g.add(dome(1.6, mat(C.dome, 0.55), 0, 7.1, z));
+  g.add(cyl(0.08, 0.08, 0.9, mat(C.gold, 0.4), 6, 0, 8.6, z));
+  for (const x of [-11, 11]) g.add(chhatri(x, 4.6, z, 0.55));
+  g.add(windows(26, 6, 1.9, 2, 0, z));
   return g;
 }
 function newParliament() {
   const g = new THREE.Group();
-  const sand = mat(C.sand), red = mat(C.red);
   const tri = (r: number, h: number, m: THREE.Material, y = 0) => {
     const o = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 3), m);
     o.position.y = y + h / 2; o.castShadow = o.receiveShadow = true; return o;
   };
-  g.add(tri(11.5, 1, red));
-  g.add(tri(10.5, 3.6, sand, 1));
-  g.add(tri(6.5, 1.2, mat(0xf2dcc0), 4.6));      // central lounge block
-  g.add(cyl(0.12, 0.12, 2.2, mat(C.gold, 0.4), 6, 0, 5.8, 0)); // emblem mast
+  g.add(tri(12, 1, mat(C.red)));
+  g.add(tri(11, 1.4, mat(C.red), 1));
+  g.add(tri(10.8, 2.6, mat(C.sand), 2.4));
+  g.add(tri(11.2, 0.2, mat(0xf2dcc0), 5));
+  // Entrance porticos at the three corners.
+  for (let i = 0; i < 3; i++) {
+    const a = (i / 3) * Math.PI * 2 + Math.PI / 2;
+    const p = new THREE.Group(); p.add(box(4.6, 3.6, 2.2, mat(C.sand), 0, 1, 0)); p.add(colonnade(4, 1, 3, 0, 1, 1.2));
+    p.position.set(Math.cos(a) * 10.2, 0, Math.sin(a) * 10.2); p.rotation.y = -a + Math.PI / 2; g.add(p);
+  }
+  const cap = new THREE.Mesh(new THREE.SphereGeometry(4.2, 32, 10, 0, Math.PI * 2, 0, Math.PI / 5), mat(C.dome, 0.5));
+  cap.position.y = 2.2; cap.castShadow = true; g.add(cap);
+  g.add(cyl(0.1, 0.1, 2.6, mat(C.gold, 0.4), 6, 0, 5.2, 0));
   g.rotation.y = Math.PI / 6;
   return g;
 }
 function samvidhanSadan() {
   const g = new THREE.Group();
-  const sand = mat(C.sand), red = mat(C.red), col = mat(0xf2dcc0);
-  g.add(cyl(9, 9.2, 0.9, red, 40));
-  g.add(cyl(8, 8, 2.8, sand, 40, 0, 0.9, 0));
-  for (let i = 0; i < 48; i++) {
-    const a = (i / 48) * Math.PI * 2;
-    g.add(cyl(0.18, 0.18, 2.6, col, 6, Math.cos(a) * 8.6, 0.9, Math.sin(a) * 8.6));
-  }
-  g.add(cyl(8.9, 8.9, 0.3, sand, 40, 0, 3.5, 0));
-  g.add(cyl(3, 3, 1.6, sand, 24, 0, 3.7, 0));
+  const col = mat(0xf2dcc0);
+  g.add(cyl(9, 9.2, 0.9, mat(C.red), 48));
+  g.add(cyl(8, 8, 2.8, mat(C.sand), 48, 0, 0.9, 0));
+  for (let i = 0; i < 64; i++) { const a = (i / 64) * Math.PI * 2; g.add(cyl(0.16, 0.16, 2.6, col, 6, Math.cos(a) * 8.6, 0.9, Math.sin(a) * 8.6)); }
+  g.add(cyl(8.95, 8.95, 0.3, col, 48, 0, 3.5, 0));
+  g.add(cyl(5.5, 5.5, 1.2, mat(C.sand), 40, 0, 3.8, 0));
+  g.add(cyl(3, 3, 1.4, mat(C.sand), 32, 0, 5, 0));
+  g.add(dome(2.2, mat(C.dome, 0.55), 0, 6.4, 0));
   return g;
 }
 function indiaGate() {
   const g = new THREE.Group();
   const s = mat(0xe9cfa6);
-  g.add(box(6, 0.6, 3, mat(C.red)));
-  g.add(box(1.6, 6, 2.4, s, -2, 0.6, 0));
-  g.add(box(1.6, 6, 2.4, s, 2, 0.6, 0));
-  g.add(box(5.8, 1.6, 2.6, s, 0, 6.6, 0));
-  g.add(cyl(0.9, 1.1, 0.8, s, 16, 0, 8.2, 0));
+  g.add(box(8, 0.6, 4, mat(C.red)));
+  g.add(box(2, 6.4, 2.8, s, -2.4, 0.6, 0), box(2, 6.4, 2.8, s, 2.4, 0.6, 0));
+  g.add(box(6.8, 1.8, 3, s, 0, 7, 0));
+  g.add(box(5.6, 0.8, 2.6, s, 0, 8.8, 0));
+  g.add(cyl(0.9, 1.1, 0.7, s, 20, 0, 9.6, 0));
+  // The arch opening reads through as a dark recess.
+  g.add(box(2.8, 5, 2.9, mat(0x1b2128, 1), 0, 0.6, 0));
   return g;
 }
 function supremeCourt() {
   const g = new THREE.Group();
-  const sand = mat(C.sand), red = mat(C.red), dm = mat(C.dome, 0.6);
-  g.add(box(8, 0.8, 8, red));
-  g.add(box(7, 3.2, 7, sand, 0, 0.8, 0));
-  g.add(cyl(2.3, 2.4, 1.4, sand, 24, 0, 4, 0));
-  g.add(dome(2.5, dm, 0, 5.4, 0));
-  // The two wings splay out like the beam of a balance.
-  for (const s of [-1, 1]) {
-    const w = box(10, 2.6, 4, sand, 0, 0.8, 0);
+  g.add(box(9, 0.8, 9, mat(C.red)));
+  g.add(lutyens(8, 3.6, 8, 0, 0.8, 0));
+  g.add(colonnade(6, 1, 3, 0, 0.8, 4.5));
+  g.add(cyl(2.4, 2.5, 1.4, mat(C.sand), 32, 0, 4.4, 0));
+  g.add(dome(2.6, mat(C.dome, 0.55), 0, 5.8, 0));
+  g.add(cyl(0.08, 0.08, 1, mat(C.gold, 0.4), 6, 0, 8.4, 0));
+  // Two wings angle back from the central block like the beam of a balance, attached at its sides.
+  for (const sgn of [-1, 1]) {
     const pivot = new THREE.Group();
-    w.position.x = s * 8;
-    pivot.add(w); pivot.rotation.y = s * -0.32;
+    pivot.position.set(sgn * 4, 0, 0);
+    pivot.rotation.y = sgn * -0.42;
+    const wing = lutyens(11, 3, 4, sgn * 5.5, 0.8, 0);
+    wing.add(windows(11, 4, 1.7, 2, sgn * 5.5, 0));
+    pivot.add(box(11.4, 0.8, 4.6, mat(C.red), sgn * 5.5, 0, 0), wing);
     g.add(pivot);
   }
   return g;
 }
-function kartavyaBhavan(wings: number) {
-  // The new common secretariat blocks: long sandstone-clad offices around green courtyards.
+function kartavyaBhavan() {
+  // One building of the Common Central Secretariat: four ranges around a green courtyard.
   const g = new THREE.Group();
-  const m = mat(0xd9c2a0, 0.7), red = mat(C.red), glass = mat(0x2c5f63, 0.3, 0x0b2a2c);
-  for (let i = 0; i < wings; i++) {
-    const x = (i - (wings - 1) / 2) * 13;
-    g.add(box(12, 0.5, 9, red, x, 0, 0));
-    g.add(box(11, 3.6, 2.2, m, x, 0.5, -3.2), box(11, 3.6, 2.2, m, x, 0.5, 3.2));
-    g.add(box(2.2, 3.6, 4.2, m, x - 4.4, 0.5, 0), box(2.2, 3.6, 4.2, m, x + 4.4, 0.5, 0));
-    g.add(box(11.2, 0.5, 2.3, glass, x, 3.4, -3.2), box(11.2, 0.5, 2.3, glass, x, 3.4, 3.2));
-  }
+  const w = 13, d = 10, t = 2.4, h = 3.8;
+  g.add(box(w + 1, 0.5, d + 1, mat(C.red)));
+  const court = new THREE.Mesh(new THREE.PlaneGeometry(w - 2 * t, d - 2 * t), mat(C.lawn, 1));
+  court.rotation.x = -Math.PI / 2; court.position.y = 0.52; g.add(court);
+  for (const z of [-(d - t) / 2, (d - t) / 2]) { g.add(lutyens(w, h, t, 0, 0.5, z)); g.add(windows(w, t, 1.4, 3, 0, z)); }
+  for (const x of [-(w - t) / 2, (w - t) / 2]) g.add(lutyens(t, h, d - 2 * t, x, 0.5, 0));
+  g.add(colonnade(8, 1.3, 1.6, 0, 0.5, d / 2 + 0.35));
   return g;
 }
 function sevaTeerth() {
   const g = new THREE.Group();
   const m = mat(C.modern, 0.5), glass = mat(0x2c5f63, 0.3, 0x0b2a2c);
-  g.add(box(14, 0.6, 8, mat(C.red)));
-  g.add(box(12, 3.4, 6, m, 0, 0.6, 0));
-  g.add(box(12.2, 0.6, 6.2, glass, 0, 2.2, 0));
+  g.add(box(15, 0.6, 9, mat(C.red)));
+  g.add(box(13, 1.2, 7, mat(C.sand), 0, 0.6, 0));
+  g.add(box(13, 2.4, 7, glass, 0, 1.8, 0));
+  g.add(box(13.4, 0.3, 7.4, m, 0, 4.2, 0));
+  for (let i = -6; i <= 6; i += 1.5) g.add(box(0.18, 2.4, 7.1, m, i, 1.8, 0)); // vertical fins
   return g;
 }
 function marker() {
@@ -162,6 +225,8 @@ function marker() {
 }
 
 // ---------- Scene ----------
+const PRIORITY = ['new-parliament', 'rashtrapati-bhavan', 'supreme-court', 'india-gate', 'seva-teerth', 'kartavya-bhavan-1-2', 'kartavya-bhavan-3', 'north-south-block', 'samvidhan-sadan', 'pm-residence'];
+
 export function mountVista(o: VistaOptions) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const renderer = new THREE.WebGLRenderer({ canvas: o.canvas, antialias: true, powerPreference: 'high-performance' });
@@ -238,8 +303,13 @@ export function mountVista(o: VistaOptions) {
     'new-parliament': place(newParliament(), 'new-parliament', -24, -32),
     'samvidhan-sadan': place(samvidhanSadan(), 'samvidhan-sadan', -42, -38),
     'seva-teerth': place(sevaTeerth(), 'seva-teerth', -46, 30),
-    'kartavya-bhavan-3': place(kartavyaBhavan(1), 'kartavya-bhavan-3', -18, 24),
-    'kartavya-bhavan-1-2': place(kartavyaBhavan(2), 'kartavya-bhavan-1-2', 4, 24),
+    // Three separate, evenly spaced buildings south of Kartavya Path; 1 and 2 share one card.
+    'kartavya-bhavan-3': place(kartavyaBhavan(), 'kartavya-bhavan-3', -16, 26),
+    'kartavya-bhavan-1-2': (() => {
+      const g = new THREE.Group();
+      const a = kartavyaBhavan(); a.position.x = -9; const b = kartavyaBhavan(); b.position.x = 9;
+      g.add(a, b); return place(g, 'kartavya-bhavan-1-2', 11, 26);
+    })(),
     'india-gate': place(indiaGate(), 'india-gate', 46, 0, Math.PI / 2),
     'supreme-court': place(supremeCourt(), 'supreme-court', 62, 30),
     'pm-residence': place(marker(), 'pm-residence', -86, 46),
@@ -274,25 +344,6 @@ export function mountVista(o: VistaOptions) {
     for (const [x, z] of [[-1.5, -1.5], [1.5, -1.5], [-1.5, 1.5], [1.5, 1.5]]) cp.add(cyl(0.22, 0.22, 3, cs, 8, x, 0.4, z));
     cp.add(box(3.8, 0.5, 3.8, cs, 0, 3.4, 0)); cp.add(dome(1.6, cs, 0, 3.9, 0));
     cp.position.set(53, 0, 0); scene.add(cp);
-    // Lit windows: warm bands on the long faces of the office buildings.
-    const lit = new THREE.MeshStandardMaterial({ color: 0x2a1f12, emissive: 0xffb04d, emissiveIntensity: 0.55, roughness: 0.6 });
-    lit.userData.noGlow = true;
-    for (const id of ['rashtrapati-bhavan', 'north-south-block', 'seva-teerth', 'kartavya-bhavan-3', 'kartavya-bhavan-1-2', 'supreme-court', 'new-parliament']) {
-      const g = builds[id]; g.updateMatrixWorld(true);
-      g.traverse((c) => {
-        const mesh = c as THREE.Mesh;
-        if (!mesh.isMesh || !(mesh.geometry instanceof THREE.BoxGeometry)) return;
-        const { width: w, height: h, depth: d } = mesh.geometry.parameters;
-        if (h < 2.4 || Math.max(w, d) < 5) return;
-        const along = w >= d;
-        for (const side of [-1, 1]) for (const fy of [0.35, 0.7]) {
-          const band = new THREE.Mesh(new THREE.BoxGeometry(along ? w * 0.82 : 0.06, 0.32, along ? 0.06 : d * 0.82), lit);
-          band.position.set(along ? 0 : side * (w / 2 + 0.03), -h / 2 + h * fy, along ? side * (d / 2 + 0.03) : 0);
-          band.userData.id = id;
-          mesh.add(band);
-        }
-      });
-    }
     // Avenues of rounder trees along the cross roads and around the estates.
     const crowns = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1.2, 0), mat(0x2b5b3c), 400);
     const trunks = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.15, 0.2, 1.2, 5), mat(0x4a3826), 400);
@@ -315,7 +366,7 @@ export function mountVista(o: VistaOptions) {
   for (const l of o.landmarks) {
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'vista-label'; b.dataset.id = l.id;
-    b.innerHTML = `<span class="k">${l.kicker}</span>${l.title}`;
+    b.innerHTML = `<span class="k">${l.kicker}</span><span class="t">${l.title}</span>`;
     b.addEventListener('click', () => select(l.id));
     o.labels.appendChild(b); labelEls.set(l.id, b);
   }
@@ -420,22 +471,30 @@ export function mountVista(o: VistaOptions) {
     controls.update();
     renderer.render(scene, camera);
     const w = o.canvas.clientWidth, h = o.canvas.clientHeight;
-    // Place labels, nudging any that would overlap an earlier one upward so names never stack.
-    const placed: { x: number; y: number; w: number; h: number }[] = [];
-    for (const [id, el] of labelEls) {
+    // Place labels in order of importance. A label that would collide with one already placed
+    // is hidden rather than stacked; it reappears when its building is hovered or selected.
+    const placed: { l: number; t: number; r: number; b: number }[] = [];
+    const rank = (id: string) => (id === selected || id === hover ? -1 : PRIORITY.indexOf(id));
+    const ordered = [...labelEls].sort((a, b) => rank(a[0]) - rank(b[0]));
+    for (const [id, el] of ordered) {
       v.copy(anchors.get(id)!).project(camera);
-      const off = v.z > 1 || Math.abs(v.x) > 1.05 || Math.abs(v.y) > 1.05;
+      const off = v.z > 1 || Math.abs(v.x) > 1.02 || Math.abs(v.y) > 1.02;
       const lw = el.offsetWidth, lh = el.offsetHeight;
-      const x = ((v.x + 1) / 2) * w;
-      let y = ((1 - v.y) / 2) * h;
-      for (let k = 0; k < 2; k++) {
-        const hit = placed.find((p) => Math.abs(p.x - x) < (p.w + lw) / 2 + 2 && Math.abs(p.y - y) < (p.h + lh) / 2 + 2);
-        if (!hit) break;
-        y = hit.y - (hit.h + lh) / 2 - 3;
+      const ax = ((v.x + 1) / 2) * w, ay = ((1 - v.y) / 2) * h;
+      // Try above the building, then nudged left or right, then just below; hide if nothing fits.
+      const tries: [number, number][] = [[0, 0], [-(lw / 2 + 6), 0], [lw / 2 + 6, 0], [0, -lh - 8]];
+      const hits = (r: { l: number; t: number; r: number; b: number }) => placed.some((p) => r.l < p.r && r.r > p.l && r.t < p.b && r.b > p.t);
+      const force = id === hover || id === selected;
+      let x = ax, y = ay, clash = !force;
+      if (!force) for (const [dx, dy] of tries) {
+        const r = { l: ax + dx - lw / 2 - 4, t: ay + dy - lh - 4, r: ax + dx + lw / 2 + 4, b: ay + dy + 4 };
+        if (!hits(r)) { x = ax + dx; y = ay + dy; clash = false; break; }
       }
-      if (!off) placed.push({ x, y, w: lw, h: lh });
+      const show = !off && (!clash || force);
+      if (show) placed.push({ l: x - lw / 2 - 4, t: y - lh - 4, r: x + lw / 2 + 4, b: y + 4 });
       el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -100%)`;
-      el.style.visibility = off ? 'hidden' : 'visible';
+      el.style.visibility = show ? 'visible' : 'hidden';
+      el.classList.toggle('hot', id === hover);
     }
   };
   requestAnimationFrame(tick);
