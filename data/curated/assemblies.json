@@ -1,9 +1,9 @@
 {
   "checkedOn": "2026-11-30",
-  "note": "Party-wise strength as published by each House's own secretariat, either on its website or on its page of the National e-Vidhan Application (NeVA), which each secretariat maintains. Counts are as the House lists them: a Speaker or unattached members shown separately by the House are kept separate here. Seats a House does not list are shown as not listed.",
+  "note": "Party-wise strength as published by each House's own secretariat, either on its website or on its page of the National e-Vidhan Application (NeVA), which each secretariat maintains. Counts are as the House lists them: a Speaker or unattached members shown separately by the House are kept separate here. Seats a House does not list are shown as not listed. NeVA links open the House's NeVA home page; its party-wise roll is under Members.",
   "assemblies": {
     "andhra-pradesh": {
-      "source": "https://apa.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://apa.neva.gov.in/",
       "via": "NeVA, Andhra Pradesh Legislative Assembly",
       "parties": {
         "TDP": 135,
@@ -13,7 +13,7 @@
       }
     },
     "assam": {
-      "source": "https://asla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://asla.neva.gov.in/",
       "via": "NeVA, Assam Legislative Assembly",
       "parties": {
         "BJP": 82,
@@ -26,7 +26,7 @@
       }
     },
     "bihar": {
-      "source": "https://bla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://bla.neva.gov.in/",
       "via": "NeVA, Bihar Legislative Assembly",
       "parties": {
         "BJP": 88,
@@ -66,7 +66,7 @@
       }
     },
     "gujarat": {
-      "source": "https://gujarat.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://gujarat.neva.gov.in/",
       "via": "NeVA, Gujarat Legislative Assembly",
       "parties": {
         "BJP": 162,
@@ -88,7 +88,7 @@
       }
     },
     "himachal-pradesh": {
-      "source": "https://hpvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://hpvs.neva.gov.in/",
       "via": "NeVA, Himachal Pradesh Vidhan Sabha",
       "parties": {
         "INC": 39,
@@ -96,7 +96,7 @@
       }
     },
     "jammu-and-kashmir": {
-      "source": "https://jkla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://jkla.neva.gov.in/",
       "via": "NeVA, Jammu and Kashmir Legislative Assembly",
       "parties": {
         "J&KNC": 41,
@@ -110,7 +110,7 @@
       }
     },
     "jharkhand": {
-      "source": "https://jhla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://jhla.neva.gov.in/",
       "via": "NeVA, Jharkhand Vidhan Sabha",
       "parties": {
         "JMM": 33,
@@ -167,7 +167,7 @@
       }
     },
     "manipur": {
-      "source": "https://manipur.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://manipur.neva.gov.in/",
       "via": "NeVA, Manipur Legislative Assembly",
       "parties": {
         "BJP": 35,
@@ -180,7 +180,7 @@
       }
     },
     "meghalaya": {
-      "source": "https://mgla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://mgla.neva.gov.in/",
       "via": "NeVA, Meghalaya Legislative Assembly",
       "parties": {
         "NPP": 36,
@@ -203,7 +203,7 @@
       }
     },
     "nagaland": {
-      "source": "https://nagaland.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://nagaland.neva.gov.in/",
       "via": "NeVA, Nagaland Legislative Assembly",
       "parties": {
         "NPF": 33,
@@ -217,7 +217,7 @@
       }
     },
     "odisha": {
-      "source": "https://odisha.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://odisha.neva.gov.in/",
       "via": "NeVA, Odisha Legislative Assembly",
       "parties": {
         "BJP": 79,
@@ -228,7 +228,7 @@
       }
     },
     "puducherry": {
-      "source": "https://puddu.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://puddu.neva.gov.in/",
       "via": "NeVA, Puducherry Legislative Assembly (elected members)",
       "parties": {
         "AINRC": 12,
@@ -243,7 +243,7 @@
       }
     },
     "punjab": {
-      "source": "https://pvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://pvs.neva.gov.in/",
       "via": "NeVA, Punjab Vidhan Sabha",
       "parties": {
         "AAP": 90,
@@ -267,7 +267,7 @@
       }
     },
     "tamil-nadu": {
-      "source": "https://tnla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://tnla.neva.gov.in/",
       "via": "NeVA, Tamil Nadu Legislative Assembly",
       "parties": {
         "TVK": 108,
@@ -285,7 +285,7 @@
       }
     },
     "tripura": {
-      "source": "https://tripura.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://tripura.neva.gov.in/",
       "via": "NeVA, Tripura Legislative Assembly",
       "parties": {
         "BJP": 33,
@@ -296,7 +296,7 @@
       }
     },
     "uttar-pradesh": {
-      "source": "https://upvs.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://upvs.neva.gov.in/",
       "via": "NeVA, Uttar Pradesh Vidhan Sabha",
       "parties": {
         "BJP": 255,
@@ -311,7 +311,7 @@
       }
     },
     "uttarakhand": {
-      "source": "https://utkh.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://utkh.neva.gov.in/",
       "via": "NeVA, Uttarakhand Vidhan Sabha",
       "parties": {
         "BJP": 47,
@@ -321,7 +321,7 @@
       }
     },
     "west-bengal": {
-      "source": "https://wbla.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://wbla.neva.gov.in/",
       "via": "NeVA, West Bengal Legislative Assembly",
       "parties": {
         "BJP": 209,
@@ -351,7 +351,7 @@
   },
   "councils": {
     "andhra-pradesh": {
-      "source": "https://apc.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://apc.neva.gov.in/",
       "via": "NeVA, Andhra Pradesh Legislative Council",
       "parties": {
         "YSRCP": 32,
@@ -363,7 +363,7 @@
       }
     },
     "bihar": {
-      "source": "https://blc.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://blc.neva.gov.in/",
       "via": "NeVA, Bihar Legislative Council",
       "parties": {
         "BJP": 25,
@@ -392,7 +392,7 @@
       "vacant": 5
     },
     "uttar-pradesh": {
-      "source": "https://uplc.neva.gov.in/ContactDirectory/MenuContactDirec",
+      "source": "https://uplc.neva.gov.in/",
       "via": "NeVA, Uttar Pradesh Legislative Council",
       "parties": {
         "BJP": 79,

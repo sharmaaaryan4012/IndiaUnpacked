@@ -6,13 +6,21 @@ interface Props { members: ArcMember[]; label: string }
 const { members, label } = Astro.props;
 const n = members.length;
 const width = n <= 6 ? 300 : n <= 14 ? 400 : 520;
-const { pts, height } = hemicycle(n, width);
+const { pts, height: h0 } = hemicycle(n, width);
+const height = n <= 6 ? h0 + 50 : h0;
 // Seat the chair in the middle of the arc.
 const ci = members.findIndex((m) => m.chair);
 const order = [...members];
 if (ci >= 0) { const [c] = order.splice(ci, 1); order.splice(Math.floor((n - 1) / 2), 0, c); }
 const big = Math.min(18, Math.max(pts[0]?.r ?? 8, 8));
 const small = n <= 6;
+// Short names under the dots of a small panel, wrapped onto two lines.
+const wrap = (t: string) => {
+  const short = t.replace('Leader of the Opposition', 'Leader of Opposition').replace(', Lok Sabha', ' (LS)').replace(', Rajya Sabha', ' (RS)');
+  if (short.length <= 18) return [short];
+  const i = short.lastIndexOf(' ', 18);
+  return [short.slice(0, i), short.slice(i + 1)];
+};
 const radius = (i: number) => (small ? big * 1.6 : Math.max(pts[i].r * 1.05, 6));
 ---
 <figure class="arc" data-arc>
@@ -23,6 +31,9 @@ const radius = (i: number) => (small ? big * 1.6 : Math.max(pts[i].r * 1.05, 6))
       return (
         <a href={m.href} aria-label={m.label} data-tip={m.label}>
           <circle cx={p.x} cy={p.y} r={r} fill={m.hollow ? 'none' : m.color} class:list={[{ chair: m.chair, hollow: m.hollow }]} style={`--i:${i}`} />
+          {small && wrap(m.label.split(' · ')[0]).map((line, k) => (
+            <text x={p.x} y={p.y + r + 16 + k * 14} text-anchor="middle" class="name" style={`--i:${i}`}>{line}</text>
+          ))}
         </a>
       );
     })}
@@ -37,6 +48,8 @@ const radius = (i: number) => (small ? big * 1.6 : Math.max(pts[i].r * 1.05, 6))
   .arc circle.chair { stroke: var(--ink); stroke-width: 2.5; }
   .arc circle.hollow { stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 3 2; }
   .arc a:hover circle, .arc a:focus-visible circle { transform: scale(1.18); }
+  .arc .name { font: 600 12px var(--font-sans); fill: var(--ink-2); animation: fade 700ms ease backwards; animation-delay: calc(var(--i) * 35ms + 300ms); pointer-events: none; }
+  @keyframes fade { from { opacity: 0; } }
   .arc-tip { text-align: center; font-size: 0.88rem; color: var(--muted); min-height: 1.4em; margin-top: 10px; }
   @keyframes rise { from { opacity: 0; transform: translateY(22px) scale(0.6); } }
 </style>

@@ -12,7 +12,7 @@ const c = committees.find((x) => x.id === Astro.params.id)!;
 const house = c.servicedBy?.startsWith('Rajya') ? 'Rajya Sabha' : 'Lok Sabha';
 const title = `${/committee/i.test(e.title) ? e.title : `${e.title} committee`} (${house})`;
 ---
-<Base title={title} description={`${e.title}: ${e.lede} Members by party, and who puts them there.`.slice(0, 300)}>
+<Base title={title} description={`${e.title} (${house}): ${e.lede} Members by party, and who puts them there.`.slice(0, 300)}>
   <Card e={e} />
   <p class="center"><a href={`/parliament/?committee=${Astro.params.id}`}>Watch this committee rise out of Parliament</a></p>
 </Base>
