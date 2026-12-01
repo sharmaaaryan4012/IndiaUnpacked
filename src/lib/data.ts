@@ -275,6 +275,7 @@ export const SITE = {
   description: 'Who appoints whom in India, explored in 3D: Parliament seat by seat, every committee, all 36 states and UTs, each link cited to the law.',
   author: 'Aaryan Sharma',
   portfolio: 'https://saaryan.com',
+  reportForm: 'https://forms.gle/DhX5a49dQepxGaiL6',
 };
 
 // ---------- State legislatures (party strength from each House's own roll) ----------

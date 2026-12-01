@@ -3,7 +3,7 @@
 import Arc from './Arc.astro';
 import Hemicycle from './Hemicycle.astro';
 import Trail from './Trail.astro';
-import { lokSabha, rajyaSabha } from '../lib/data';
+import { lokSabha, rajyaSabha, SITE } from '../lib/data';
 import type { Entry } from '../lib/explore';
 interface Props { e: Entry }
 const { e } = Astro.props;
@@ -109,6 +109,8 @@ const pickTitle = { ministry: 'Who holds it to account', committee: 'Who puts th
       <ul>{e.law.map((c) => <li><a href={c.url} rel="noopener">{c.detail}</a><span>{c.label}</span></li>)}</ul>
     </details>
   )}
+
+  <p class="report">Spotted something wrong here? <a href={SITE.reportForm} rel="noopener" target="_blank">Report it</a> with the page and an official source.</p>
 </article>
 
 <style>
@@ -151,6 +153,8 @@ const pickTitle = { ministry: 'Who holds it to account', committee: 'Who puts th
   .chips a:hover { border-color: var(--red-sandstone); }
   .chips a.formal { color: var(--ink-2); border-style: dashed; }
 
+  .report { margin: 8px 0 32px; font-size: 0.9rem; color: var(--muted); max-width: none; }
+  .report a { display: inline-block; padding: 10px 0; }
   .law { border-top: 1px solid var(--line); padding-top: 18px; margin-bottom: 24px; }
   .law summary { cursor: pointer; color: var(--navy); font-weight: 600; min-height: 44px; display: flex; align-items: center; }
   .law ul { list-style: none; padding: 0; margin: 8px 0 0; }
