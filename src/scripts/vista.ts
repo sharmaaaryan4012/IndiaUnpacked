@@ -273,6 +273,9 @@ export function mountVista(o: VistaOptions) {
   controls.autoRotate = false;
   let idle = !reduce; // gentle sway until the visitor touches the scene
   controls.enablePan = false;
+  // OrbitControls claims every touch gesture (touch-action: none), which traps the page on a phone:
+  // a vertical swipe over the scene must still scroll the page. Sideways swipes turn, pinches zoom.
+  o.canvas.style.touchAction = 'pan-y';
 
   // Dusk light: a low warm sun from the west, cool sky fill.
   scene.add(new THREE.HemisphereLight(0xb8cde0, 0x2a1d12, 1.5));
@@ -480,14 +483,39 @@ export function mountVista(o: VistaOptions) {
       if (m && 'emissive' in m && !m.userData.noGlow) { m.userData.base ??= m.emissive.getHex(); m.emissive.setHex(on ? 0x5a3416 : m.userData.base); }
     });
   };
-  let downAt = 0;
-  o.canvas.addEventListener('pointerdown', () => { downAt = performance.now(); idle = false; });
+  // A tap is a short press that barely moves; anything else is the visitor turning the scene.
+  // Hover only means something with a mouse: on touch it would leave a building lit after the finger lifts.
+  let down: { id: number; x: number; y: number; t: number } | null = null, multi = false;
+  const touching = new Set<number>();
+  o.canvas.addEventListener('pointerdown', (e) => {
+    idle = false; touching.add(e.pointerId);
+    if (touching.size > 1) multi = true;
+    if (e.isPrimary) { down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() }; multi = touching.size > 1; }
+  });
+  const lift = (e: PointerEvent) => { touching.delete(e.pointerId); };
+  o.canvas.addEventListener('pointercancel', (e) => { lift(e); down = null; });
   o.canvas.addEventListener('wheel', () => { idle = false; }, { passive: true });
   o.canvas.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
     const id = pick(e);
     if (id !== hover) { if (hover !== selected) glow(hover, false); hover = id; if (id) glow(id, true); o.canvas.style.cursor = id ? 'pointer' : 'grab'; }
   });
-  o.canvas.addEventListener('pointerup', (e) => { if (performance.now() - downAt < 250) select(pick(e)); });
+  o.canvas.addEventListener('pointerleave', (e) => {
+    if (e.pointerType !== 'mouse' || !hover) return;
+    if (hover !== selected) glow(hover, false);
+    hover = null;
+  });
+  o.canvas.addEventListener('pointerup', (e) => {
+    lift(e);
+    const d = down; down = null;
+    if (!d || d.id !== e.pointerId || multi) return;
+    const slop = e.pointerType === 'mouse' ? 5 : 12;
+    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > slop || performance.now() - d.t > 500) return;
+    const id = pick(e);
+    // Tapping empty ground only steps back out when a building is open; it never jumps the camera otherwise.
+    if (id) { if (id !== selected) select(id); }
+    else if (selected) select(null);
+  });
 
   // Camera flights.
   let fly: { from: THREE.Vector3; to: THREE.Vector3; tFrom: THREE.Vector3; tTo: THREE.Vector3; t0: number; dur: number } | null = null;
@@ -504,7 +532,8 @@ export function mountVista(o: VistaOptions) {
       const a = anchors.get(id)!;
       const target = new THREE.Vector3(a.x, 2, a.z);
       const dir = new THREE.Vector3(0.45, 0.62, 1).normalize();
-      flyTo(target.clone().add(dir.multiplyScalar(id === 'pm-residence' ? 36 : 48)), target);
+      const near = o.canvas.clientWidth < 700 ? 1.45 : 1;
+      flyTo(target.clone().add(dir.multiplyScalar((id === 'pm-residence' ? 36 : 48) * near)), target);
       idle = false;
     } else {
       flyTo(home.pos.clone(), home.target.clone());
@@ -518,16 +547,51 @@ export function mountVista(o: VistaOptions) {
     renderer.setSize(w, h, false); camera.aspect = w / h;
     const portrait = w < h * 0.9;
     camera.fov = portrait ? 50 : 38;
-    // Phones: look along the diagonal so the whole axis fits a tall screen.
-    if (portrait) { home.pos.set(256, 226, 108); home.target.set(48, 0, 0); }
-    else if (w < 1150) { home.pos.set(44, 140, 194); home.target.set(44, 0, 0); }
+    camera.updateProjectionMatrix();
+    // Phones and tablets: pull back just far enough that every building is on screen, whatever the shape of the screen.
+    // Phones look along the diagonal so the long axis fills a tall frame.
+    if (w < 1150) frame(new THREE.Vector3(50, 0, 4), portrait ? 1.0 : 0.72);
     else { home.pos.set(72, 236, 316); home.target.set(72, 0, 2); }
+    controls.maxDistance = Math.max(360, home.pos.distanceTo(home.target) * 1.15);
+    // Fog scales with the framing, so a camera pulled back to fit a small screen still sees the city.
+    const span = home.pos.distanceTo(home.target);
+    (scene.fog as THREE.Fog).near = Math.max(260, span * 0.95); (scene.fog as THREE.Fog).far = Math.max(470, span * 1.75);
+    camera.far = Math.max(800, span * 2.5);
     if (!selected && !fly) { camera.position.copy(home.pos); controls.target.copy(home.target); }
     wide = w >= 1150;
     if (!wide) camera.clearViewOffset();
     offset(true);
     camera.updateProjectionMatrix();
   };
+  // Every building's footprint, used to frame the whole Vista on small screens.
+  const corners: THREE.Vector3[] = [];
+  for (const g of Object.values(builds)) {
+    const b = new THREE.Box3().setFromObject(g);
+    for (const x of [b.min.x, b.max.x]) for (const y of [0, b.max.y]) for (const z of [b.min.z, b.max.z]) corners.push(new THREE.Vector3(x, y, z));
+  }
+  const probe = new THREE.PerspectiveCamera();
+  const q = new THREE.Vector3();
+  // Try a few headings from the south-east (Rashtrapati Bhavan stays in view up the axis) and keep the one
+  // that lets the camera sit closest, so the buildings are as large as the screen allows.
+  function frame(target: THREE.Vector3, rise: number) {
+    let best = Infinity; const pick = new THREE.Vector3();
+    for (let deg = 10; deg <= 80; deg += 5) {
+      const a = (deg * Math.PI) / 180, dir = new THREE.Vector3(Math.sin(a), rise, Math.cos(a)).normalize();
+      const d = reach(dir, target);
+      if (d < best) { best = d; pick.copy(dir); }
+    }
+    home.target.copy(target); home.pos.copy(target).addScaledVector(pick, best);
+  }
+  function reach(dir: THREE.Vector3, target: THREE.Vector3) {
+    probe.copy(camera); probe.clearViewOffset();
+    const fits = (d: number) => {
+      probe.position.copy(target).addScaledVector(dir, d); probe.lookAt(target); probe.updateMatrixWorld();
+      return corners.every((c) => { q.copy(c).project(probe); return Math.abs(q.x) < 0.92 && q.y < 0.86 && q.y > -0.8; });
+    };
+    let lo = 60, hi = 900;
+    for (let i = 0; i < 20; i++) { const mid = (lo + hi) / 2; if (fits(mid)) hi = mid; else lo = mid; }
+    return hi;
+  }
   // On wide screens the scene sits right of the headline; with a building open it slides left of the card.
   let wide = false, offX = -0.18;
   function offset(snap = false) {
@@ -579,6 +643,13 @@ export function mountVista(o: VistaOptions) {
         placed.push({ l: r.left - c.left, t: r.top - c.top, r: r.right - c.left, b: r.bottom - c.top });
       }
     }
+    // Nor under the controls that float over it (the Full view button, the card on tablets).
+    const c0 = o.canvas.getBoundingClientRect();
+    for (const el of o.canvas.closest('.scene')?.querySelectorAll<HTMLElement>('[data-vista-avoid]') ?? []) {
+      if (el.hidden || getComputedStyle(el).position !== 'absolute') continue;
+      const r = el.getBoundingClientRect();
+      placed.push({ l: r.left - c0.left, t: r.top - c0.top, r: r.right - c0.left, b: r.bottom - c0.top });
+    }
     const rank = (id: string) => (id === selected || id === hover ? -1 : PRIORITY.indexOf(id));
     const ordered = [...labelEls].sort((a, b) => rank(a[0]) - rank(b[0]));
     const phone = w < 640;
@@ -601,7 +672,7 @@ export function mountVista(o: VistaOptions) {
         const r = { l: ax + dx - lw / 2 - 4, t: ay + dy - lh - 4, r: ax + dx + lw / 2 + 4, b: ay + dy + 4 };
         if (!hits(r) && r.l >= 0 && r.r <= w && r.t >= 0) { x = ax + dx; y = ay + dy; clash = false; break; }
       }
-      const show = !off && (phone ? force : !clash || force);
+      const show = !off && (!clash || force);
       if (show) placed.push({ l: x - lw / 2 - 4, t: y - lh - 4, r: x + lw / 2 + 4, b: y + 4 });
       if (show && badge) badges.push({ l: x - lw / 2, r: x + lw / 2, t: y - lh });
       el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -100%)`;
